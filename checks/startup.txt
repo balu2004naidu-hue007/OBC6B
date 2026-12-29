@@ -1,0 +1,2 @@
+PASS 60 conditional energy cases. Lowest estimated buffer V 5.561 longest ideal refill ms 21.17
+External 4.8 W EPS limit assumed. No switching peak, stability, current-limit or startup time certification.

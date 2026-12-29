@@ -1,0 +1,12 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+J1,Bridge J1,PinHeader_1x06_P2.54mm_Vertical,12.000000,-6.000000,0.000000,top
+J2,Bridge J2,PinHeader_1x06_P2.54mm_Vertical,27.000000,-6.000000,0.000000,top
+J3,Bridge J3,PinHeader_1x06_P2.54mm_Vertical,68.000000,-6.000000,0.000000,top
+J4,Bridge J4,PinHeader_1x06_P2.54mm_Vertical,84.000000,-6.000000,0.000000,top
+J5,EPS logic,PinHeader_1x06_P2.54mm_Vertical,43.000000,-6.000000,0.000000,top
+J6,SPI slave,PinHeader_1x08_P2.54mm_Vertical,88.000000,-32.000000,0.000000,top
+J7,Main taps,PinHeader_1x06_P2.54mm_Vertical,6.000000,-32.000000,0.000000,top
+J8,Main J2.5-6,PinHeader_1x02_P2.54mm_Vertical,5.000000,-62.000000,0.000000,top
+J9,SWD A,PinHeader_1x05_P2.54mm_Vertical,6.000000,-70.000000,0.000000,top
+J10,SWD B,PinHeader_1x05_P2.54mm_Vertical,36.000000,-70.000000,0.000000,top
+J11,SWD C,PinHeader_1x05_P2.54mm_Vertical,66.000000,-70.000000,0.000000,top

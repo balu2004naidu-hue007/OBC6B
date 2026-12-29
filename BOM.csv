@@ -1,0 +1,96 @@
+Reference,Value / function,Footprint,X_mm,Y_mm,Assembly
+J1,EPS 6-12 V,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,4,5,fit
+F1,1A / 32V,Fuse:Fuse_1206_3216Metric,12,5,fit
+C1,10u/25V,Capacitor_SMD:C_1206_3216Metric,17,5,fit
+F2,1A / 32V,Fuse:Fuse_1206_3216Metric,12,10,fit
+C2,10u/25V,Capacitor_SMD:C_1206_3216Metric,17,10,fit
+J2,AUX rails,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,91,5,fit
+J3,PACK 5VA,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,27,3,fit
+C3,1u/10V,Capacitor_SMD:C_1206_3216Metric,32,12,fit
+J4,PACK 5VB,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,27,19,fit
+C4,1u/10V,Capacitor_SMD:C_1206_3216Metric,32,18,fit
+U1,TPS2116DRL,Package_TO_SOT_SMD:SOT-583-8,36,15,fit
+R1,10k,Resistor_SMD:R_0603_1608Metric,36,10,fit
+C9,47u/10V,Capacitor_SMD:C_1206_3216Metric,40,15,fit
+J5,PACK 3V3A,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,50,3,fit
+C5,1u/10V,Capacitor_SMD:C_1206_3216Metric,55,12,fit
+J6,PACK 3V3B,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,50,19,fit
+C6,1u/10V,Capacitor_SMD:C_1206_3216Metric,55,18,fit
+U2,TPS2116DRL,Package_TO_SOT_SMD:SOT-583-8,59,15,fit
+R3,10k,Resistor_SMD:R_0603_1608Metric,59,10,fit
+C10,47u/10V,Capacitor_SMD:C_1206_3216Metric,63,15,fit
+J7,PACK 1V8A,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,73,3,fit
+C7,1u/10V,Capacitor_SMD:C_1206_3216Metric,78,12,fit
+J8,PACK 1V8B,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,73,19,fit
+C8,1u/10V,Capacitor_SMD:C_1206_3216Metric,78,18,fit
+U3,TPS2116DRL,Package_TO_SOT_SMD:SOT-583-8,82,15,fit
+R5,10k,Resistor_SMD:R_0603_1608Metric,82,10,fit
+C11,47u/10V,Capacitor_SMD:C_1206_3216Metric,86,15,fit
+C42,47u/10V,Capacitor_SMD:C_1206_3216Metric,63,19,fit
+C43,47u/10V,Capacitor_SMD:C_1206_3216Metric,63,23,fit
+C44,47u/10V,Capacitor_SMD:C_1206_3216Metric,40,19,fit
+C45,47u/10V,Capacitor_SMD:C_1206_3216Metric,40,23,fit
+C46,47u/10V,Capacitor_SMD:C_1206_3216Metric,68,9,fit
+C47,47u/10V,Capacitor_SMD:C_1206_3216Metric,68,13,fit
+C48,47u/10V,Capacitor_SMD:C_1206_3216Metric,68,17,fit
+C49,47u/10V,Capacitor_SMD:C_1206_3216Metric,68,21,fit
+C50,47u/10V,Capacitor_SMD:C_1206_3216Metric,85,19,fit
+C51,47u/10V,Capacitor_SMD:C_1206_3216Metric,85,23,fit
+U4,STM32G431CBT6 / A,Package_QFP:LQFP-48_7x7mm_P0.5mm,16,39,DNP
+J9,SWD A,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,4,34,DNP
+R7,10k,Resistor_SMD:R_0603_1608Metric,18,32,DNP
+C12,100n,Capacitor_SMD:C_0603_1608Metric,13,33,fit
+C13,100n,Capacitor_SMD:C_0603_1608Metric,23.6,42,fit
+C14,100n,Capacitor_SMD:C_0603_1608Metric,8.4,42,fit
+C15,100n,Capacitor_SMD:C_0603_1608Metric,13,45,fit
+C16,1u/10V,Capacitor_SMD:C_1206_3216Metric,17,46,fit
+C17,4.7u/10V,Capacitor_SMD:C_1206_3216Metric,23.6,35,fit
+C18,100n,Capacitor_SMD:C_0603_1608Metric,8.4,39,DNP
+R11,1k,Resistor_SMD:R_0603_1608Metric,10,45,DNP
+R14,330,Resistor_SMD:R_0603_1608Metric,10,48,DNP
+U5,STM32G431CBT6 / B,Package_QFP:LQFP-48_7x7mm_P0.5mm,16,61,DNP
+J10,SWD B,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,4,56,DNP
+R8,10k,Resistor_SMD:R_0603_1608Metric,18,54,DNP
+C19,100n,Capacitor_SMD:C_0603_1608Metric,13,55,fit
+C20,100n,Capacitor_SMD:C_0603_1608Metric,23.6,64,fit
+C21,100n,Capacitor_SMD:C_0603_1608Metric,8.4,64,fit
+C22,100n,Capacitor_SMD:C_0603_1608Metric,13,67,fit
+C23,1u/10V,Capacitor_SMD:C_1206_3216Metric,17,68,fit
+C24,4.7u/10V,Capacitor_SMD:C_1206_3216Metric,23.6,57,fit
+C25,100n,Capacitor_SMD:C_0603_1608Metric,8.4,61,DNP
+R12,1k,Resistor_SMD:R_0603_1608Metric,10,67,DNP
+R15,330,Resistor_SMD:R_0603_1608Metric,10,70,DNP
+U6,STM32G431CBT6 / C,Package_QFP:LQFP-48_7x7mm_P0.5mm,16,83,DNP
+J11,SWD C,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,4,78,DNP
+R9,10k,Resistor_SMD:R_0603_1608Metric,18,76,DNP
+C26,100n,Capacitor_SMD:C_0603_1608Metric,13,77,fit
+C27,100n,Capacitor_SMD:C_0603_1608Metric,23.6,86,fit
+C28,100n,Capacitor_SMD:C_0603_1608Metric,8.4,86,fit
+C29,100n,Capacitor_SMD:C_0603_1608Metric,13,89,fit
+C30,1u/10V,Capacitor_SMD:C_1206_3216Metric,17,90,fit
+C31,4.7u/10V,Capacitor_SMD:C_1206_3216Metric,23.6,79,fit
+C32,100n,Capacitor_SMD:C_0603_1608Metric,8.4,83,DNP
+R13,1k,Resistor_SMD:R_0603_1608Metric,10,89,DNP
+R16,330,Resistor_SMD:R_0603_1608Metric,10,92,DNP
+U7,STM32G431CBT6 / V,Package_QFP:LQFP-48_7x7mm_P0.5mm,54,61,fit
+J12,SWD V,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,36,56,fit
+R10,10k,Resistor_SMD:R_0603_1608Metric,56,54,fit
+C33,100n,Capacitor_SMD:C_0603_1608Metric,51,55,fit
+C34,100n,Capacitor_SMD:C_0603_1608Metric,61.6,64,fit
+C35,100n,Capacitor_SMD:C_0603_1608Metric,46.4,64,fit
+C36,100n,Capacitor_SMD:C_0603_1608Metric,51,67,fit
+C37,1u/10V,Capacitor_SMD:C_1206_3216Metric,55,68,fit
+C38,4.7u/10V,Capacitor_SMD:C_1206_3216Metric,61.6,57,fit
+C39,100n,Capacitor_SMD:C_0603_1608Metric,46.4,61,fit
+Y1,ASE 8 MHz 3V3,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,42,60,fit
+C40,100n,Capacitor_SMD:C_0603_1608Metric,42,56,fit
+U8,SN65HVD230D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,81,47,fit
+C41,100n,Capacitor_SMD:C_0603_1608Metric,74,50,fit
+R17,10k,Resistor_SMD:R_0603_1608Metric,74,44,fit
+J13,CAN,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,91,44,fit
+R18,120R DNP,Resistor_SMD:R_0603_1608Metric,87,43,DNP
+J14,SPI 3V3,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,91,59,fit
+R19,10k,Resistor_SMD:R_0603_1608Metric,73,62,fit
+J15,I2C 3V3,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,91,81,fit
+R20,4k7,Resistor_SMD:R_0603_1608Metric,85,80,fit
+R21,4k7,Resistor_SMD:R_0603_1608Metric,85,84,fit

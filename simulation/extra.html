@@ -1,0 +1,31 @@
+<section><h2>05 &nbsp; Can the rail survive a transfer?</h2>
+<p>Release F baseline · Explore a calculated load voltage with copper losses. Compare the original 96% supply stress with a source at nominal voltage. The redesigned supplies appear in panel 07.</p>
+<div class="row"><label>RAIL <select id="supply"><option>3V3</option><option>5V</option><option>1V8</option></select></label>
+<label>SOURCE <select id="level"><option>96</option><option>98</option><option selected>100</option><option>102</option><option>104</option></select> %</label>
+<label>RETAINED <select id="ret"><option>50</option><option>65</option><option>80</option></select> %</label>
+<label>GAP <select id="gap"><option>1</option><option>5</option><option>10</option><option selected>20</option></select> µs</label></div>
+<div class="grid" id="marginCards"></div>
+<p id="sourceResult" aria-live="polite"></p><small>Fixed current · 140 mΩ selector · 30 mΩ ESR · 20 mΩ return allowance · hot copper estimate</small>
+</section>
+<section><h2>06 &nbsp; Restart the fault recorder</h2>
+<p>Slot B holds record 2. Slot A is being overwritten with record 3. Interrupt the update to see which record survives. This interactive explanation follows the compiled firmware tests.</p>
+<label>BYTES WRITTEN &nbsp; <input id="cut" type="range" min="0" max="25" value="12"></label><p id="saved" aria-live="polite"></p>
+<button id="journalFlip">Corrupt the newest valid record</button><p id="recover"></p>
+<small>Two 24-byte slots · CRC-32 · External FRAM model · No control command restored on boot</small></section>
+<section><h2>07 &nbsp; Revised supply transfer</h2>
+<p>Choose an ngspice run from the new two-branch design. Low and high represent calculated regulator limits. The simulation forces the handover and assumes both modules are already running.</p>
+<div class="row">
+<label>RAIL <select id="newrail"><option>3V3</option><option>5V</option><option>1V8</option></select></label>
+<label>FROM <select id="beforeG"><option>Low</option><option>High</option></select></label>
+<label>TO <select id="afterG"><option>Low</option><option>High</option></select></label>
+<label>BANK % <select id="retG"><option>50</option><option>65</option><option>80</option></select></label>
+<label>GAP µs <select id="gapG"><option>20</option><option>10</option><option>5</option><option>1</option></select></label>
+</div>
+<div class="grid" id="trialG"></div>
+<p id="infoG" aria-live="polite"></p><small>144 / 144 within ±5% under model assumptions. The source bounds require physical verification.</small>
+</section>
+<section><h2>08 &nbsp; Corrupt the voter's memory</h2>
+<p>The compiled ARM voter received a memory fault before the second vote. Compare the telemetry with one or two flipped bits in its protected state.</p>
+<div class="row"><label>INJECTION <select id="bitsG"><option>Single bit</option><option>Two bits</option></select></label></div>
+<div id="guardG" class="grid"></div><p id="meaningG" aria-live="polite"></p>
+<small>Recorded emulator runs · shared processor · telemetry only</small></section>

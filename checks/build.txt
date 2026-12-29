@@ -1,0 +1,12 @@
+  Machine:                           ARM
+  Entry point address:               0x8000041
+860 lane.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+3728 voter.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+4752 bus_io.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+5792 recorder.bin

@@ -1,0 +1,2 @@
+PASS 16 epochs, compiled bus voter plus three lane images. Counter wrap, duplicate, backwards, CRC, NACK, busy, line and range.
+PASS CAN request layout, three FIFO slots, full, cancellation, timeout, bus-off and missing HSE with silent lanes.

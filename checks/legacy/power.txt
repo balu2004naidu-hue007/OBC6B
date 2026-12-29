@@ -1,0 +1,3 @@
+PASS netlist checks for MCU power, lane links, CAN transceiver and controller buses
+PASS dual sources, automatic mode straps and status pullups to U7
+PASS 135 assumed steady-state corners. Worst estimated input 3.121 W

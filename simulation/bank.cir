@@ -1,0 +1,13 @@
+Rev C 1V8 effective bank. A and B at equal initial voltage.
+Va a 0 1.728
+Vb b 0 1.728
+V1 x 0 PWL(0 1 10u 1 10.01u 0)
+V2 y 0 PWL(0 0 30u 0 30.009999999999998u 1)
+Sa a out x 0 mux
+Sb b out y 0 mux
+.model mux SW(Ron=.1 Roff=1G Vt=.5 Vh=.01)
+Resr out c .02
+Cbank c 0 112.80000000000001u
+Iload out 0 0.08
+.tran 0.05u 150u
+.end

@@ -1,0 +1,36 @@
+Ref,Value,Package
+J1,P1A 1-6,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J2,P1A 7-12,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J3,P1B 1-6,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J4,P1B 7-12,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J5,EPS meter,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+J6,EPS,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+J7,Monitor,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+R1,10k,Resistor_SMD:R_0603_1608Metric
+Q1,BSS138,Package_TO_SOT_SMD:SOT-23
+J10,Pack J10,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R2,10k,Resistor_SMD:R_0603_1608Metric
+Q2,BSS138,Package_TO_SOT_SMD:SOT-23
+J11,Pack J11,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R3,10k,Resistor_SMD:R_0603_1608Metric
+Q3,BSS138,Package_TO_SOT_SMD:SOT-23
+J12,Pack J12,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R4,10k,Resistor_SMD:R_0603_1608Metric
+Q4,BSS138,Package_TO_SOT_SMD:SOT-23
+J13,Pack J13,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R5,10k,Resistor_SMD:R_0603_1608Metric
+Q5,BSS138,Package_TO_SOT_SMD:SOT-23
+J14,Pack J14,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R6,10k,Resistor_SMD:R_0603_1608Metric
+Q6,BSS138,Package_TO_SOT_SMD:SOT-23
+J15,Pack J15,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+R7,47k,Resistor_SMD:R_0603_1608Metric
+R8,47k,Resistor_SMD:R_0603_1608Metric
+R9,47k,Resistor_SMD:R_0603_1608Metric
+R10,47k,Resistor_SMD:R_0603_1608Metric
+R11,47k,Resistor_SMD:R_0603_1608Metric
+R12,47k,Resistor_SMD:R_0603_1608Metric
+R13,47k,Resistor_SMD:R_0603_1608Metric
+R14,47k,Resistor_SMD:R_0603_1608Metric
+R15,47k,Resistor_SMD:R_0603_1608Metric
+C1,100n,Capacitor_SMD:C_0603_1608Metric

@@ -1,0 +1,12 @@
+(fp_lib_table
+ (version 7) 
+ (lib (name "Capacitor_SMD") (type "KiCad") (uri "${KIPRJMOD}/../design/Capacitor_SMD.pretty") (options "") (descr ""))
+ (lib (name "Connector_PinHeader_2.54mm") (type "KiCad") (uri "${KIPRJMOD}/../design/Connector_PinHeader_2.54mm.pretty") (options "") (descr ""))
+ (lib (name "Fuse") (type "KiCad") (uri "${KIPRJMOD}/../design/Fuse.pretty") (options "") (descr ""))
+ (lib (name "Oscillator") (type "KiCad") (uri "${KIPRJMOD}/../design/Oscillator.pretty") (options "") (descr ""))
+ (lib (name "Package_QFP") (type "KiCad") (uri "${KIPRJMOD}/../design/Package_QFP.pretty") (options "") (descr ""))
+ (lib (name "Package_SO") (type "KiCad") (uri "${KIPRJMOD}/../design/Package_SO.pretty") (options "") (descr ""))
+ (lib (name "Package_TO_SOT_SMD") (type "KiCad") (uri "${KIPRJMOD}/../design/Package_TO_SOT_SMD.pretty") (options "") (descr ""))
+ (lib (name "Resistor_SMD") (type "KiCad") (uri "${KIPRJMOD}/../design/Resistor_SMD.pretty") (options "") (descr ""))
+ (lib (name "RDN") (type "KiCad") (uri "${KIPRJMOD}/RDN.pretty") (options "") (descr ""))
+ (lib (name "Capacitor_THT") (type "KiCad") (uri "${KIPRJMOD}/Capacitor_THT.pretty") (options "") (descr "")))

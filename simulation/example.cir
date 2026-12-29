@@ -1,0 +1,12 @@
+OBC6B abstract transfer, nominal A to B at -1 percent
+Va a 0 1.8
+Vb b 0 1.782
+V1 x 0 PWL(0 1 10u 1 10.01u 0)
+V2 y 0 PWL(0 0 30u 0 30.009999999999998u 1)
+Sa a out x 0 mux
+Sb b out y 0 mux
+.model mux SW(Ron=.10 Roff=1G Vt=.5 Vh=.01)
+C1 out 0 56u
+I1 out 0 0.08
+.tran 0.05u 50u
+.end

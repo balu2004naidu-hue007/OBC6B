@@ -1,0 +1,37 @@
+Board,Requirement,Footprint,Manufacturer,Candidate_MPN,Fit_qty,References,Decision
+Main,100n,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,22,C12 C13 C14 C15 C18 C19 C20 C21 C22 C25 C26 C27 C28 C29 C32 C33 C34 C35 C36 C39 C40 C41,Review before order
+Main,10k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-0710KL,9,R1 R3 R5 R7 R8 R9 R10 R17 R19,Review before order
+Main,10u/25V,Capacitor_SMD:C_1206_3216Metric,TDK,C3216X7R1E106K160AB,2,C1 C2,Review before order
+Main,120R DNP,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07120RL,0,R18,DNP
+Main,1A / 32V,Fuse:Fuse_1206_3216Metric,Littelfuse,0467001.NR,2,F1 F2,Review before order
+Main,1k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-071KL,3,R11 R12 R13,Review before order
+Main,1u/10V,Capacitor_SMD:C_1206_3216Metric,Samsung,CL31B105KBHNNNE,10,C3 C4 C5 C6 C7 C8 C16 C23 C30 C37,Review before order
+Main,330,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07330RL,3,R14 R15 R16,Review before order
+Main,4.7u/10V,Capacitor_SMD:C_1206_3216Metric,Samsung,CL31B475KBHNNNE,4,C17 C24 C31 C38,Review before order
+Main,47u/10V,Capacitor_SMD:C_1206_3216Metric,Murata,GRM31CR61A476ME15L,13,C9 C10 C11 C42 C43 C44 C45 C46 C47 C48 C49 C50 C51,Review before order
+Main,4k7,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-074K7L,2,R20 R21,Review before order
+Main,ASE 8 MHz 3V3,Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm,Abracon,ASE-8.000MHZ-LC-T,1,Y1,Review before order
+Main,Header 1x2,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Samtec,TSW-102-07-G-S,1,J1,Review before order
+Main,Header 1x3,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,Samtec,TSW-103-07-G-S,2,J13 J15,Review before order
+Main,Header 1x4,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Samtec,TSW-104-07-G-S,6,J3 J4 J5 J6 J7 J8,Review before order
+Main,Header 1x5,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,Samtec,TSW-105-07-G-S,4,J9 J10 J11 J12,Review before order
+Main,Header 1x6,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical,Samtec,TSW-106-07-G-S,2,J2 J14,Review before order
+Main,SN65HVD230D,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,TI,SN65HVD230D,1,U8,Review before order
+Main,STM32G431CBT6,Package_QFP:LQFP-48_7x7mm_P0.5mm,ST,STM32G431CBT6,4,U4 U5 U6 U7,Review before order
+Main,TPS2116DRL,Package_TO_SOT_SMD:SOT-583-8,TI,TPS2116DRLR,3,U1 U2 U3,Review before order
+Pack,10000 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0710KL,6,R5 R25 R45 R65 R85 R105,Review before order
+Pack,100k,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-07100KL,6,R19 R39 R59 R79 R99 R119,Review before order
+Pack,100n,Capacitor_SMD:C_0603_1608Metric,Murata,GRM188R71H104KA93D,6,C2 C22 C42 C62 C82 C102,Review before order
+Pack,10u/25V,Capacitor_SMD:C_1206_3216Metric,TDK,C3216X7R1E106K160AB,6,C1 C21 C41 C61 C81 C101,Review before order
+Pack,15800 1%,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-0715K8L,2,R6 R26,Review before order
+Pack,15mF/25V polarized,Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn,Rubycon,25USC15000MEFCSN22X45,2,C150 C151,Review before order
+Pack,19800 1%,Resistor_SMD:R_0603_1608Metric,Vishay,TNPW060319K8BECN,2,R46 R66,Review before order
+Pack,1u/10V,Capacitor_SMD:C_1206_3216Metric,Samsung,CL31B105KBHNNNE,6,C3 C23 C43 C63 C83 C103,Review before order
+Pack,22u/25V,Capacitor_SMD:C_1210_3225Metric,TDK,C3225X7R1E226M250AB,44,C7 C8 C9 C10 C27 C28 C29 C30 C47 C48 C49 C50 C51 C52 C67 C68 C69 C70 C71 C72 C87 C88 C89 C90 C91 C92 C93 C94 C95 C96 C97 C98 C107 C108 C109 C110 C111 C112 C113 C114 C115 C116 C117 C118,Review before order
+Pack,24000 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0724KL,2,R44 R64,Review before order
+Pack,26700 1%,Resistor_SMD:R_0603_1608Metric,Yageo,RC0603FR-0726K7L,2,R86 R106,Review before order
+Pack,41200 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD0741K2L,2,R4 R24,Review before order
+Pack,8250 0.1%,Resistor_SMD:R_0603_1608Metric,Yageo,RT0603BRD078K25L,2,R84 R104,Review before order
+Pack,Header 1x2,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,Samtec,TSW-102-07-G-S,6,J10 J11 J12 J13 J14 J15,Review before order
+Pack,Header 1x4,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Samtec,TSW-104-07-G-S,6,J3 J4 J5 J6 J7 J8,Review before order
+Pack,TPSM365R6FRDNR,RDN:RDN0011A,TI,TPSM365R6FRDNR,6,U1 U2 U3 U4 U5 U6,Review before order

@@ -1,0 +1,1481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/8c42947b4ae5/J/bridge/Bridge.kicad_sch</source>
+    <date>2026-12-29T15:27:05</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>OBC6B - FPGA supervisor</title>
+        <company/>
+        <rev>J</rev>
+        <date/>
+        <source>Bridge.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="C1" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b06547a9-a0ed-5a04-9fbd-58976709a124</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>P1A 1-6</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J1" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>60d79033-4741-5b88-8c45-248aa7dceb9b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>P1A 7-12</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J2" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>45c39e01-e935-508e-813c-047557de2f7e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>P1B 1-6</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J3" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f58f5b6b-7c1d-5177-8b9a-4cd5f761b411</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>P1B 7-12</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J4" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c331a546-702c-5c31-8164-ca9b1962e132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>EPS meter</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J5" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>368a1ef2-fb50-5f0e-a296-692458ead393</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>EPS</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J6" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>08cb0cc6-280b-5ce5-8f97-b22781b72c5c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Monitor</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J7" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5b238d2b-0aaa-5be2-827a-e9785c7adb1e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>Pack J10</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J10" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d1962783-cc4e-50a5-bc98-69f119b544da</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>Pack J11</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J11" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5c474938-8c2a-5777-ab44-3cd9577af574</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J12">
+      <value>Pack J12</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J12" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4f05b436-7f9d-5690-9408-c11522783ea6</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J13">
+      <value>Pack J13</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J13" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f562bb81-74a2-527c-8080-572b1938fb62</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J14">
+      <value>Pack J14</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J14" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc3a32e8-c73c-5d8d-bbaa-fbba25e052f3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J15">
+      <value>Pack J15</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="J15" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9dbbf7e4-fb41-5cc5-8e99-7e62aaabc737</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q1">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q1" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f23354a4-ec9d-5de4-9eaf-22759cbcf3bb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q2">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q2" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>451055f9-74bf-584d-b263-17393a4d0049</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q3">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q3" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>29e88f97-886b-5e45-bbb1-872d29654d12</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q4">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q4" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5254a486-4197-5a8b-bcce-763b12fb7537</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q5">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q5" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ad7524c8-4226-5dd1-9327-e884e0db5943</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Q6">
+      <value>BSS138</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="Q6" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1e180e35-d7f2-5979-a882-c18ac5bcb2a8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R1" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e2416abf-739c-55bf-8c65-72f62be956b8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R2" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ee8d52e5-5199-5a35-b5ca-8a41285626a4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R3" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c252b805-1cd2-5deb-9509-1d7157aa8827</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R4" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fb3006c6-e57e-5a96-b28d-abc5e5120d74</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R5">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R5" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>568737d6-a5d9-538b-84e8-c9ea56fcd494</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R6">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R6" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>af5e908f-0d3e-5844-aa3f-3b061f7af0be</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R7">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R7" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>651acccf-7b60-5585-9e6f-022b14b191c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R8">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R8" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d9f88f05-1b23-5cc2-957a-60eb96798dbd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R9">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R9" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eca2f267-9c24-51ee-8329-99b410519e70</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R10" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bdde9c0d-5d93-52e2-ae83-7b4d1e1d3865</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R11" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>abf3f155-6dad-594a-ad15-b911b22698f4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R12" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>17e9ba5c-df2c-5b00-a7ce-60d80027e70a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R13" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b1c6a61-95c2-5ba3-88d0-cba201dc28d9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R14" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dadc6221-4d8a-5b7b-8a0b-a1ec8a91cbe9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="BRG" part="R15" description=""/>
+      <property name="Sheetname" value="Bridge"/>
+      <property name="Sheetfile" value="Bridge.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>997e58db-a9ca-5b5b-ab23-08ba678a696a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="BRG" part="C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">P1A 1-6</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J10">
+      <fields>
+        <field name="Reference">J10</field>
+        <field name="Value">Pack J10</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J11">
+      <fields>
+        <field name="Reference">J11</field>
+        <field name="Value">Pack J11</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J12">
+      <fields>
+        <field name="Reference">J12</field>
+        <field name="Value">Pack J12</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J13">
+      <fields>
+        <field name="Reference">J13</field>
+        <field name="Value">Pack J13</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J14">
+      <fields>
+        <field name="Reference">J14</field>
+        <field name="Value">Pack J14</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J15">
+      <fields>
+        <field name="Reference">J15</field>
+        <field name="Value">Pack J15</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">P1A 7-12</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">P1B 1-6</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">P1B 7-12</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">EPS meter</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">EPS</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="J7">
+      <fields>
+        <field name="Reference">J7</field>
+        <field name="Value">Monitor</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q1">
+      <fields>
+        <field name="Reference">Q1</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q2">
+      <fields>
+        <field name="Reference">Q2</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q3">
+      <fields>
+        <field name="Reference">Q3</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q4">
+      <fields>
+        <field name="Reference">Q4</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q5">
+      <fields>
+        <field name="Reference">Q5</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="Q6">
+      <fields>
+        <field name="Reference">Q6</field>
+        <field name="Value">BSS138</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="passive"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R5">
+      <fields>
+        <field name="Reference">R5</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R6">
+      <fields>
+        <field name="Reference">R6</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R7">
+      <fields>
+        <field name="Reference">R7</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R8">
+      <fields>
+        <field name="Reference">R8</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="BRG" part="R9">
+      <fields>
+        <field name="Reference">R9</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="BRG">
+      <uri>${KIPRJMOD}/BRG.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ALARM" class="Default">
+      <node ref="J3" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="J7" pin="4" pinfunction="P4_4" pintype="passive"/>
+    </net>
+    <net code="2" name="/AUX" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="R6" pin="1" pintype="passive"/>
+    </net>
+    <net code="3" name="/CS" class="Default">
+      <node ref="J3" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R9" pin="1" pintype="passive"/>
+    </net>
+    <net code="4" name="/D0" class="Default">
+      <node ref="J4" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="J7" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R13" pin="1" pintype="passive"/>
+    </net>
+    <net code="5" name="/D1" class="Default">
+      <node ref="J4" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R14" pin="1" pintype="passive"/>
+    </net>
+    <net code="6" name="/DONE" class="Default">
+      <node ref="J4" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="J7" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="R15" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/EN0" class="Default">
+      <node ref="J10" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="8" name="/EN1" class="Default">
+      <node ref="J11" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q2" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="9" name="/EN2" class="Default">
+      <node ref="J12" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q3" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="10" name="/EN3" class="Default">
+      <node ref="J13" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q4" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="11" name="/EN4" class="Default">
+      <node ref="J14" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q5" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="12" name="/EN5" class="Default">
+      <node ref="J15" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
+    </net>
+    <net code="13" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J10" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J11" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J12" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J13" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J14" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J15" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J4" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J5" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="J6" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J7" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q5" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="Q6" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="R9" pin="2" pintype="passive"/>
+    </net>
+    <net code="14" name="/H0" class="Default">
+      <node ref="J1" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q1" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+    </net>
+    <net code="15" name="/H1" class="Default">
+      <node ref="J1" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="Q2" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="16" name="/H2" class="Default">
+      <node ref="J1" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="Q3" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="17" name="/H3" class="Default">
+      <node ref="J1" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="Q4" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+    </net>
+    <net code="18" name="/H4" class="Default">
+      <node ref="J2" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="Q5" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+    </net>
+    <net code="19" name="/H5" class="Default">
+      <node ref="J2" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="Q6" pin="1" pinfunction="G_1" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="20" name="/LIVE" class="Default">
+      <node ref="J4" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J7" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="R12" pin="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/MOSI" class="Default">
+      <node ref="J3" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="R11" pin="1" pintype="passive"/>
+    </net>
+    <net code="22" name="/READY" class="Default">
+      <node ref="J2" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J6" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+    </net>
+    <net code="23" name="/SCK" class="Default">
+      <node ref="J3" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R10" pin="1" pintype="passive"/>
+    </net>
+    <net code="24" name="/SETTLE" class="Default">
+      <node ref="J2" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="J6" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+    </net>
+    <net code="25" name="unconnected-(J2-P6-Pad6)" class="Default">
+      <node ref="J2" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(J3-P6-Pad6)" class="Default">
+      <node ref="J3" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(J4-P6-Pad6)" class="Default">
+      <node ref="J4" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(J5-P5-Pad5)" class="Default">
+      <node ref="J5" pin="5" pinfunction="P5_5" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

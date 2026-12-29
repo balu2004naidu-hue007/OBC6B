@@ -1,0 +1,14 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+J1,P1A 1-6,PinHeader_1x06_P2.54mm_Vertical,12.000000,-24.000000,0.000000,top
+J2,P1A 7-12,PinHeader_1x06_P2.54mm_Vertical,21.000000,-24.000000,0.000000,top
+J3,P1B 1-6,PinHeader_1x06_P2.54mm_Vertical,36.000000,-24.000000,0.000000,top
+J4,P1B 7-12,PinHeader_1x06_P2.54mm_Vertical,45.000000,-24.000000,0.000000,top
+J5,EPS meter,PinHeader_1x06_P2.54mm_Vertical,56.000000,-24.000000,0.000000,top
+J6,EPS,PinHeader_1x03_P2.54mm_Vertical,7.000000,-47.000000,0.000000,top
+J7,Monitor,PinHeader_1x06_P2.54mm_Vertical,72.000000,-24.000000,0.000000,top
+J10,Pack J10,PinHeader_1x02_P2.54mm_Vertical,17.000000,-78.000000,0.000000,top
+J11,Pack J11,PinHeader_1x02_P2.54mm_Vertical,30.000000,-78.000000,0.000000,top
+J12,Pack J12,PinHeader_1x02_P2.54mm_Vertical,43.000000,-78.000000,0.000000,top
+J13,Pack J13,PinHeader_1x02_P2.54mm_Vertical,56.000000,-78.000000,0.000000,top
+J14,Pack J14,PinHeader_1x02_P2.54mm_Vertical,69.000000,-78.000000,0.000000,top
+J15,Pack J15,PinHeader_1x02_P2.54mm_Vertical,82.000000,-78.000000,0.000000,top

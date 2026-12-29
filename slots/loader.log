@@ -1,0 +1,2 @@
+PASS ARM loader default A, trial B, warm rollback A, externally confirmed B, corrupted B, both invalid
+PASS cold B, corrupt B fallback, newer cold A, 48 incomplete record prefixes

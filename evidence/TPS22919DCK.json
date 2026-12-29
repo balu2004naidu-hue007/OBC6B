@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "platform": "linux",
+  "symbol_query": "TPS22919DCK",
+  "package_query": null,
+  "footprint_query": null,
+  "symbol_roots": [
+    "/usr/share/kicad/symbols"
+  ],
+  "footprint_roots": [
+    "/usr/share/kicad/footprints"
+  ],
+  "symbol_found": true,
+  "symbol_matches": [
+    {
+      "symbol_name": "TPS22919DCK",
+      "library_file": "/usr/share/kicad/symbols/Power_Management.kicad_sym",
+      "library_nickname": "Power_Management",
+      "root": "/usr/share/kicad/symbols"
+    }
+  ],
+  "footprint_found": false,
+  "footprint_matches": [],
+  "footprint_match_limit": 50,
+  "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+}

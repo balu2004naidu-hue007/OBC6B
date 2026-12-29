@@ -1,0 +1,10 @@
+SMD 64
+Headers 12
+PASS positions, packages, DNP, outline, Gerber set and drill coordinates including 192 vias
+CAN length difference mm 0.77
+4k7 rise estimate at 50 pF 199 ns
+4k7 rise estimate at 100 pF 398 ns
+4k7 rise estimate at 150 pF 597 ns
+4k7 rise estimate at 200 pF 796 ns
+4k7 rise estimate at 250 pF 996 ns
+4k7 rise estimate at 300 pF 1195 ns

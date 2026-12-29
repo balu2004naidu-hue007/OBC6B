@@ -1,0 +1,1500 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.72 (git sha1 fef57373c, Release, Clang /workspace/YoWASP/yosys/wasi-sdk-33.0-x86_64-linux/share/cmake/../..//bin/clang++ 22.1.0)
+
+-- Running command `read_rtlil top.il; synth_ice40 -top top -json top.json' --
+
+1. Executing RTLIL frontend.
+Input filename: top.il
+
+2. Executing SYNTH_ICE40 pass.
+
+2.1. Executing Verilog-2005 frontend: /share/ice40/cells_sim.v
+Parsing Verilog input from `/share/ice40/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\SB_IO'.
+Generating RTLIL representation for module `\SB_GB_IO'.
+Generating RTLIL representation for module `\SB_GB'.
+Generating RTLIL representation for module `\SB_LUT4'.
+Generating RTLIL representation for module `\SB_CARRY'.
+Generating RTLIL representation for module `\SB_DFF'.
+Generating RTLIL representation for module `\SB_DFFE'.
+Generating RTLIL representation for module `\SB_DFFSR'.
+Generating RTLIL representation for module `\SB_DFFR'.
+Generating RTLIL representation for module `\SB_DFFSS'.
+Generating RTLIL representation for module `\SB_DFFS'.
+Generating RTLIL representation for module `\SB_DFFESR'.
+Generating RTLIL representation for module `\SB_DFFER'.
+Generating RTLIL representation for module `\SB_DFFESS'.
+Generating RTLIL representation for module `\SB_DFFES'.
+Generating RTLIL representation for module `\SB_DFFN'.
+Generating RTLIL representation for module `\SB_DFFNE'.
+Generating RTLIL representation for module `\SB_DFFNSR'.
+Generating RTLIL representation for module `\SB_DFFNR'.
+Generating RTLIL representation for module `\SB_DFFNSS'.
+Generating RTLIL representation for module `\SB_DFFNS'.
+Generating RTLIL representation for module `\SB_DFFNESR'.
+Generating RTLIL representation for module `\SB_DFFNER'.
+Generating RTLIL representation for module `\SB_DFFNESS'.
+Generating RTLIL representation for module `\SB_DFFNES'.
+Generating RTLIL representation for module `\SB_RAM40_4K'.
+Generating RTLIL representation for module `\SB_RAM40_4KNR'.
+Generating RTLIL representation for module `\SB_RAM40_4KNW'.
+Generating RTLIL representation for module `\SB_RAM40_4KNRNW'.
+Generating RTLIL representation for module `\ICESTORM_LC'.
+Generating RTLIL representation for module `\SB_PLL40_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2F_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_2F_PAD'.
+Generating RTLIL representation for module `\SB_WARMBOOT'.
+Generating RTLIL representation for module `\SB_SPRAM256KA'.
+Generating RTLIL representation for module `\SB_HFOSC'.
+Generating RTLIL representation for module `\SB_LFOSC'.
+Generating RTLIL representation for module `\SB_RGBA_DRV'.
+Generating RTLIL representation for module `\SB_LED_DRV_CUR'.
+Generating RTLIL representation for module `\SB_RGB_DRV'.
+Generating RTLIL representation for module `\SB_I2C'.
+Generating RTLIL representation for module `\SB_SPI'.
+Generating RTLIL representation for module `\SB_LEDDA_IP'.
+Generating RTLIL representation for module `\SB_FILTER_50NS'.
+Generating RTLIL representation for module `\SB_IO_I3C'.
+Generating RTLIL representation for module `\SB_IO_OD'.
+Generating RTLIL representation for module `\SB_MAC16'.
+Generating RTLIL representation for module `\ICESTORM_RAM'.
+Successfully finished Verilog frontend.
+
+2.2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.2.1. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \top.voter
+
+2.2.2. Analyzing design hierarchy..
+Top module:  \top
+Used module:     \top.voter
+Removed 0 unused modules.
+
+2.3. Executing PROC pass (convert processes to netlists).
+
+2.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $537 in module top.voter.
+Marked 1 switch rules as full_case in process $249 in module top.voter.
+Marked 1 switch rules as full_case in process $237 in module top.
+Marked 1 switch rules as full_case in process $220 in module top.
+Marked 1 switch rules as full_case in process $109 in module top.
+Removed a total of 0 dead cases.
+
+2.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 3 redundant assignments.
+Promoted 0 assignments to connections.
+
+2.3.4. Executing PROC_INIT pass (extract init attributes).
+
+2.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 1 switch.
+<suppressed ~113 debug messages>
+
+2.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\top.voter.$537'.
+     1/1: $248
+Creating decoders for process `\top.voter.$535'.
+     1/1: $247
+Creating decoders for process `\top.voter.$533'.
+     1/1: $246
+Creating decoders for process `\top.voter.$531'.
+     1/1: $245
+Creating decoders for process `\top.voter.$529'.
+     1/1: $244
+Creating decoders for process `\top.voter.$527'.
+     1/1: $243
+Creating decoders for process `\top.voter.$525'.
+     1/1: $242
+Creating decoders for process `\top.voter.$523'.
+     1/1: $241
+Creating decoders for process `\top.voter.$521'.
+     1/1: $240
+Creating decoders for process `\top.voter.$519'.
+     1/1: $239
+Creating decoders for process `\top.voter.$517'.
+     1/1: $238
+Creating decoders for process `\top.voter.$515'.
+     1/1: $237
+Creating decoders for process `\top.voter.$513'.
+     1/1: $236
+Creating decoders for process `\top.voter.$511'.
+     1/1: $235
+Creating decoders for process `\top.voter.$509'.
+     1/1: $234
+Creating decoders for process `\top.voter.$507'.
+     1/1: $233
+Creating decoders for process `\top.voter.$505'.
+     1/1: $232
+Creating decoders for process `\top.voter.$503'.
+     1/1: $231
+Creating decoders for process `\top.voter.$501'.
+     1/1: $230
+Creating decoders for process `\top.voter.$499'.
+     1/1: $229
+Creating decoders for process `\top.voter.$497'.
+     1/1: $228
+Creating decoders for process `\top.voter.$495'.
+     1/1: $227
+Creating decoders for process `\top.voter.$493'.
+     1/1: $226
+Creating decoders for process `\top.voter.$491'.
+     1/1: $225
+Creating decoders for process `\top.voter.$489'.
+     1/1: $224
+Creating decoders for process `\top.voter.$487'.
+     1/1: $223
+Creating decoders for process `\top.voter.$485'.
+     1/1: $222
+Creating decoders for process `\top.voter.$483'.
+     1/1: $221
+Creating decoders for process `\top.voter.$481'.
+     1/1: $220
+Creating decoders for process `\top.voter.$479'.
+     1/1: $219
+Creating decoders for process `\top.voter.$477'.
+     1/1: $218
+Creating decoders for process `\top.voter.$475'.
+     1/1: $217
+Creating decoders for process `\top.voter.$249'.
+     1/1: $1
+Creating decoders for process `\top.$239'.
+     1/1: $108
+Creating decoders for process `\top.$237'.
+     1/1: $107
+Creating decoders for process `\top.$235'.
+     1/1: $106
+Creating decoders for process `\top.$233'.
+     1/1: $105
+Creating decoders for process `\top.$231'.
+     1/1: $104
+Creating decoders for process `\top.$229'.
+     1/1: $103
+Creating decoders for process `\top.$226'.
+     1/1: $102
+Creating decoders for process `\top.$224'.
+     1/1: $101
+Creating decoders for process `\top.$222'.
+     1/1: $100
+Creating decoders for process `\top.$220'.
+     1/1: $99
+Creating decoders for process `\top.$218'.
+     1/1: $98
+Creating decoders for process `\top.$109'.
+     1/1: \hold
+
+2.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+2.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\top.voter.$537'.
+Removing empty process `top.voter.$537'.
+Found and cleaned up 3 empty switches in `\top.voter.$535'.
+Removing empty process `top.voter.$535'.
+Found and cleaned up 3 empty switches in `\top.voter.$533'.
+Removing empty process `top.voter.$533'.
+Found and cleaned up 3 empty switches in `\top.voter.$531'.
+Removing empty process `top.voter.$531'.
+Found and cleaned up 3 empty switches in `\top.voter.$529'.
+Removing empty process `top.voter.$529'.
+Found and cleaned up 3 empty switches in `\top.voter.$527'.
+Removing empty process `top.voter.$527'.
+Found and cleaned up 3 empty switches in `\top.voter.$525'.
+Removing empty process `top.voter.$525'.
+Found and cleaned up 3 empty switches in `\top.voter.$523'.
+Removing empty process `top.voter.$523'.
+Found and cleaned up 3 empty switches in `\top.voter.$521'.
+Removing empty process `top.voter.$521'.
+Found and cleaned up 3 empty switches in `\top.voter.$519'.
+Removing empty process `top.voter.$519'.
+Found and cleaned up 3 empty switches in `\top.voter.$517'.
+Removing empty process `top.voter.$517'.
+Found and cleaned up 3 empty switches in `\top.voter.$515'.
+Removing empty process `top.voter.$515'.
+Found and cleaned up 3 empty switches in `\top.voter.$513'.
+Removing empty process `top.voter.$513'.
+Found and cleaned up 3 empty switches in `\top.voter.$511'.
+Removing empty process `top.voter.$511'.
+Found and cleaned up 3 empty switches in `\top.voter.$509'.
+Removing empty process `top.voter.$509'.
+Found and cleaned up 3 empty switches in `\top.voter.$507'.
+Removing empty process `top.voter.$507'.
+Found and cleaned up 3 empty switches in `\top.voter.$505'.
+Removing empty process `top.voter.$505'.
+Found and cleaned up 3 empty switches in `\top.voter.$503'.
+Removing empty process `top.voter.$503'.
+Found and cleaned up 3 empty switches in `\top.voter.$501'.
+Removing empty process `top.voter.$501'.
+Found and cleaned up 3 empty switches in `\top.voter.$499'.
+Removing empty process `top.voter.$499'.
+Found and cleaned up 3 empty switches in `\top.voter.$497'.
+Removing empty process `top.voter.$497'.
+Found and cleaned up 3 empty switches in `\top.voter.$495'.
+Removing empty process `top.voter.$495'.
+Found and cleaned up 3 empty switches in `\top.voter.$493'.
+Removing empty process `top.voter.$493'.
+Found and cleaned up 3 empty switches in `\top.voter.$491'.
+Removing empty process `top.voter.$491'.
+Found and cleaned up 3 empty switches in `\top.voter.$489'.
+Removing empty process `top.voter.$489'.
+Found and cleaned up 3 empty switches in `\top.voter.$487'.
+Removing empty process `top.voter.$487'.
+Found and cleaned up 3 empty switches in `\top.voter.$485'.
+Removing empty process `top.voter.$485'.
+Found and cleaned up 3 empty switches in `\top.voter.$483'.
+Removing empty process `top.voter.$483'.
+Found and cleaned up 3 empty switches in `\top.voter.$481'.
+Removing empty process `top.voter.$481'.
+Found and cleaned up 3 empty switches in `\top.voter.$479'.
+Removing empty process `top.voter.$479'.
+Found and cleaned up 3 empty switches in `\top.voter.$477'.
+Removing empty process `top.voter.$477'.
+Found and cleaned up 3 empty switches in `\top.voter.$475'.
+Removing empty process `top.voter.$475'.
+Found and cleaned up 1 empty switch in `\top.voter.$249'.
+Removing empty process `top.voter.$249'.
+Found and cleaned up 1 empty switch in `\top.$239'.
+Removing empty process `top.$239'.
+Found and cleaned up 1 empty switch in `\top.$237'.
+Removing empty process `top.$237'.
+Found and cleaned up 1 empty switch in `\top.$235'.
+Removing empty process `top.$235'.
+Found and cleaned up 2 empty switches in `\top.$233'.
+Removing empty process `top.$233'.
+Found and cleaned up 2 empty switches in `\top.$231'.
+Removing empty process `top.$231'.
+Found and cleaned up 1 empty switch in `\top.$229'.
+Removing empty process `top.$229'.
+Found and cleaned up 1 empty switch in `\top.$226'.
+Removing empty process `top.$226'.
+Found and cleaned up 1 empty switch in `\top.$224'.
+Removing empty process `top.$224'.
+Found and cleaned up 2 empty switches in `\top.$222'.
+Removing empty process `top.$222'.
+Found and cleaned up 2 empty switches in `\top.$220'.
+Removing empty process `top.$220'.
+Found and cleaned up 2 empty switches in `\top.$218'.
+Removing empty process `top.$218'.
+Found and cleaned up 1 empty switch in `\top.$109'.
+Removing empty process `top.$109'.
+Cleaned up 114 empty switches.
+
+2.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.voter.
+<suppressed ~9 debug messages>
+Optimizing module top.
+<suppressed ~11 debug messages>
+
+2.4. Executing CHECK pass (checking for obvious problems).
+Checking module top.voter...
+Checking module top...
+Found and reported 0 problems.
+
+2.5. Executing FLATTEN pass (flatten design).
+Deleting now unused module top.voter.
+<suppressed ~1 debug messages>
+
+2.6. Executing TRIBUF pass.
+
+2.7. Executing DEMINOUT pass (demote inout ports to input or output).
+
+2.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.9. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+2.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 20 unused cells and 179 unused wires.
+<suppressed ~23 debug messages>
+
+2.11. Executing OPT pass (performing simple optimizations).
+
+2.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 608 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 486 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 468 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 460 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 456 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~456 debug messages>
+Removed a total of 152 cells.
+
+2.11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~235 debug messages>
+
+2.11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 456 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 452 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 450 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 448 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 446 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+2.11.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 162 unused wires.
+<suppressed ~1 debug messages>
+
+2.11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~223 debug messages>
+
+2.11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 446 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.11.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.12. Executing FSM pass (extract and optimize FSM).
+
+2.12.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+2.12.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+2.12.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.12.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.12.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+2.12.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+2.12.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+2.12.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+2.13. Executing OPT pass (performing simple optimizations).
+
+2.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 446 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~223 debug messages>
+
+2.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 446 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $219 ($dff) from module top (D = $procmux$1040_Y, Q = \step, rval = 3'000).
+Adding EN signal on $auto$ff.cc:337:slice$1046 ($sdff) from module top (D = $25 [2:0], Q = \step).
+Adding SRST signal on $221 ($dff) from module top (D = $procmux$1032_Y, Q = \timer, rval = 21'000000000000000000000).
+Adding EN signal on $auto$ff.cc:337:slice$1050 ($sdff) from module top (D = $procmux$1030_Y, Q = \timer).
+Adding SRST signal on $223 ($dff) from module top (D = $procmux$1023_Y, Q = \count, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$1052 ($sdff) from module top (D = $34 [7:0], Q = \count).
+Adding SRST signal on $225 ($dff) from module top (D = $procmux$1017_Y, Q = \crc, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:337:slice$1056 ($sdff) from module top (D = $32 [7:0], Q = \crc).
+Adding EN signal on $227 ($dff) from module top (D = { \bits [110:0] \t$31 [1] }, Q = \bits).
+Adding EN signal on $230 ($dff) from module top (D = 1'1, Q = \fatal$28).
+Adding SRST signal on $232 ($dff) from module top (D = $procmux$1007_Y, Q = \out, rval = 2'00).
+Adding EN signal on $auto$ff.cc:337:slice$1064 ($sdff) from module top (D = $procmux$1005_Y, Q = \out).
+Adding SRST signal on $234 ($dff) from module top (D = $procmux$1001_Y, Q = \good, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1066 ($sdff) from module top (D = $procmux$999_Y, Q = \good).
+Adding SRST signal on $236 ($dff) from module top (D = $procmux$995_Y, Q = \seen, rval = 1'0).
+Adding EN signal on $auto$ff.cc:337:slice$1068 ($sdff) from module top (D = $45, Q = \seen).
+Adding SRST signal on $238 ($dff) from module top (D = $97 [21:0], Q = \age, rval = 22'0000000000000000000000).
+Adding EN signal on $240 ($dff) from module top (D = { \bits [95:88] \bits [103:96] }, Q = \last).
+Adding EN signal on $flatten\voter.$538 ($dff) from module top (D = $flatten\voter.$248, Q = \voter.word31).
+Adding EN signal on $flatten\voter.$536 ($dff) from module top (D = $flatten\voter.$247, Q = \voter.word30).
+Adding EN signal on $flatten\voter.$534 ($dff) from module top (D = $flatten\voter.$246, Q = \voter.word29).
+Adding EN signal on $flatten\voter.$532 ($dff) from module top (D = $flatten\voter.$245, Q = \voter.word28).
+Adding EN signal on $flatten\voter.$530 ($dff) from module top (D = $flatten\voter.$244, Q = \voter.word27).
+Adding EN signal on $flatten\voter.$528 ($dff) from module top (D = $flatten\voter.$243, Q = \voter.word26).
+Adding EN signal on $flatten\voter.$526 ($dff) from module top (D = $flatten\voter.$242, Q = \voter.word25).
+Adding EN signal on $flatten\voter.$524 ($dff) from module top (D = $flatten\voter.$241, Q = \voter.word24).
+Adding EN signal on $flatten\voter.$522 ($dff) from module top (D = $flatten\voter.$240, Q = \voter.word23).
+Adding EN signal on $flatten\voter.$520 ($dff) from module top (D = $flatten\voter.$239, Q = \voter.word22).
+Adding EN signal on $flatten\voter.$518 ($dff) from module top (D = $flatten\voter.$238, Q = \voter.word21).
+Adding EN signal on $flatten\voter.$516 ($dff) from module top (D = $flatten\voter.$237, Q = \voter.word20).
+Adding EN signal on $flatten\voter.$514 ($dff) from module top (D = $flatten\voter.$236, Q = \voter.word19).
+Adding EN signal on $flatten\voter.$512 ($dff) from module top (D = $flatten\voter.$235, Q = \voter.word18).
+Adding EN signal on $flatten\voter.$510 ($dff) from module top (D = $flatten\voter.$234, Q = \voter.word17).
+Adding EN signal on $flatten\voter.$508 ($dff) from module top (D = $flatten\voter.$233, Q = \voter.word16).
+Adding EN signal on $flatten\voter.$506 ($dff) from module top (D = $flatten\voter.$232, Q = \voter.word15).
+Adding EN signal on $flatten\voter.$504 ($dff) from module top (D = $flatten\voter.$231, Q = \voter.word14).
+Adding EN signal on $flatten\voter.$502 ($dff) from module top (D = $flatten\voter.$230, Q = \voter.word13).
+Adding EN signal on $flatten\voter.$500 ($dff) from module top (D = $flatten\voter.$229, Q = \voter.word12).
+Adding EN signal on $flatten\voter.$498 ($dff) from module top (D = $flatten\voter.$228, Q = \voter.word11).
+Adding EN signal on $flatten\voter.$496 ($dff) from module top (D = $flatten\voter.$227, Q = \voter.word10).
+Adding EN signal on $flatten\voter.$494 ($dff) from module top (D = $flatten\voter.$226, Q = \voter.word9).
+Adding EN signal on $flatten\voter.$492 ($dff) from module top (D = $flatten\voter.$225, Q = \voter.word8).
+Adding EN signal on $flatten\voter.$490 ($dff) from module top (D = $flatten\voter.$224, Q = \voter.word7).
+Adding EN signal on $flatten\voter.$488 ($dff) from module top (D = $flatten\voter.$223, Q = \voter.word6).
+Adding EN signal on $flatten\voter.$486 ($dff) from module top (D = $flatten\voter.$222, Q = \voter.word5).
+Adding EN signal on $flatten\voter.$484 ($dff) from module top (D = $flatten\voter.$221, Q = \voter.word4).
+Adding EN signal on $flatten\voter.$482 ($dff) from module top (D = $flatten\voter.$220, Q = \voter.word3).
+Adding EN signal on $flatten\voter.$480 ($dff) from module top (D = $flatten\voter.$219, Q = \voter.word2).
+Adding EN signal on $flatten\voter.$478 ($dff) from module top (D = $flatten\voter.$218, Q = \voter.word1).
+Adding EN signal on $flatten\voter.$476 ($dff) from module top (D = $flatten\voter.$217, Q = \voter.word0).
+
+2.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 24 unused cells and 24 unused wires.
+<suppressed ~25 debug messages>
+
+2.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~64 debug messages>
+
+2.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~191 debug messages>
+
+2.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 493 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 462 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~93 debug messages>
+Removed a total of 31 cells.
+
+2.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 63 unused wires.
+<suppressed ~1 debug messages>
+
+2.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.13.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.13.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~191 debug messages>
+
+2.13.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.13.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 462 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.13.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.13.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.13.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.13.23. Finished fast OPT passes. (There is nothing left to do.)
+
+2.14. Executing WREDUCE pass (reducing word size of cells).
+Removed top 29 address bits (of 32) from memory init port top.$auto$mem.cc:349:emit$696 ($auto$proc_rom.cc:155:do_switch$694).
+Removed top 5 bits (of 8) from port Y of cell top.$125 ($and).
+Removed top 5 bits (of 8) from port A of cell top.$125 ($and).
+Removed top 5 bits (of 8) from port B of cell top.$125 ($and).
+Removed top 1 bits (of 4) from port Y of cell top.$140 ($add).
+Removed top 1 bits (of 22) from port Y of cell top.$141 ($add).
+Removed top 6 bits (of 9) from port B of cell top.$147 ($xor).
+Removed top 1 bits (of 9) from port Y of cell top.$147 ($xor).
+Removed top 1 bits (of 9) from port A of cell top.$147 ($xor).
+Removed top 1 bits (of 9) from port Y of cell top.$149 ($add).
+Removed top 1 bits (of 6) from port Y of cell top.$150 ($add).
+Removed top 1 bits (of 17) from port Y of cell top.$167 ($add).
+Removed top 1 bits (of 23) from port Y of cell top.$212 ($add).
+Removed top 1 bits (of 3) from FF cell top.$217 ($dff).
+Removed top 2 bits (of 5) from port B of cell top.$flatten\voter.$procmux$914_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell top.$flatten\voter.$procmux$906_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell top.$flatten\voter.$procmux$898_CMP0 ($eq).
+Removed top 2 bits (of 5) from port B of cell top.$flatten\voter.$procmux$890_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$882_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$874_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$866_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$858_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$850_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$842_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$834_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell top.$flatten\voter.$procmux$826_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell top.$flatten\voter.$procmux$982_CMP0 ($eq).
+Removed top 3 bits (of 5) from port B of cell top.$flatten\voter.$procmux$983_CMP0 ($eq).
+Removed top 1 bits (of 2) from mux cell top.$flatten\voter.$371 ($mux).
+Removed top 4 bits (of 5) from port B of cell top.$flatten\voter.$procmux$984_CMP0 ($eq).
+Removed top 5 bits (of 8) from port Y of cell top.$124 ($not).
+Removed top 5 bits (of 8) from port A of cell top.$124 ($not).
+Removed top 1 bits (of 2) from wire top.$flatten\voter.$118.
+Removed top 1 bits (of 23) from wire top.$97.
+Removed top 1 bits (of 17) from wire top.$52.
+Removed top 1 bits (of 6) from wire top.$35.
+Removed top 1 bits (of 9) from wire top.$34.
+Removed top 1 bits (of 9) from wire top.$32.
+Removed top 1 bits (of 22) from wire top.$26.
+Removed top 1 bits (of 4) from wire top.$25.
+Removed top 5 bits (of 8) from wire top.$13.
+
+2.15. Executing PEEPOPT pass (run peephole optimizers).
+
+2.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 10 unused wires.
+<suppressed ~1 debug messages>
+
+2.17. Executing SHARE pass (SAT-based resource sharing).
+
+2.18. Executing TECHMAP pass (map to technology primitives).
+
+2.18.1. Executing Verilog-2005 frontend: /share/cmp2lut.v
+Parsing Verilog input from `/share/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+2.18.2. Continuing TECHMAP pass.
+Using template $paramod$254ef1516958dd5ebf9155b08a85a11a24f732fb\_90_lut_cmp_ for cells of type $lt.
+Using template $paramod$c9a92e14d98ab383d8fbb820f90777798d53de2a\_90_lut_cmp_ for cells of type $ge.
+Using template $paramod$33f260261250a7f8dd0a42c2152a4667f7d55def\_90_lut_cmp_ for cells of type $gt.
+No more expansions possible.
+<suppressed ~267 debug messages>
+
+2.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.20. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 15 unused wires.
+<suppressed ~1 debug messages>
+
+2.21. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module top:
+  creating $macc model for $flatten\voter.$348 ($add).
+  creating $macc model for $flatten\voter.$351 ($add).
+  creating $macc model for $flatten\voter.$357 ($add).
+  creating $macc model for $flatten\voter.$360 ($add).
+  creating $macc model for $flatten\voter.$366 ($add).
+  creating $macc model for $flatten\voter.$369 ($add).
+  creating $macc model for $212 ($add).
+  creating $macc model for $167 ($add).
+  creating $macc model for $150 ($add).
+  creating $macc model for $149 ($add).
+  creating $macc model for $141 ($add).
+  creating $macc model for $140 ($add).
+  merging $macc model for $flatten\voter.$366 into $flatten\voter.$369.
+  merging $macc model for $flatten\voter.$357 into $flatten\voter.$360.
+  merging $macc model for $flatten\voter.$348 into $flatten\voter.$351.
+  creating $alu model for $macc $150.
+  creating $alu model for $macc $167.
+  creating $alu model for $macc $212.
+  creating $alu model for $macc $flatten\voter.$369.
+  creating $alu model for $macc $149.
+  creating $alu model for $macc $flatten\voter.$360.
+  creating $alu model for $macc $141.
+  creating $alu model for $macc $flatten\voter.$351.
+  creating $alu model for $macc $140.
+  creating $alu model for $205 ($ge): new $alu
+  creating $alu model for $204 ($ge): new $alu
+  creating $alu model for $202 ($ge): new $alu
+  creating $alu model for $200 ($lt): new $alu
+  creating $alu model for $199 ($gt): new $alu
+  creating $alu model for $152 ($ge): new $alu
+  creating $alu model for $148 ($lt): new $alu
+  creating $alu cell for $148: $auto$alumacc.cc:578:replace_alu$1323
+  creating $alu cell for $152: $auto$alumacc.cc:578:replace_alu$1328
+  creating $alu cell for $199: $auto$alumacc.cc:578:replace_alu$1341
+  creating $alu cell for $200: $auto$alumacc.cc:578:replace_alu$1352
+  creating $alu cell for $202: $auto$alumacc.cc:578:replace_alu$1357
+  creating $alu cell for $204: $auto$alumacc.cc:578:replace_alu$1370
+  creating $alu cell for $205: $auto$alumacc.cc:578:replace_alu$1383
+  creating $alu cell for $140: $auto$alumacc.cc:578:replace_alu$1396
+  creating $alu cell for $flatten\voter.$351: $auto$alumacc.cc:578:replace_alu$1399
+  creating $alu cell for $141: $auto$alumacc.cc:578:replace_alu$1402
+  creating $alu cell for $flatten\voter.$360: $auto$alumacc.cc:578:replace_alu$1405
+  creating $alu cell for $149: $auto$alumacc.cc:578:replace_alu$1408
+  creating $alu cell for $flatten\voter.$369: $auto$alumacc.cc:578:replace_alu$1411
+  creating $alu cell for $212: $auto$alumacc.cc:578:replace_alu$1414
+  creating $alu cell for $167: $auto$alumacc.cc:578:replace_alu$1417
+  creating $alu cell for $150: $auto$alumacc.cc:578:replace_alu$1420
+  created 16 $alu and 0 $macc cells.
+
+2.22. Executing OPT pass (performing simple optimizations).
+
+2.22.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.22.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 488 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.22.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~191 debug messages>
+
+2.22.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.22.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 488 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.22.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 3 unused cells and 10 unused wires.
+<suppressed ~4 debug messages>
+
+2.22.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.22.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.22.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~191 debug messages>
+
+2.22.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.22.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 485 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.22.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.22.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.22.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.22.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.23. Executing MEMORY pass.
+
+2.23.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+2.23.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+2.23.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+2.23.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+2.23.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `$auto$proc_rom.cc:155:do_switch$694'[0] in module `\top':
+    no output FF found.
+Checking read port address `$auto$proc_rom.cc:155:do_switch$694'[0] in module `\top':
+    address FF has fully-defined init value, not supported.
+
+2.23.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.23.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+2.23.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+2.23.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.23.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+2.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.25. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory top.$auto$proc_rom.cc:155:do_switch$694
+<suppressed ~14 debug messages>
+
+2.26. Executing TECHMAP pass (map to technology primitives).
+
+2.26.1. Executing Verilog-2005 frontend: /share/ice40/brams_map.v
+Parsing Verilog input from `/share/ice40/brams_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_RAM4K_'.
+Successfully finished Verilog frontend.
+
+2.26.2. Executing Verilog-2005 frontend: /share/ice40/spram_map.v
+Parsing Verilog input from `/share/ice40/spram_map.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_SPRAM_'.
+Successfully finished Verilog frontend.
+
+2.26.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+2.27. Executing ICE40_BRAMINIT pass.
+
+2.28. Executing OPT pass (performing simple optimizations).
+
+2.28.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~123 debug messages>
+
+2.28.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 400 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 364 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~108 debug messages>
+Removed a total of 36 cells.
+
+2.28.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.28.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 148 unused wires.
+<suppressed ~1 debug messages>
+
+2.28.5. Finished fast OPT passes.
+
+2.29. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory $auto$proc_rom.cc:155:do_switch$694 in module \top:
+  created 8 $dff cells and 0 static cells of width 6.
+  read interface: 0 $dff and 7 $mux cells.
+  write interface: 0 write mux blocks.
+
+2.30. Executing OPT pass (performing simple optimizations).
+
+2.30.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~1 debug messages>
+
+2.30.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 369 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.30.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~37 debug messages>
+
+2.30.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][2][1]$1480:
+      Old ports: A=6'001111, B=6'001110, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$b$1473
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$b$1473 [0]
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$b$1473 [5:1] = 5'00111
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][2][0]$1477:
+      Old ports: A=6'111111, B=6'101111, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472 [4]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472 [5] $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472 [3:0] } = 5'11111
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][2][2]$1483:
+      Old ports: A=6'001100, B=6'001000, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475
+      New ports: A=1'1, B=1'0, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475 [2]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475 [5:3] $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475 [1:0] } = 5'00100
+    Consolidated identical input bits for $mux cell $146:
+      Old ports: A=3'000, B=3'111, Y=$31
+      New ports: A=1'0, B=1'1, Y=$31 [0]
+      New connections: $31 [2:1] = { $31 [0] $31 [0] }
+  Optimizing cells in module \top.
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$1474:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475, B=6'000000, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$b$1470
+      New ports: A={ 1'1 $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][1]$a$1475 [2] }, B=2'00, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$b$1470 [3:2]
+      New connections: { $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$b$1470 [5:4] $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$b$1470 [1:0] } = 4'0000
+    Consolidated identical input bits for $mux cell $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$1471:
+      Old ports: A=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472, B=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$b$1473, Y=$memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$a$1469
+      New ports: A={ 1'1 $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$a$1472 [4] 1'1 }, B={ 2'00 $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][1][0]$b$1473 [0] }, Y={ $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$a$1469 [5:4] $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$a$1469 [0] }
+      New connections: $memory$auto$proc_rom.cc:155:do_switch$694$rdmux[0][0][0]$a$1469 [3:1] = 3'111
+  Optimizing cells in module \top.
+Performed a total of 6 changes.
+
+2.30.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 369 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 367 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+2.30.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.30.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 11 unused wires.
+<suppressed ~1 debug messages>
+
+2.30.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.30.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.30.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~39 debug messages>
+
+2.30.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.30.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 367 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.30.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.30.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.30.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.30.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.31. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+2.32. Executing TECHMAP pass (map to technology primitives).
+
+2.32.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.32.2. Executing Verilog-2005 frontend: /share/ice40/arith_map.v
+Parsing Verilog input from `/share/ice40/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_ice40_alu'.
+Successfully finished Verilog frontend.
+
+2.32.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $sdffe.
+Using extmapper simplemap for cells of type $reduce_and.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $lut.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $or.
+Using template $paramod$befd47b1c77b68561d11d0cb61a0fae29b79f34c\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $dff.
+Using template $paramod$6df0329addda9228fcc2546de2aaf14ad26c98e1\_80_ice40_alu for cells of type $alu.
+Using template $paramod$b18e16801adf491a64caa0542270798e5d4ac6b6\_80_ice40_alu for cells of type $alu.
+Using template $paramod$8b1a36ab2238111d2a0f4cb4ef2e14f2a55fc1f9\_80_ice40_alu for cells of type $alu.
+Using template $paramod$dbcdc7e8aa1a4080cea2deda6fdc8772064f4d90\_80_ice40_alu for cells of type $alu.
+Using template $paramod$00298f3f8094950cb9a5ff2fda48d0d8bde8806c\_80_ice40_alu for cells of type $alu.
+Using template $paramod$f956edc9fe4df758d9fdb10bfc518a364c99e75e\_80_ice40_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_80_ice40_alu for cells of type $alu.
+Using template $paramod$93b49458bab1c00eb32aff458c583f46ff61e60f\_80_ice40_alu for cells of type $alu.
+Using template $paramod$c3cd1564c35d873179656addd6052d7ea8b6d991\_80_ice40_alu for cells of type $alu.
+Using template $paramod$080e6a70eb8bfa1ccf22d9718e795074645029a4\_80_ice40_alu for cells of type $alu.
+Using template $paramod$2af30114e9bd4ccb04dad757b3f0a8f6bf0615b0\_80_ice40_alu for cells of type $alu.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_80_ice40_alu for cells of type $alu.
+Using template $paramod$7e708ae28ab761f11d0fb59d3ffc72f6a4baf5d9\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $pmux.
+Using extmapper simplemap for cells of type $reduce_xor.
+Using extmapper simplemap for cells of type $pos.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000000010 for cells of type $fa.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~906 debug messages>
+
+2.33. Executing OPT pass (performing simple optimizations).
+
+2.33.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~683 debug messages>
+
+2.33.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2599 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 2417 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 2356 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 2340 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~777 debug messages>
+Removed a total of 259 cells.
+
+2.33.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.33.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 48 unused cells and 698 unused wires.
+<suppressed ~49 debug messages>
+
+2.33.5. Finished fast OPT passes.
+
+2.34. Executing ICE40_OPT pass (performing simple optimizations).
+
+2.34.1. Running ICE40 specific optimizations.
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1420.slice[0].carry: CO=\addr [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1417.slice[0].carry: CO=\last [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1414.slice[0].carry: CO=\age [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1408.slice[0].carry: CO=\count [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1402.slice[0].carry: CO=\timer [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1396.slice[0].carry: CO=\step [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1383.slice[0].carry: CO=\bits [83]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1370.slice[0].carry: CO=\bits [81]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1357.slice[0].carry: CO=\bits [80]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1352.slice[0].carry: CO=\bits [82]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1341.slice[0].carry: CO=\bits [82]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1328.slice[0].carry: CO=\age [6]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) top.$auto$alumacc.cc:578:replace_alu$1323.slice[0].carry: CO=\count [0]
+
+2.34.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.34.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2292 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 2291 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+2.34.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.34.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 6 unused cells and 0 unused wires.
+<suppressed ~6 debug messages>
+
+2.34.6. Rerunning OPT passes. (Removed registers in this run.)
+
+2.34.7. Running ICE40 specific optimizations.
+
+2.34.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.34.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2285 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.34.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.34.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.34.12. Finished OPT passes. (There is nothing left to do.)
+
+2.35. Executing DFFLEGALIZE pass (convert FFs and LATCHes to types supported by the target).
+
+2.36. Executing TECHMAP pass (map to technology primitives).
+
+2.36.1. Executing Verilog-2005 frontend: /share/ice40/ff_map.v
+Parsing Verilog input from `/share/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `$_DFF_N_'.
+Generating RTLIL representation for module `$_DFF_P_'.
+Generating RTLIL representation for module `$_DFFE_NP_'.
+Generating RTLIL representation for module `$_DFFE_PP_'.
+Generating RTLIL representation for module `$_DFF_NP0_'.
+Generating RTLIL representation for module `$_DFF_NP1_'.
+Generating RTLIL representation for module `$_DFF_PP0_'.
+Generating RTLIL representation for module `$_DFF_PP1_'.
+Generating RTLIL representation for module `$_DFFE_NP0P_'.
+Generating RTLIL representation for module `$_DFFE_NP1P_'.
+Generating RTLIL representation for module `$_DFFE_PP0P_'.
+Generating RTLIL representation for module `$_DFFE_PP1P_'.
+Generating RTLIL representation for module `$_SDFF_NP0_'.
+Generating RTLIL representation for module `$_SDFF_NP1_'.
+Generating RTLIL representation for module `$_SDFF_PP0_'.
+Generating RTLIL representation for module `$_SDFF_PP1_'.
+Generating RTLIL representation for module `$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+2.36.2. Continuing TECHMAP pass.
+Using template $_SDFFCE_PP0P_ for cells of type $_SDFFCE_PP0P_.
+Using template $_DFF_P_ for cells of type $_DFF_P_.
+Using template $_DFFE_PP_ for cells of type $_DFFE_PP_.
+Using template $_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+No more expansions possible.
+<suppressed ~652 debug messages>
+
+2.37. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~4 debug messages>
+
+2.38. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1396.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1402.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1408.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1414.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1417.slice[0].carry ($lut).
+Mapping top.$auto$alumacc.cc:578:replace_alu$1420.slice[0].carry ($lut).
+
+2.39. Executing ICE40_OPT pass (performing simple optimizations).
+
+2.39.1. Running ICE40 specific optimizations.
+
+2.39.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~143 debug messages>
+
+2.39.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2355 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 2287 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~204 debug messages>
+Removed a total of 68 cells.
+
+2.39.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.39.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 2 unused cells and 3267 unused wires.
+<suppressed ~3 debug messages>
+
+2.39.6. Rerunning OPT passes. (Removed registers in this run.)
+
+2.39.7. Running ICE40 specific optimizations.
+
+2.39.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~2 debug messages>
+
+2.39.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2285 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.39.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.39.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.39.12. Rerunning OPT passes. (Removed registers in this run.)
+
+2.39.13. Running ICE40 specific optimizations.
+
+2.39.14. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.39.15. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 2285 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.39.16. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.39.17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.39.18. Finished OPT passes. (There is nothing left to do.)
+
+2.40. Executing CHECK pass (checking for obvious problems).
+Checking module top...
+Found and reported 0 problems.
+
+2.41. Executing TECHMAP pass (map to technology primitives).
+
+2.41.1. Executing Verilog-2005 frontend: /share/ice40/latches_map.v
+Parsing Verilog input from `/share/ice40/latches_map.v' to AST representation.
+Generating RTLIL representation for module `$_DLATCH_N_'.
+Generating RTLIL representation for module `$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+2.41.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+2.42. Executing Verilog-2005 frontend: /share/ice40/abc9_model.v
+Parsing Verilog input from `/share/ice40/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ICE40_CARRY_WRAPPER'.
+Successfully finished Verilog frontend.
+
+2.43. Executing ABC9 pass.
+
+2.43.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.3. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module top.
+Found 0 SCCs.
+
+2.43.4. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.5. Executing TECHMAP pass (map to technology primitives).
+
+2.43.5.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.43.5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~130 debug messages>
+
+2.43.6. Executing OPT pass (performing simple optimizations).
+
+2.43.6.1. Executing OPT_EXPR pass (perform const folding).
+
+2.43.6.2. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.43.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Removed 0 multiplexer ports.
+
+2.43.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+Performed a total of 0 changes.
+
+2.43.6.5. Executing OPT_MERGE pass (detect identical cells).
+Removed a total of 0 cells.
+
+2.43.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.43.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+
+2.43.6.8. Executing OPT_EXPR pass (perform const folding).
+
+2.43.6.9. Finished fast OPT passes. (There is nothing left to do.)
+
+2.43.7. Executing TECHMAP pass (map to technology primitives).
+
+2.43.7.1. Executing Verilog-2005 frontend: /share/abc9_map.v
+Parsing Verilog input from `/share/abc9_map.v' to AST representation.
+Lexer warning: The SystemVerilog keyword `bit' (at /share/abc9_map.v:35) is not recognized unless read_verilog is called with -sv!
+Generating RTLIL representation for module `$__ABC9_BARRIER_MAP'.
+Successfully finished Verilog frontend.
+
+2.43.7.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~3 debug messages>
+
+2.43.8. Executing Verilog-2005 frontend: /share/abc9_model.v
+Parsing Verilog input from `/share/abc9_model.v' to AST representation.
+Generating RTLIL representation for module `$__ABC9_DELAY'.
+Generating RTLIL representation for module `$__ABC9_BARRIER'.
+Generating RTLIL representation for module `$__ABC9_SCC_BREAKER'.
+Generating RTLIL representation for module `$__DFF_N__$abc9_flop'.
+Generating RTLIL representation for module `$__DFF_P__$abc9_flop'.
+Successfully finished Verilog frontend.
+
+2.43.9. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~698 debug messages>
+
+2.43.10. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.11. Executing ABC9_OPS pass (helper functions for ABC9).
+<suppressed ~2 debug messages>
+
+2.43.12. Executing TECHMAP pass (map to technology primitives).
+
+2.43.12.1. Executing Verilog-2005 frontend: /share/techmap.v
+Parsing Verilog input from `/share/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `$__div_mod_u'.
+Generating RTLIL representation for module `$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Generating RTLIL representation for module `$connect'.
+Generating RTLIL representation for module `$input_port'.
+Successfully finished Verilog frontend.
+
+2.43.12.2. Continuing TECHMAP pass.
+Using template $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1 for cells of type $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1.
+Using template $paramod\SB_LUT4\LUT_INIT=16'0110100110010110 for cells of type SB_LUT4.
+Using template SB_CARRY for cells of type SB_CARRY.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $logic_and.
+Using extmapper simplemap for cells of type $logic_or.
+No more expansions possible.
+<suppressed ~151 debug messages>
+
+2.43.13. Executing OPT pass (performing simple optimizations).
+
+2.43.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+<suppressed ~4 debug messages>
+
+2.43.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 30 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 20 cells of `\top'.
+Finding duplicate cells in `\top'.
+Computing hashes of 18 cells of `\top'.
+Finding duplicate cells in `\top'.
+<suppressed ~29 debug messages>
+Removed a total of 12 cells.
+
+2.43.13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.43.13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.43.13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 18 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.43.13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.43.13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+Removed 0 unused cells and 24 unused wires.
+<suppressed ~1 debug messages>
+
+2.43.13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.43.13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+2.43.13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \top..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+2.43.13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \top.
+Performed a total of 0 changes.
+
+2.43.13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\top'.
+Computing hashes of 18 cells of `\top'.
+Finding duplicate cells in `\top'.
+Removed a total of 0 cells.
+
+2.43.13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+2.43.13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top..
+
+2.43.13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module top.
+
+2.43.13.16. Finished fast OPT passes. (There is nothing left to do.)
+
+2.43.14. Executing AIGMAP pass (map logic to AIG).
+Module top: replaced 784 cells with 3581 new cells, skipped 2197 cells.
+  replaced 4 cell types:
+      43 $_MUX_
+       2 $_ORNOT_
+     633 $_OR_
+     106 $_XOR_
+  not replaced 10 cell types:
+     601 $_AND_
+     156 $_NOT_
+       1 $scopeinfo
+     113 $paramod$__ICE40_CARRY_WRAPPER\LUT=16'0110100110010110\I3_IS_CI=1'1
+      66 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000011001011
+     630 $paramod$__ABC9_DELAY\DELAY=32'00000000000000000000000000010101
+      19 SB_DFF
+     545 SB_DFFE
+      22 SB_DFFSR
+      44 SB_DFFESR
+
+2.43.14.1. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.14.2. Executing ABC9_OPS pass (helper functions for ABC9).
+
+2.43.14.3. Executing XAIGER2 backend.
+<suppressed ~1450 debug messages>
+Extracted 3224 AND gates and 0 wires from module `top' to a netlist network with 1558 inputs and 3195 outputs.
+
+2.43.14.4. Executing ABC9_EXE pass (technology mapping using ABC9).
+
+2.43.14.5. Executing ABC9.
+Running ABC command: "/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1

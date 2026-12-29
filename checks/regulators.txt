@@ -1,0 +1,9 @@
+stderr Warning: can't find the initialization file spinit.
+PASS 36 ngspice runs match idealized droop within 4 mV. Screen failures are recorded.
+PASS 6 harness maps, six module pin maps, dividers, frequency settings and effective output banks
+5V trials 48 min low/high margin mV 181.2 107.24
+3V3 trials 48 min low/high margin mV 10.06 151.34
+1V8 trials 48 min low/high margin mV 17.16 66.93
+PASS 144 ngspice ordered transfers with specified static source bounds
+PASS 30000 seeded static tolerance and interruption samples, seed 6007
+PASS 180 steady-state budget rows. Largest assumed input W 4.0177

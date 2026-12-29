@@ -1,0 +1,89 @@
+Source,Pin,Net,Destination
+Node J1,1,H0,Bridge J1.1
+Node J1,2,H1,Bridge J1.2
+Node J1,3,H2,Bridge J1.3
+Node J1,4,H3,Bridge J1.4
+Node J1,5,GND,Bridge J1.5
+Node J1,6,AUX,Bridge J1.6
+Node J2,1,H4,Bridge J2.1
+Node J2,2,H5,Bridge J2.2
+Node J2,3,READY,Bridge J2.3
+Node J2,4,SETTLE,Bridge J2.4
+Node J2,5,GND,Bridge J2.5
+Node J3,1,CS,Bridge J3.1
+Node J3,2,SCLK,Bridge J3.2
+Node J3,3,MOSI,Bridge J3.3
+Node J3,4,ALARM,Bridge J3.4
+Node J3,5,GND,Bridge J3.5
+Node J4,1,D0,Bridge J4.1
+Node J4,2,D1,Bridge J4.2
+Node J4,3,LIVE,Bridge J4.3
+Node J4,4,DONE,Bridge J4.4
+Node J4,5,GND,Bridge J4.5
+Node J5,1,AUX,3.3 V always-on
+Node J5,2,GND,GND
+Node J5,3,CORE,1.2 V
+Node J5,4,GND,GND
+Node J5,5,VPP,2.5 V
+Node J5,6,GND,GND
+Node J6,1,RESET,CRESET low
+Node J6,2,CDONE,CDONE
+Node J6,3,SS,SS
+Node J6,4,SCK,SCK
+Node J6,5,SI,SI
+Node J6,6,SO,SO
+Node J6,7,GND,GND
+Node J6,8,AUX,VTref
+Node J7,1,REQ,Main R11.1
+Node J7,2,GND,GND
+Node J7,3,RA,Main R14.2
+Node J7,4,RB,Main R15.2
+Node J7,5,RC,Main R16.2
+Node J7,6,GND,GND
+Node J8,1,LANE,Main J2.5
+Node J8,2,GND,Main J2.6
+Bridge J5,1,CS,EPS meter
+Bridge J5,2,SCK,EPS meter
+Bridge J5,3,GND,EPS meter
+Bridge J5,4,MOSI,EPS meter
+Bridge J5,5,unconnected-(J5-P5-Pad5),Open
+Bridge J5,6,GND,EPS meter
+Bridge J6,1,READY,EPS ready / settle
+Bridge J6,2,SETTLE,EPS ready / settle
+Bridge J6,3,GND,EPS ready / settle
+Bridge J7,1,D0,Advisory monitor
+Bridge J7,2,D1,Advisory monitor
+Bridge J7,3,LIVE,Advisory monitor
+Bridge J7,4,ALARM,Advisory monitor
+Bridge J7,5,DONE,Advisory monitor
+Bridge J7,6,GND,Advisory monitor
+Bridge J10,1,EN0,Pack J10.1
+Bridge J10,2,GND,Pack J10.2
+Bridge J11,1,EN1,Pack J11.1
+Bridge J11,2,GND,Pack J11.2
+Bridge J12,1,EN2,Pack J12.1
+Bridge J12,2,GND,Pack J12.2
+Bridge J13,1,EN3,Pack J13.1
+Bridge J13,2,GND,Pack J13.2
+Bridge J14,1,EN4,Pack J14.1
+Bridge J14,2,GND,Pack J14.2
+Bridge J15,1,EN5,Pack J15.1
+Bridge J15,2,GND,Pack J15.2
+Main J3,2,INA,Pack J3.2
+Main J3,3,GND,Pack J3.3
+Main J3,4,5VA,Pack J3.4
+Main J4,2,INB,Pack J4.2
+Main J4,3,GND,Pack J4.3
+Main J4,4,5VB,Pack J4.4
+Main J5,2,INA,Pack J5.2
+Main J5,3,GND,Pack J5.3
+Main J5,4,3V3A,Pack J5.4
+Main J6,2,INB,Pack J6.2
+Main J6,3,GND,Pack J6.3
+Main J6,4,3V3B,Pack J6.4
+Main J7,2,INA,Pack J7.2
+Main J7,3,GND,Pack J7.3
+Main J7,4,1V8A,Pack J7.4
+Main J8,2,INB,Pack J8.2
+Main J8,3,GND,Pack J8.3
+Main J8,4,1V8B,Pack J8.4

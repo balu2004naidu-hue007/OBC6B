@@ -1,0 +1,48 @@
+Coupled rail model, ideal regulated outputs with dropout ceiling
+Vin raw 0 12
+Rin raw bus .05
+Rfa bus a .08
+Rfb bus b .08
+Ca a 0 12m
+Cb b 0 12m
+Va1 x 0 PWL(0 1 100u 1 100.01u 0)
+Vb1 y 0 PWL(0 0 120u 0 120.01u 1)
+.model mux SW(Ron=.18 Roff=1G Vt=.5 Vh=.01)
+Bb0 srcb0 0 V=min(5.194273468730731,V(b)-.45)
+Vsb0 srcb0 ub0 0
+Sb0 ub0 z0 x 0 mux
+Bib0 b 0 I=.005+max(0,I(Vsb0))*V(srcb0)/(.55*max(1,V(b)))
+Ba0 srca0 0 V=min(5.194273468730731,V(a)-.45)
+Vsa0 srca0 ua0 0
+Sa0 ua0 z0 y 0 mux
+Bia0 a 0 I=.005+max(0,I(Vsa0))*V(srca0)/(.55*max(1,V(a)))
+R0 z0 l0 0.2492822
+Re0 z0 c0 .03
+C0 c0 0 70.5u
+I0 l0 0 PWL(0 0.06 40u 0.06 42u 0.12)
+Bb1 srcb1 0 V=min(3.451615612852853,V(b)-.45)
+Vsb1 srcb1 ub1 0
+Sb1 ub1 z1 x 0 mux
+Bib1 b 0 I=.005+max(0,I(Vsb1))*V(srcb1)/(.55*max(1,V(b)))
+Ba1 srca1 0 V=min(3.451615612852853,V(a)-.45)
+Vsa1 srca1 ua1 0
+Sa1 ua1 z1 y 0 mux
+Bia1 a 0 I=.005+max(0,I(Vsa1))*V(srca1)/(.55*max(1,V(a)))
+R1 z1 l1 0.25110920000000003
+Re1 z1 c1 .03
+C1 c1 0 164.5u
+I1 l1 0 PWL(0 0.16 40u 0.16 42u 0.32)
+Bb2 srcb2 0 V=min(1.8558678669181683,V(b)-.45)
+Vsb2 srcb2 ub2 0
+Sb2 ub2 z2 x 0 mux
+Bib2 b 0 I=.005+max(0,I(Vsb2))*V(srcb2)/(.55*max(1,V(b)))
+Ba2 srca2 0 V=min(1.8558678669181683,V(a)-.45)
+Vsa2 srca2 ua2 0
+Sa2 ua2 z2 y 0 mux
+Bia2 a 0 I=.005+max(0,I(Vsa2))*V(srca2)/(.55*max(1,V(a)))
+R2 z2 l2 0.2299664
+Re2 z2 c2 .03
+C2 c2 0 70.5u
+I2 l2 0 PWL(0 0.04 40u 0.04 42u 0.08)
+.tran .1u 400u
+.end

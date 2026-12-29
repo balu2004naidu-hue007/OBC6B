@@ -1,0 +1,14 @@
+Rev D transfer sensitivity 1V8
+VA a 0 1.872
+VB b 0 1.872
+V1 x 0 PWL(0 1 10u 1 10.01u 0)
+V2 y 0 PWL(0 0 30u 0 30.009999999999998u 1)
+Sa a bank x 0 mux
+Sb b bank y 0 mux
+.model mux SW(Ron=0.17433500000000002 Roff=1G Vt=.5 Vh=.01)
+Resr bank c .03
+Cbank c 0 112.80000000000001u
+Rroute bank load 0.0603074
+Iload load 0 0.08
+.tran 0.05u 100u
+.end

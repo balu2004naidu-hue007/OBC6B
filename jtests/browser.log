@@ -1,0 +1,20 @@
+reg 106
+mb 76
+bridge 35
+node 70
+loading 360
+isolated
+majority
+lost
+trip
+common
+nominal
+PASS 360 all mission controls
+loading 1280
+isolated
+majority
+lost
+trip
+common
+nominal
+PASS 1280 all mission controls

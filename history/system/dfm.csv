@@ -1,0 +1,4 @@
+board,width_mm,spacing_mm,drill_mm,vias,annulus_mm
+OBC6B,0.169999,0.2,0.3,192,0.15
+PowerPack,0.16,0.2,0.3,108,0.15
+Bridge,0.2,0.2,0.3,41,0.15

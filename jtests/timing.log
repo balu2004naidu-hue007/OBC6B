@@ -1,0 +1,348 @@
+Info: constrained 'clk' to bel 'X12/Y31/io1'
+Info: constrained 'hold[0]' to bel 'X9/Y0/io0'
+Info: constrained 'hold[1]' to bel 'X8/Y0/io0'
+Info: constrained 'hold[2]' to bel 'X6/Y0/io0'
+Info: constrained 'hold[3]' to bel 'X7/Y0/io1'
+Info: constrained 'hold[4]' to bel 'X9/Y0/io1'
+Info: constrained 'hold[5]' to bel 'X6/Y0/io1'
+Info: constrained 'ready' to bel 'X5/Y0/io0'
+Info: constrained 'settle' to bel 'X7/Y0/io0'
+Info: constrained 'cs' to bel 'X9/Y31/io0'
+Info: constrained 'sck' to bel 'X8/Y31/io1'
+Info: constrained 'mosi' to bel 'X13/Y31/io1'
+Info: constrained 'alarm' to bel 'X16/Y31/io1'
+Info: constrained 'level[0]' to bel 'X8/Y31/io0'
+Info: constrained 'level[1]' to bel 'X9/Y31/io1'
+Info: constrained 'live' to bel 'X16/Y31/io0'
+Info: constrained 'done' to bel 'X17/Y31/io0'
+Info: constrained 'req' to bel 'X13/Y0/io1'
+Info: constrained 'rx[0]' to bel 'X15/Y0/io0'
+Info: constrained 'rx[1]' to bel 'X16/Y0/io0'
+Info: constrained 'rx[2]' to bel 'X17/Y0/io0'
+Info: constrained 'en[0]' to bel 'X18/Y0/io0'
+Info: constrained 'en[1]' to bel 'X19/Y0/io0'
+Info: constrained 'en[2]' to bel 'X22/Y0/io1'
+Info: constrained 'fan[0]' to bel 'X21/Y0/io1'
+Info: constrained 'fan[1]' to bel 'X19/Y0/io1'
+Info: constrained 'fan[2]' to bel 'X18/Y0/io1'
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:      531 LCs used as LUT4 only
+Info:      314 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:      352 LCs used as DFF only
+Info: Packing carries..
+Info:       59 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        1 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 668)
+Info: promoting idx$74_SB_DFFESR_Q_2_D_SB_LUT4_O_I2_SB_LUT4_I1_I3_SB_LUT4_O_I1_SB_LUT4_I3_O_SB_LUT4_I3_O [cen] (fanout 48)
+Info: promoting wait$37_SB_DFFESS_Q_3_D_SB_LUT4_O_I0_SB_LUT4_I3_2_O_SB_LUT4_I3_O [cen] (fanout 48)
+Info: promoting wait$57_SB_DFFESS_Q_3_D_SB_LUT4_O_I0_SB_LUT4_I3_2_O_SB_LUT4_I3_O [cen] (fanout 48)
+Info: Constraining chains...
+Info:       62 LCs used to legalise carry chains.
+Info: Checksum: 0x56eb854a
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:    1342/   5280    25%
+Info: 	        ICESTORM_RAM:       1/     30     3%
+Info: 	               SB_IO:      27/     39    69%
+Info: 	               SB_GB:       4/      8    50%
+Info: 	        ICESTORM_PLL:       0/      1     0%
+Info: 	         SB_WARMBOOT:       0/      1     0%
+Info: 	        ICESTORM_DSP:       0/      8     0%
+Info: 	      ICESTORM_HFOSC:       0/      1     0%
+Info: 	      ICESTORM_LFOSC:       0/      1     0%
+Info: 	              SB_I2C:       0/      2     0%
+Info: 	              SB_SPI:       0/      2     0%
+Info: 	              IO_I3C:       0/      2     0%
+Info: 	         SB_LEDDA_IP:       0/      1     0%
+Info: 	         SB_RGBA_DRV:       0/      1     0%
+Info: 	      ICESTORM_SPRAM:       0/      4     0%
+
+Info: Placed 27 cells based on constraints.
+Info: Creating initial analytic placement for 1018 cells, random placement wirelen = 31547.
+Info:     at initial placer iter 0, wirelen = 576
+Info:     at initial placer iter 1, wirelen = 489
+Info:     at initial placer iter 2, wirelen = 485
+Info:     at initial placer iter 3, wirelen = 475
+Info: Running main analytical placer, max placement attempts per cell = 235984.
+Info:     at iteration #1, type ALL: wirelen solved = 480, spread = 5173, legal = 5849; time = 0.64s
+Info:     at iteration #2, type ALL: wirelen solved = 698, spread = 4047, legal = 4890; time = 0.35s
+Info:     at iteration #3, type ALL: wirelen solved = 942, spread = 3436, legal = 4430; time = 0.53s
+Info:     at iteration #4, type ALL: wirelen solved = 1029, spread = 3288, legal = 4248; time = 0.54s
+Info:     at iteration #5, type ALL: wirelen solved = 1144, spread = 3403, legal = 4189; time = 0.36s
+Info:     at iteration #6, type ALL: wirelen solved = 1230, spread = 3181, legal = 3852; time = 0.36s
+Info:     at iteration #7, type ALL: wirelen solved = 1295, spread = 3083, legal = 3774; time = 0.17s
+Info:     at iteration #8, type ALL: wirelen solved = 1357, spread = 3150, legal = 3767; time = 0.16s
+Info:     at iteration #9, type ALL: wirelen solved = 1440, spread = 3292, legal = 3849; time = 0.29s
+Info:     at iteration #10, type ALL: wirelen solved = 1527, spread = 3015, legal = 3727; time = 0.31s
+Info:     at iteration #11, type ALL: wirelen solved = 1445, spread = 3281, legal = 3850; time = 0.30s
+Info:     at iteration #12, type ALL: wirelen solved = 1565, spread = 3129, legal = 3946; time = 0.47s
+Info:     at iteration #13, type ALL: wirelen solved = 1520, spread = 3100, legal = 3931; time = 0.77s
+Info:     at iteration #14, type ALL: wirelen solved = 1476, spread = 3648, legal = 3896; time = 0.98s
+Info:     at iteration #15, type ALL: wirelen solved = 1601, spread = 3117, legal = 3633; time = 0.50s
+Info:     at iteration #16, type ALL: wirelen solved = 1560, spread = 2930, legal = 3804; time = 0.47s
+Info:     at iteration #17, type ALL: wirelen solved = 1555, spread = 3457, legal = 3807; time = 0.49s
+Info:     at iteration #18, type ALL: wirelen solved = 1749, spread = 3229, legal = 3694; time = 0.45s
+Info:     at iteration #19, type ALL: wirelen solved = 1749, spread = 3079, legal = 3923; time = 0.35s
+Info:     at iteration #20, type ALL: wirelen solved = 1694, spread = 3575, legal = 4004; time = 0.38s
+Info: HeAP Placer Time: 10.75s
+Info:   of which solving equations: 3.58s
+Info:   of which spreading cells: 0.17s
+Info:   of which strict legalisation: 6.27s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 477, wirelen = 3633
+Info:   at iteration #5: temp = 0.000000, timing cost = 665, wirelen = 3029
+Info:   at iteration #10: temp = 0.000000, timing cost = 649, wirelen = 2804
+Info:   at iteration #15: temp = 0.000000, timing cost = 591, wirelen = 2689
+Info:   at iteration #20: temp = 0.000000, timing cost = 590, wirelen = 2589
+Info:   at iteration #25: temp = 0.000000, timing cost = 591, wirelen = 2530
+Info:   at iteration #25: temp = 0.000000, timing cost = 589, wirelen = 2530 
+Info: SA placement time 3.63s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 32.49 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 7.29 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 4.67 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 29.47 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 5 endpoint(s)
+Info:          + represents [1,5) endpoint(s)
+Info: [ 52557,  53940) |**+
+Info: [ 53940,  55323) |+
+Info: [ 55323,  56706) |***********+
+Info: [ 56706,  58089) |***********+
+Info: [ 58089,  59472) |****************************** 
+Info: [ 59472,  60855) |******************+
+Info: [ 60855,  62238) |********+
+Info: [ 62238,  63621) |*********+
+Info: [ 63621,  65004) |*********+
+Info: [ 65004,  66387) |*******+
+Info: [ 66387,  67770) |*************+
+Info: [ 67770,  69153) |***********+
+Info: [ 69153,  70536) |******+
+Info: [ 70536,  71919) |*******************+
+Info: [ 71919,  73302) |*********+
+Info: [ 73302,  74685) |*******************+
+Info: [ 74685,  76068) |**************************+
+Info: [ 76068,  77451) |***********************************************+
+Info: [ 77451,  78834) |*****************************************************+
+Info: [ 78834,  80217) |************************************************************ 
+Info: Checksum: 0x78bd4759
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 3924 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:       1000 |      115        857 |  115   857 |      3048|       0.67       0.67|
+Info:       2000 |      364       1553 |  249   696 |      2338|       0.38       1.05|
+Info:       3000 |      574       2248 |  210   695 |      1572|       0.63       1.68|
+Info:       4000 |      660       3085 |   86   837 |       668|       0.20       1.88|
+Info:       4769 |      741       3745 |   81   660 |         0|       0.67       2.56|
+Info: Routing complete.
+Info: Router1 time 2.56s
+Info: Checksum: 0x77aeab71
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source wait$37_SB_DFFESS_Q_2_D_SB_LUT4_O_LC.O
+Info:    routing  1.76  3.15 Net wait$37[0] (9,2) -> (9,3)
+Info:                          Sink $nextpnr_ICESTORM_LC_28.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:36
+Info:      logic  0.68  3.83 Source $nextpnr_ICESTORM_LC_28.COUT
+Info:    routing  0.00  3.83 Net $nextpnr_ICESTORM_LC_28$O (9,3) -> (9,3)
+Info:                          Sink wait$37_SB_DFFESS_Q_1_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  4.10 Source wait$37_SB_DFFESS_Q_1_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  4.77 Net $nextpnr_ICESTORM_LC_29$I3 (9,3) -> (9,3)
+Info:                          Sink $nextpnr_ICESTORM_LC_29.I3
+Info:      logic  0.87  5.64 Source $nextpnr_ICESTORM_LC_29.O
+Info:    routing  1.76  7.40 Net wait$37_SB_DFFESR_Q_3_D_SB_LUT4_O_I3 (9,3) -> (8,2)
+Info:                          Sink $nextpnr_ICESTORM_LC_30.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.68  8.08 Source $nextpnr_ICESTORM_LC_30.COUT
+Info:    routing  0.00  8.08 Net $nextpnr_ICESTORM_LC_30$O (8,2) -> (8,2)
+Info:                          Sink wait$37_SB_DFFESR_Q_3_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  8.35 Source wait$37_SB_DFFESR_Q_3_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  9.02 Net $nextpnr_ICESTORM_LC_31$I3 (8,2) -> (8,2)
+Info:                          Sink $nextpnr_ICESTORM_LC_31.I3
+Info:      logic  0.87  9.89 Source $nextpnr_ICESTORM_LC_31.O
+Info:    routing  1.76  11.65 Net wait$37_SB_DFFESR_Q_1_D_SB_LUT4_O_I3 (8,2) -> (9,2)
+Info:                          Sink $nextpnr_ICESTORM_LC_32.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.68  12.33 Source $nextpnr_ICESTORM_LC_32.COUT
+Info:    routing  0.00  12.33 Net $nextpnr_ICESTORM_LC_32$O (9,2) -> (9,2)
+Info:                          Sink wait$37_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  12.60 Source wait$37_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  13.27 Net $nextpnr_ICESTORM_LC_33$I3 (9,2) -> (9,2)
+Info:                          Sink $nextpnr_ICESTORM_LC_33.I3
+Info:      logic  0.87  14.14 Source $nextpnr_ICESTORM_LC_33.O
+Info:    routing  1.76  15.90 Net wait$37_SB_DFFESS_Q_3_D_SB_LUT4_O_I0[3] (9,2) -> (9,1)
+Info:                          Sink $nextpnr_ICESTORM_LC_34.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.68  16.58 Source $nextpnr_ICESTORM_LC_34.COUT
+Info:    routing  0.00  16.58 Net $nextpnr_ICESTORM_LC_34$O (9,1) -> (9,1)
+Info:                          Sink wait$37_SB_DFFESS_Q_3_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  16.85 Source wait$37_SB_DFFESS_Q_3_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  17.52 Net $nextpnr_ICESTORM_LC_35$I3 (9,1) -> (9,1)
+Info:                          Sink $nextpnr_ICESTORM_LC_35.I3
+Info:      logic  0.87  18.39 Source $nextpnr_ICESTORM_LC_35.O
+Info:    routing  1.76  20.15 Net wait$37_SB_DFFESS_Q_D_SB_LUT4_O_I3 (9,1) -> (10,1)
+Info:                          Sink $nextpnr_ICESTORM_LC_36.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.68  20.83 Source $nextpnr_ICESTORM_LC_36.COUT
+Info:    routing  0.00  20.83 Net $nextpnr_ICESTORM_LC_36$O (10,1) -> (10,1)
+Info:                          Sink wait$37_SB_DFFESS_Q_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  21.10 Source wait$37_SB_DFFESS_Q_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  21.77 Net $nextpnr_ICESTORM_LC_37$I3 (10,1) -> (10,1)
+Info:                          Sink $nextpnr_ICESTORM_LC_37.I3
+Info:      logic  0.87  22.64 Source $nextpnr_ICESTORM_LC_37.O
+Info:    routing  2.41  25.05 Net wait$37_SB_DFFESR_Q_2_D_SB_LUT4_O_I3 (10,1) -> (10,3)
+Info:                          Sink $nextpnr_ICESTORM_LC_38.I1
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      logic  0.68  25.72 Source $nextpnr_ICESTORM_LC_38.COUT
+Info:    routing  0.00  25.72 Net $nextpnr_ICESTORM_LC_38$O (10,3) -> (10,3)
+Info:                          Sink wait$37_SB_DFFESR_Q_2_D_SB_LUT4_O_LC.CIN
+Info:      logic  0.28  26.00 Source wait$37_SB_DFFESR_Q_2_D_SB_LUT4_O_LC.COUT
+Info:    routing  0.66  26.66 Net $nextpnr_ICESTORM_LC_39$I3 (10,3) -> (10,3)
+Info:                          Sink $nextpnr_ICESTORM_LC_39.I3
+Info:      logic  0.87  27.54 Source $nextpnr_ICESTORM_LC_39.O
+Info:    routing  1.76  29.30 Net wait$37_SB_DFFESR_Q_D_SB_LUT4_O_I3 (10,3) -> (11,3)
+Info:                          Sink wait$37_SB_DFFESR_Q_D_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:43
+Info:                               /share/ice40/arith_map.v:62.5-70.4
+Info:                               /share/ice40/abc9_model.v:4.9-4.11
+Info:      setup  0.82  30.12 Source wait$37_SB_DFFESR_Q_D_SB_LUT4_O_LC.I3
+Info: 13.18 ns logic, 16.95 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> '<async>':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source req$sb_io.D_IN_0
+Info:    routing  3.49  3.49 Net req$SB_IO_IN (13,0) -> (18,1)
+Info:                          Sink fan_SB_LUT4_O_2_LC.I2
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:7
+Info:      logic  1.21  4.70 Source fan_SB_LUT4_O_2_LC.O
+Info:    routing  2.95  7.65 Net fan[0]$SB_IO_OUT (18,1) -> (21,0)
+Info:                          Sink fan[0]$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:7
+Info: 1.21 ns logic, 6.45 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source sck$sb_io.D_IN_0
+Info:    routing  4.99  4.99 Net sck$SB_IO_IN (8,31) -> (4,17)
+Info:                          Sink t$105_SB_DFF_Q_2_DFFLC.I0
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:7
+Info:      setup  1.23  6.22 Source t$105_SB_DFF_Q_2_DFFLC.I0
+Info: 1.23 ns logic, 4.99 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info:       type curr  total name
+Info:   clk-to-q  1.39  1.39 Source voter.rp.0.0_RDATA_4_SB_DFF_Q_DFFLC.O
+Info:    routing  1.76  3.15 Net voter.rp.0.0_RDATA_4[0] (5,12) -> (5,12)
+Info:                          Sink voter.rp.0.0_RDATA_SB_LUT4_O_LC.I1
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  1.23  4.38 Source voter.rp.0.0_RDATA_SB_LUT4_O_LC.O
+Info:    routing  1.76  6.14 Net voter.rp.0.0_RDATA[3] (5,12) -> (5,13)
+Info:                          Sink voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  7.02 Source voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  8.78 Net voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_O_I3[2] (5,13) -> (5,13)
+Info:                          Sink voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  9.65 Source voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3_SB_LUT4_O_LC.O
+Info:    routing  1.76  11.41 Net voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_I3[2] (5,13) -> (5,14)
+Info:                          Sink voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  12.29 Source voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3_SB_LUT4_O_1_LC.O
+Info:    routing  1.76  14.05 Net voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_I3[3] (5,14) -> (4,14)
+Info:                          Sink voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  14.92 Source voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O_SB_LUT4_O_2_LC.O
+Info:    routing  1.76  16.68 Net voter.rp.0.0_WDATA_11_SB_DFFSR_Q_D_SB_LUT4_O_I2_SB_LUT4_I3_O[3] (4,14) -> (5,13)
+Info:                          Sink live_SB_LUT4_O_I3_SB_LUT4_O_1_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  17.56 Source live_SB_LUT4_O_I3_SB_LUT4_O_1_LC.O
+Info:    routing  2.30  19.86 Net live_SB_LUT4_O_I3[0] (5,13) -> (8,13)
+Info:                          Sink live_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /share/ice40/cells_map.v:6.21-6.22
+Info:      logic  0.87  20.74 Source live_SB_LUT4_O_LC.O
+Info:    routing  6.09  26.82 Net live$SB_IO_OUT (8,13) -> (16,30)
+Info:                          Sink alarm_SB_LUT4_O_LC.I3
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:7
+Info:      logic  0.87  27.70 Source alarm_SB_LUT4_O_LC.O
+Info:    routing  1.76  29.46 Net alarm$SB_IO_OUT (16,30) -> (16,31)
+Info:                          Sink alarm$sb_io.D_OUT_0
+Info:                          Defined in:
+Info:                               /workspace/scratch/8c42947b4ae5/J/jtests/supervisor.py:7
+Info: 8.74 ns logic, 20.72 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 33.20 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async>                       -> <async>                      : 7.65 ns
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 6.22 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 29.46 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 6 endpoint(s)
+Info:          + represents [1,6) endpoint(s)
+Info: [ 53210,  54554) |*+
+Info: [ 54554,  55898) |**+
+Info: [ 55898,  57242) |******+
+Info: [ 57242,  58586) |*******+
+Info: [ 58586,  59930) |*********+
+Info: [ 59930,  61274) |***********+
+Info: [ 61274,  62618) |***************+
+Info: [ 62618,  63962) |***************+
+Info: [ 63962,  65306) |***********+
+Info: [ 65306,  66650) |***************+
+Info: [ 66650,  67994) |*************+
+Info: [ 67994,  69338) |****+
+Info: [ 69338,  70682) |***************+
+Info: [ 70682,  72026) |******+
+Info: [ 72026,  73370) |*************+
+Info: [ 73370,  74714) |*****************+
+Info: [ 74714,  76058) |******************************+
+Info: [ 76058,  77402) |*********************+
+Info: [ 77402,  78746) |***********************************+
+Info: [ 78746,  80090) |************************************************************ 
+
+Info: Program finished normally.

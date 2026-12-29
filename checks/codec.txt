@@ -1,0 +1,1 @@
+PASS 14 CAN requests decoded and 896 single-bit changes rejected. All 65536 EPS counter encodings round-trip.

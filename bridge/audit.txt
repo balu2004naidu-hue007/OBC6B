@@ -1,0 +1,4 @@
+smd 22
+tht 13
+PASS positions, packages, outline, Gerber set and drill coordinates including 41 vias
+PASS all 35 placement coordinates and rotations match board

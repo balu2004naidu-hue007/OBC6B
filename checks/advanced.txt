@@ -1,0 +1,9 @@
+flipped,restored,rejected,wrong_accepted
+1,3328,0,0
+2,0,19968,0
+3,0,16896,56320
+4,0,168960,14080
+Staged True minimum V 5.567 passing 18 / 18
+Staged False minimum V 5.317 passing 14 / 18
+Power board peak rise range K 13.895692143462462 152.35746752146537
+CAN pair delay difference ps 4.6000000000000085

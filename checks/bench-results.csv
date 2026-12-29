@@ -1,0 +1,8 @@
+revision,test,recording,expected,observed,result
+E,Branch A loss at 6 V,rails ST NRST and current,no reset and rails within device limits,,OPEN
+E,Branch B loss at 6 V,rails ST NRST and current,no reset and rails within device limits,,OPEN
+E,Ramp near equal inputs,scope and current probe,no repeated switching or unapproved reverse current,,OPEN
+E,Startup at min and max input,input power and inrush,meets agreed 5 W test definition,,OPEN
+E,Hot load,thermal probe and rail minima,component limits met,,OPEN
+E,Physical I2C and CAN,logic analyzer and scope,valid timing and fault recovery,,OPEN
+E,FRAM power interruption,SWD status and recovered packet,last valid record or empty and output held,,OPEN

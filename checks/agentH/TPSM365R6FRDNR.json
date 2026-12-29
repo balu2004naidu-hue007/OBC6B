@@ -1,0 +1,19 @@
+{
+  "success": true,
+  "platform": "linux",
+  "symbol_query": "TPSM365R6FRDNR",
+  "package_query": null,
+  "footprint_query": "RDN0011A",
+  "symbol_roots": [
+    "/usr/share/kicad/symbols"
+  ],
+  "footprint_roots": [
+    "/usr/share/kicad/footprints"
+  ],
+  "symbol_found": false,
+  "symbol_matches": [],
+  "footprint_found": false,
+  "footprint_matches": [],
+  "footprint_match_limit": 50,
+  "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+}

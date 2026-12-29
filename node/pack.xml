@@ -1,0 +1,3673 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/8c42947b4ae5/J/node/Node.kicad_sch</source>
+    <date>2026-12-29T15:24:03</date>
+    <tool>Eeschema 10.0.8</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>OBC6B - Direct lane supervisor</title>
+        <company/>
+        <rev>J</rev>
+        <date/>
+        <source>Node.kicad_sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C1" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b2e8f528-491c-51f2-a0c4-6ac63d1224a3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C2">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C2" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>22f41f20-21df-5b88-a2e9-d5cff8657dfa</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C3">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C3" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>14fc9fe9-7284-5e57-b2ea-3cb2c047fc93</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C4">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C4" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6068f7ae-5c64-5c24-af40-2d65b4d26d24</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C5">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C5" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b8626322-3a2f-5a06-afef-7a52f2a6604b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C6">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C6" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8dd54b57-420c-57f7-8220-ab7cf2df9685</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C7">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C7" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b31b933a-4d70-5abd-88a2-24442e3e0a00</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C8">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C8" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d68d4784-9a19-5aa3-b248-7d7549956e77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C9">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C9" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>81124dd8-3d81-5d4d-827d-bf3fca37e8e5</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C10">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C10" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9a83860-0c0f-5cea-b98a-4e45a18ac4ab</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C11">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C11" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6cc925be-a5f4-5046-91c1-479f4c77b290</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C20">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C20" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4c410a03-9bca-5e25-9610-4bf91a2b4a92</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C21">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C21" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dc4bb544-3dde-5569-8742-43d3e711b0d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C22">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C22" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dab2ff10-aa52-550c-8540-da4808cc0b4a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C23">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C23" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>05d8409c-7919-5aea-a08a-a1224e93bfac</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C24">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C24" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c242ebd8-59e6-50c9-8684-069d65d6bb60</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C25">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C25" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3962bc43-8724-5132-86e0-722217b5abcb</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C26">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C26" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>642a1267-7869-58cb-b494-4562cf5c4648</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C27">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C27" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6511c08-d22e-50da-9e0a-25a658680e16</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C28">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C28" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9175f77f-6007-5527-a7f0-afbc88e9a39a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C30">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C30" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>afd983c9-1ad8-54da-adb9-1bb38ac89991</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C31">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C31" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9951450b-f5e4-5e31-aa94-1cde5172adee</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C32">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C32" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>56afb75e-c699-5b67-b6a0-8a12959e9fa9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C33">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C33" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a9f17042-6e3f-58ac-961b-8f978b70cd0b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C34">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C34" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>f55acded-66e2-5233-9446-8481ef19658e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C35">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C35" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0517d613-ba11-54a1-9b74-d2cb04423bca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C36">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C36" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>830549f0-1fb7-5203-8558-c162336f20d4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C37">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C37" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b5e09b43-b4c9-5a90-ade4-d56531379e1e</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C38">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C38" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cd33e7a2-154d-54ee-83e7-4472865461df</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C40">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C40" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3edd5a2e-33cd-551a-aa30-1edd8585089f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C41">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C41" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7b988032-c535-5d7d-901c-ae688ac5e596</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C42">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C42" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4b553217-6d2c-5d14-a4ef-ee43a846a365</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C43">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C43" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>a13cb4bf-8288-5323-b2c9-ffe4bbaecac8</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C44">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C44" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>499ed370-658c-5608-bc00-8c9cc52380dc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C45">
+      <value>4.7u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C45" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>8ee0d46e-a62a-5800-803d-c8174c615974</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C46">
+      <value>100n</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C46" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>dbab72c3-4362-5a8e-8cb0-9835a64b7622</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C47">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C47" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1c3e2094-c7f6-53bc-8227-7a27a175941f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="C48">
+      <value>1u/10V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <fields>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="C48" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0960e1a9-e279-5ba4-a137-9265ff3a6e26</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J1">
+      <value>Bridge J1</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J1" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>222839f8-b191-57f8-979c-2543bf73f011</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J2">
+      <value>Bridge J2</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J2" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>215c18c3-95bf-5bdb-b09f-b016603d31ca</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J3">
+      <value>Bridge J3</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J3" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0a570b3f-aab7-5bd5-8838-dc96039b9d27</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J4">
+      <value>Bridge J4</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J4" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9ec41074-71df-5882-adc8-6e1708eed0c1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J5">
+      <value>EPS logic</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J5" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d6d40daf-773c-5297-8e39-8ffee9e002f9</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J6">
+      <value>SPI slave</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J6" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b717425e-d4fd-5d0b-81eb-1d6d1236d12c</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J7">
+      <value>Main taps</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J7" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>877128d0-600e-53eb-9ba1-b6f9368fc6bc</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J8">
+      <value>Main J2.5-6</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J8" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0f04eef1-7d67-56a1-b2f1-2558a6e3ed88</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J9">
+      <value>SWD A</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J9" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>33a91207-e0a5-5717-975a-9214335023d1</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J10">
+      <value>SWD B</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J10" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fd2b14e-8a38-5300-85a1-d83a1ecdb651</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="J11">
+      <value>SWD C</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="J11" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d323767-2e04-50bf-8673-8a6db96fad77</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R1" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0db9ee1b-7f39-5ea8-b0b6-97500c2a4594</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R2">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R2" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>41149314-7814-5542-a92a-27d7cd24b08f</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R3">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R3" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>59d58bdb-bec1-54ee-867a-16ffd8b78dce</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R4">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R4" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1348641a-1af2-594e-b7db-bca06f95177d</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R10">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R10" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>ed6e6a19-eb79-50eb-8fb0-2054c6dead63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R11">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R11" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>0fb8ad45-8a5d-5579-bf30-a0a43c07f132</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R12">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R12" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>293155f2-236d-5b04-83e3-04ad130011c3</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R13">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R13" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>35d6013a-0ad6-5543-ab0b-71051cb1c456</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R14">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R14" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5e51348f-ae96-5a2d-b46e-2b8437a06a63</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R15">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R15" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>93a383cd-95b1-53f2-9cbf-fc4abeb2e00a</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R16">
+      <value>47k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R16" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fc3496f8-febc-56e3-a04d-eeb83d2b9487</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R17">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R17" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9e156791-b185-5797-8b4d-7fc010d0b315</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R18">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="R18" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>cc70049a-6803-5021-bb3f-7099b43ca381</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U1">
+      <value>ICE40UP5K-SG48ITR</value>
+      <footprint>Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm</footprint>
+      <fields>
+        <field name="Footprint">Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U1" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3cafb673-af78-5ebe-8750-42e303f6d804</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+            <pin num="49"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U2">
+      <value>STM32G431CBT6</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U2" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>eafd3e3d-f627-5b2a-ad18-8287c36d0603</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U3">
+      <value>STM32G431CBT6</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U3" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>2d021039-9c5e-521a-ac7f-4cba13228fc4</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U4">
+      <value>STM32G431CBT6</value>
+      <footprint>Package_QFP:LQFP-48_7x7mm_P0.5mm</footprint>
+      <fields>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U4" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>b633a7b6-0ce7-53cd-9cd3-b92e3252412b</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+            <pin num="7"/>
+            <pin num="8"/>
+            <pin num="9"/>
+            <pin num="10"/>
+            <pin num="11"/>
+            <pin num="12"/>
+            <pin num="13"/>
+            <pin num="14"/>
+            <pin num="15"/>
+            <pin num="16"/>
+            <pin num="17"/>
+            <pin num="18"/>
+            <pin num="19"/>
+            <pin num="20"/>
+            <pin num="21"/>
+            <pin num="22"/>
+            <pin num="23"/>
+            <pin num="24"/>
+            <pin num="25"/>
+            <pin num="26"/>
+            <pin num="27"/>
+            <pin num="28"/>
+            <pin num="29"/>
+            <pin num="30"/>
+            <pin num="31"/>
+            <pin num="32"/>
+            <pin num="33"/>
+            <pin num="34"/>
+            <pin num="35"/>
+            <pin num="36"/>
+            <pin num="37"/>
+            <pin num="38"/>
+            <pin num="39"/>
+            <pin num="40"/>
+            <pin num="41"/>
+            <pin num="42"/>
+            <pin num="43"/>
+            <pin num="44"/>
+            <pin num="45"/>
+            <pin num="46"/>
+            <pin num="47"/>
+            <pin num="48"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U5">
+      <value>TPS22919DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-363_SC-70-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U5" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>e3f628b7-4f85-5365-9b94-f7cb4a1d9961</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U6">
+      <value>TPS22919DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-363_SC-70-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U6" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>39785b9d-02ef-5012-85e8-9fa19074b6bd</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="U7">
+      <value>TPS22919DCKR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-363_SC-70-6</footprint>
+      <fields>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="U7" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3e5610f3-e95d-56e7-a3ea-e497df4cfe99</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+            <pin num="5"/>
+            <pin num="6"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="Y1">
+      <value>ASE 12MHz</value>
+      <footprint>Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</footprint>
+      <fields>
+        <field name="Footprint">Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="JNODE" part="Y1" description=""/>
+      <property name="Sheetname" value="Node"/>
+      <property name="Sheetfile" value="Node.kicad_sch"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>948fef88-da62-58f9-9554-4dace4df2c94</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+            <pin num="3"/>
+            <pin num="4"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="JNODE" part="C1">
+      <fields>
+        <field name="Reference">C1</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C10">
+      <fields>
+        <field name="Reference">C10</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C11">
+      <fields>
+        <field name="Reference">C11</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C2">
+      <fields>
+        <field name="Reference">C2</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C20">
+      <fields>
+        <field name="Reference">C20</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C21">
+      <fields>
+        <field name="Reference">C21</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C22">
+      <fields>
+        <field name="Reference">C22</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C23">
+      <fields>
+        <field name="Reference">C23</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C24">
+      <fields>
+        <field name="Reference">C24</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C25">
+      <fields>
+        <field name="Reference">C25</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C26">
+      <fields>
+        <field name="Reference">C26</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C27">
+      <fields>
+        <field name="Reference">C27</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C28">
+      <fields>
+        <field name="Reference">C28</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C3">
+      <fields>
+        <field name="Reference">C3</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C30">
+      <fields>
+        <field name="Reference">C30</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C31">
+      <fields>
+        <field name="Reference">C31</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C32">
+      <fields>
+        <field name="Reference">C32</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C33">
+      <fields>
+        <field name="Reference">C33</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C34">
+      <fields>
+        <field name="Reference">C34</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C35">
+      <fields>
+        <field name="Reference">C35</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C36">
+      <fields>
+        <field name="Reference">C36</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C37">
+      <fields>
+        <field name="Reference">C37</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C38">
+      <fields>
+        <field name="Reference">C38</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C4">
+      <fields>
+        <field name="Reference">C4</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C40">
+      <fields>
+        <field name="Reference">C40</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C41">
+      <fields>
+        <field name="Reference">C41</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C42">
+      <fields>
+        <field name="Reference">C42</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C43">
+      <fields>
+        <field name="Reference">C43</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C44">
+      <fields>
+        <field name="Reference">C44</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C45">
+      <fields>
+        <field name="Reference">C45</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C46">
+      <fields>
+        <field name="Reference">C46</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C47">
+      <fields>
+        <field name="Reference">C47</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C48">
+      <fields>
+        <field name="Reference">C48</field>
+        <field name="Value">1u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C5">
+      <fields>
+        <field name="Reference">C5</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C6">
+      <fields>
+        <field name="Reference">C6</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C7">
+      <fields>
+        <field name="Reference">C7</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C8">
+      <fields>
+        <field name="Reference">C8</field>
+        <field name="Value">100n</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="C9">
+      <fields>
+        <field name="Reference">C9</field>
+        <field name="Value">4.7u/10V</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J1">
+      <fields>
+        <field name="Reference">J1</field>
+        <field name="Value">Bridge J1</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J10">
+      <fields>
+        <field name="Reference">J10</field>
+        <field name="Value">SWD B</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J11">
+      <fields>
+        <field name="Reference">J11</field>
+        <field name="Value">SWD C</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J2">
+      <fields>
+        <field name="Reference">J2</field>
+        <field name="Value">Bridge J2</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J3">
+      <fields>
+        <field name="Reference">J3</field>
+        <field name="Value">Bridge J3</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J4">
+      <fields>
+        <field name="Reference">J4</field>
+        <field name="Value">Bridge J4</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J5">
+      <fields>
+        <field name="Reference">J5</field>
+        <field name="Value">EPS logic</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J6">
+      <fields>
+        <field name="Reference">J6</field>
+        <field name="Value">SPI slave</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+        <pin num="7" name="P7" type="passive"/>
+        <pin num="8" name="P8" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J7">
+      <fields>
+        <field name="Reference">J7</field>
+        <field name="Value">Main taps</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J8">
+      <fields>
+        <field name="Reference">J8</field>
+        <field name="Value">Main J2.5-6</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="J9">
+      <fields>
+        <field name="Reference">J9</field>
+        <field name="Value">SWD A</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R1">
+      <fields>
+        <field name="Reference">R1</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R10">
+      <fields>
+        <field name="Reference">R10</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R11">
+      <fields>
+        <field name="Reference">R11</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R12">
+      <fields>
+        <field name="Reference">R12</field>
+        <field name="Value">330</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R13">
+      <fields>
+        <field name="Reference">R13</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R14">
+      <fields>
+        <field name="Reference">R14</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R15">
+      <fields>
+        <field name="Reference">R15</field>
+        <field name="Value">330</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R16">
+      <fields>
+        <field name="Reference">R16</field>
+        <field name="Value">47k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R17">
+      <fields>
+        <field name="Reference">R17</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R18">
+      <fields>
+        <field name="Reference">R18</field>
+        <field name="Value">330</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R2">
+      <fields>
+        <field name="Reference">R2</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R3">
+      <fields>
+        <field name="Reference">R3</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="R4">
+      <fields>
+        <field name="Reference">R4</field>
+        <field name="Value">10k</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U1">
+      <fields>
+        <field name="Reference">U1</field>
+        <field name="Value">ICE40UP5K-SG48ITR</field>
+        <field name="Footprint">Package_DFN_QFN:QFN-48-1EP_7x7mm_P0.5mm_EP5.6x5.6mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VIO2" type="passive"/>
+        <pin num="2" name="B6" type="passive"/>
+        <pin num="3" name="B9" type="passive"/>
+        <pin num="4" name="B8" type="passive"/>
+        <pin num="5" name="VCC" type="passive"/>
+        <pin num="6" name="B13" type="passive"/>
+        <pin num="7" name="CDONE" type="passive"/>
+        <pin num="8" name="RESET" type="passive"/>
+        <pin num="9" name="B16" type="passive"/>
+        <pin num="10" name="B18" type="passive"/>
+        <pin num="11" name="B20" type="passive"/>
+        <pin num="12" name="B22" type="passive"/>
+        <pin num="13" name="B24" type="passive"/>
+        <pin num="14" name="SO" type="passive"/>
+        <pin num="15" name="SCK" type="passive"/>
+        <pin num="16" name="SS" type="passive"/>
+        <pin num="17" name="SI" type="passive"/>
+        <pin num="18" name="B31" type="passive"/>
+        <pin num="19" name="B29" type="passive"/>
+        <pin num="20" name="B25" type="passive"/>
+        <pin num="21" name="B23" type="passive"/>
+        <pin num="22" name="VIO1" type="passive"/>
+        <pin num="23" name="T37" type="passive"/>
+        <pin num="24" name="VPP" type="passive"/>
+        <pin num="25" name="T36" type="passive"/>
+        <pin num="26" name="T39" type="passive"/>
+        <pin num="27" name="T38" type="passive"/>
+        <pin num="28" name="T41" type="passive"/>
+        <pin num="29" name="PLL" type="passive"/>
+        <pin num="30" name="VCC" type="passive"/>
+        <pin num="31" name="T42" type="passive"/>
+        <pin num="32" name="T43" type="passive"/>
+        <pin num="33" name="VIO0" type="passive"/>
+        <pin num="34" name="T44" type="passive"/>
+        <pin num="35" name="CLK" type="passive"/>
+        <pin num="36" name="T48" type="passive"/>
+        <pin num="37" name="T45" type="passive"/>
+        <pin num="38" name="T50" type="passive"/>
+        <pin num="39" name="RGB0" type="passive"/>
+        <pin num="40" name="RGB1" type="passive"/>
+        <pin num="41" name="RGB2" type="passive"/>
+        <pin num="42" name="T51" type="passive"/>
+        <pin num="43" name="T49" type="passive"/>
+        <pin num="44" name="B3" type="passive"/>
+        <pin num="45" name="B5" type="passive"/>
+        <pin num="46" name="B0" type="passive"/>
+        <pin num="47" name="B2" type="passive"/>
+        <pin num="48" name="B4" type="passive"/>
+        <pin num="49" name="EP" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U2">
+      <fields>
+        <field name="Reference">U2</field>
+        <field name="Value">STM32G431CBT6</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="PC13" type="passive"/>
+        <pin num="3" name="PC14" type="passive"/>
+        <pin num="4" name="PC15" type="passive"/>
+        <pin num="5" name="PF0" type="passive"/>
+        <pin num="6" name="PF1" type="passive"/>
+        <pin num="7" name="NRST" type="passive"/>
+        <pin num="8" name="PA0" type="passive"/>
+        <pin num="9" name="PA1" type="passive"/>
+        <pin num="10" name="PA2" type="passive"/>
+        <pin num="11" name="PA3" type="passive"/>
+        <pin num="12" name="PA4" type="passive"/>
+        <pin num="13" name="PA5" type="passive"/>
+        <pin num="14" name="PA6" type="passive"/>
+        <pin num="15" name="PA7" type="passive"/>
+        <pin num="16" name="PB0" type="passive"/>
+        <pin num="17" name="PB1" type="passive"/>
+        <pin num="18" name="PB2" type="passive"/>
+        <pin num="19" name="VSSA" type="passive"/>
+        <pin num="20" name="VREF+" type="passive"/>
+        <pin num="21" name="VDDA" type="passive"/>
+        <pin num="22" name="PB10" type="passive"/>
+        <pin num="23" name="VSS" type="passive"/>
+        <pin num="24" name="VDD" type="passive"/>
+        <pin num="25" name="PB11" type="passive"/>
+        <pin num="26" name="PB12" type="passive"/>
+        <pin num="27" name="PB13" type="passive"/>
+        <pin num="28" name="PB14" type="passive"/>
+        <pin num="29" name="PB15" type="passive"/>
+        <pin num="30" name="PA8" type="passive"/>
+        <pin num="31" name="PA9" type="passive"/>
+        <pin num="32" name="PA10" type="passive"/>
+        <pin num="33" name="PA11" type="passive"/>
+        <pin num="34" name="PA12" type="passive"/>
+        <pin num="35" name="VSS" type="passive"/>
+        <pin num="36" name="VDD" type="passive"/>
+        <pin num="37" name="SWDIO" type="passive"/>
+        <pin num="38" name="SWCLK" type="passive"/>
+        <pin num="39" name="PA15" type="passive"/>
+        <pin num="40" name="PB3" type="passive"/>
+        <pin num="41" name="PB4" type="passive"/>
+        <pin num="42" name="PB5" type="passive"/>
+        <pin num="43" name="PB6" type="passive"/>
+        <pin num="44" name="PB7" type="passive"/>
+        <pin num="45" name="PB8" type="passive"/>
+        <pin num="46" name="PB9" type="passive"/>
+        <pin num="47" name="VSS" type="passive"/>
+        <pin num="48" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U3">
+      <fields>
+        <field name="Reference">U3</field>
+        <field name="Value">STM32G431CBT6</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="PC13" type="passive"/>
+        <pin num="3" name="PC14" type="passive"/>
+        <pin num="4" name="PC15" type="passive"/>
+        <pin num="5" name="PF0" type="passive"/>
+        <pin num="6" name="PF1" type="passive"/>
+        <pin num="7" name="NRST" type="passive"/>
+        <pin num="8" name="PA0" type="passive"/>
+        <pin num="9" name="PA1" type="passive"/>
+        <pin num="10" name="PA2" type="passive"/>
+        <pin num="11" name="PA3" type="passive"/>
+        <pin num="12" name="PA4" type="passive"/>
+        <pin num="13" name="PA5" type="passive"/>
+        <pin num="14" name="PA6" type="passive"/>
+        <pin num="15" name="PA7" type="passive"/>
+        <pin num="16" name="PB0" type="passive"/>
+        <pin num="17" name="PB1" type="passive"/>
+        <pin num="18" name="PB2" type="passive"/>
+        <pin num="19" name="VSSA" type="passive"/>
+        <pin num="20" name="VREF+" type="passive"/>
+        <pin num="21" name="VDDA" type="passive"/>
+        <pin num="22" name="PB10" type="passive"/>
+        <pin num="23" name="VSS" type="passive"/>
+        <pin num="24" name="VDD" type="passive"/>
+        <pin num="25" name="PB11" type="passive"/>
+        <pin num="26" name="PB12" type="passive"/>
+        <pin num="27" name="PB13" type="passive"/>
+        <pin num="28" name="PB14" type="passive"/>
+        <pin num="29" name="PB15" type="passive"/>
+        <pin num="30" name="PA8" type="passive"/>
+        <pin num="31" name="PA9" type="passive"/>
+        <pin num="32" name="PA10" type="passive"/>
+        <pin num="33" name="PA11" type="passive"/>
+        <pin num="34" name="PA12" type="passive"/>
+        <pin num="35" name="VSS" type="passive"/>
+        <pin num="36" name="VDD" type="passive"/>
+        <pin num="37" name="SWDIO" type="passive"/>
+        <pin num="38" name="SWCLK" type="passive"/>
+        <pin num="39" name="PA15" type="passive"/>
+        <pin num="40" name="PB3" type="passive"/>
+        <pin num="41" name="PB4" type="passive"/>
+        <pin num="42" name="PB5" type="passive"/>
+        <pin num="43" name="PB6" type="passive"/>
+        <pin num="44" name="PB7" type="passive"/>
+        <pin num="45" name="PB8" type="passive"/>
+        <pin num="46" name="PB9" type="passive"/>
+        <pin num="47" name="VSS" type="passive"/>
+        <pin num="48" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U4">
+      <fields>
+        <field name="Reference">U4</field>
+        <field name="Value">STM32G431CBT6</field>
+        <field name="Footprint">Package_QFP:LQFP-48_7x7mm_P0.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="VBAT" type="passive"/>
+        <pin num="2" name="PC13" type="passive"/>
+        <pin num="3" name="PC14" type="passive"/>
+        <pin num="4" name="PC15" type="passive"/>
+        <pin num="5" name="PF0" type="passive"/>
+        <pin num="6" name="PF1" type="passive"/>
+        <pin num="7" name="NRST" type="passive"/>
+        <pin num="8" name="PA0" type="passive"/>
+        <pin num="9" name="PA1" type="passive"/>
+        <pin num="10" name="PA2" type="passive"/>
+        <pin num="11" name="PA3" type="passive"/>
+        <pin num="12" name="PA4" type="passive"/>
+        <pin num="13" name="PA5" type="passive"/>
+        <pin num="14" name="PA6" type="passive"/>
+        <pin num="15" name="PA7" type="passive"/>
+        <pin num="16" name="PB0" type="passive"/>
+        <pin num="17" name="PB1" type="passive"/>
+        <pin num="18" name="PB2" type="passive"/>
+        <pin num="19" name="VSSA" type="passive"/>
+        <pin num="20" name="VREF+" type="passive"/>
+        <pin num="21" name="VDDA" type="passive"/>
+        <pin num="22" name="PB10" type="passive"/>
+        <pin num="23" name="VSS" type="passive"/>
+        <pin num="24" name="VDD" type="passive"/>
+        <pin num="25" name="PB11" type="passive"/>
+        <pin num="26" name="PB12" type="passive"/>
+        <pin num="27" name="PB13" type="passive"/>
+        <pin num="28" name="PB14" type="passive"/>
+        <pin num="29" name="PB15" type="passive"/>
+        <pin num="30" name="PA8" type="passive"/>
+        <pin num="31" name="PA9" type="passive"/>
+        <pin num="32" name="PA10" type="passive"/>
+        <pin num="33" name="PA11" type="passive"/>
+        <pin num="34" name="PA12" type="passive"/>
+        <pin num="35" name="VSS" type="passive"/>
+        <pin num="36" name="VDD" type="passive"/>
+        <pin num="37" name="SWDIO" type="passive"/>
+        <pin num="38" name="SWCLK" type="passive"/>
+        <pin num="39" name="PA15" type="passive"/>
+        <pin num="40" name="PB3" type="passive"/>
+        <pin num="41" name="PB4" type="passive"/>
+        <pin num="42" name="PB5" type="passive"/>
+        <pin num="43" name="PB6" type="passive"/>
+        <pin num="44" name="PB7" type="passive"/>
+        <pin num="45" name="PB8" type="passive"/>
+        <pin num="46" name="PB9" type="passive"/>
+        <pin num="47" name="VSS" type="passive"/>
+        <pin num="48" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U5">
+      <fields>
+        <field name="Reference">U5</field>
+        <field name="Value">TPS22919DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ON" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U6">
+      <fields>
+        <field name="Reference">U6</field>
+        <field name="Value">TPS22919DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ON" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="U7">
+      <fields>
+        <field name="Reference">U7</field>
+        <field name="Value">TPS22919DCKR</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-363_SC-70-6</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="IN" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="ON" type="passive"/>
+        <pin num="4" name="NC" type="passive"/>
+        <pin num="5" name="QOD" type="passive"/>
+        <pin num="6" name="OUT" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="JNODE" part="Y1">
+      <fields>
+        <field name="Reference">Y1</field>
+        <field name="Value">ASE 12MHz</field>
+        <field name="Footprint">Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="OE" type="passive"/>
+        <pin num="2" name="GND" type="passive"/>
+        <pin num="3" name="OUT" type="passive"/>
+        <pin num="4" name="VDD" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="JNODE">
+      <uri>${KIPRJMOD}/JNODE.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/ALARM" class="Default">
+      <node ref="J3" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U1" pin="31" pinfunction="T42_31" pintype="passive"/>
+    </net>
+    <net code="2" name="/AUX" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="J1" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="J6" pin="8" pinfunction="P8_8" pintype="passive"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VIO2_1" pintype="passive"/>
+      <node ref="U1" pin="22" pinfunction="VIO1_22" pintype="passive"/>
+      <node ref="U1" pin="33" pinfunction="VIO0_33" pintype="passive"/>
+      <node ref="Y1" pin="1" pinfunction="OE_1" pintype="passive"/>
+      <node ref="Y1" pin="4" pinfunction="VDD_4" pintype="passive"/>
+    </net>
+    <net code="3" name="/BOOTA" class="Default">
+      <node ref="R11" pin="1" pintype="passive"/>
+      <node ref="U2" pin="45" pinfunction="PB8_45" pintype="passive"/>
+    </net>
+    <net code="4" name="/BOOTB" class="Default">
+      <node ref="R14" pin="1" pintype="passive"/>
+      <node ref="U3" pin="45" pinfunction="PB8_45" pintype="passive"/>
+    </net>
+    <net code="5" name="/BOOTC" class="Default">
+      <node ref="R17" pin="1" pintype="passive"/>
+      <node ref="U4" pin="45" pinfunction="PB8_45" pintype="passive"/>
+    </net>
+    <net code="6" name="/CDONE" class="Default">
+      <node ref="J6" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="CDONE_7" pintype="passive"/>
+    </net>
+    <net code="7" name="/CLK" class="Default">
+      <node ref="U1" pin="35" pinfunction="CLK_35" pintype="passive"/>
+      <node ref="Y1" pin="3" pinfunction="OUT_3" pintype="passive"/>
+    </net>
+    <net code="8" name="/CORE" class="Default">
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J5" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="29" pinfunction="PLL_29" pintype="passive"/>
+      <node ref="U1" pin="30" pinfunction="VCC_30" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="VCC_5" pintype="passive"/>
+    </net>
+    <net code="9" name="/CS" class="Default">
+      <node ref="J3" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U1" pin="43" pinfunction="T49_43" pintype="passive"/>
+    </net>
+    <net code="10" name="/D0" class="Default">
+      <node ref="J4" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U1" pin="42" pinfunction="T51_42" pintype="passive"/>
+    </net>
+    <net code="11" name="/D1" class="Default">
+      <node ref="J4" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U1" pin="36" pinfunction="T48_36" pintype="passive"/>
+    </net>
+    <net code="12" name="/DONE" class="Default">
+      <node ref="J4" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U1" pin="28" pinfunction="T41_28" pintype="passive"/>
+    </net>
+    <net code="13" name="/FA" class="Default">
+      <node ref="U1" pin="19" pinfunction="B29_19" pintype="passive"/>
+      <node ref="U2" pin="8" pinfunction="PA0_8" pintype="passive"/>
+    </net>
+    <net code="14" name="/FB" class="Default">
+      <node ref="U1" pin="20" pinfunction="B25_20" pintype="passive"/>
+      <node ref="U3" pin="8" pinfunction="PA0_8" pintype="passive"/>
+    </net>
+    <net code="15" name="/FC" class="Default">
+      <node ref="U1" pin="21" pinfunction="B23_21" pintype="passive"/>
+      <node ref="U4" pin="8" pinfunction="PA0_8" pintype="passive"/>
+    </net>
+    <net code="16" name="/GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C20" pin="2" pintype="passive"/>
+      <node ref="C21" pin="2" pintype="passive"/>
+      <node ref="C22" pin="2" pintype="passive"/>
+      <node ref="C23" pin="2" pintype="passive"/>
+      <node ref="C24" pin="2" pintype="passive"/>
+      <node ref="C25" pin="2" pintype="passive"/>
+      <node ref="C26" pin="2" pintype="passive"/>
+      <node ref="C27" pin="2" pintype="passive"/>
+      <node ref="C28" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C30" pin="2" pintype="passive"/>
+      <node ref="C31" pin="2" pintype="passive"/>
+      <node ref="C32" pin="2" pintype="passive"/>
+      <node ref="C33" pin="2" pintype="passive"/>
+      <node ref="C34" pin="2" pintype="passive"/>
+      <node ref="C35" pin="2" pintype="passive"/>
+      <node ref="C36" pin="2" pintype="passive"/>
+      <node ref="C37" pin="2" pintype="passive"/>
+      <node ref="C38" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C40" pin="2" pintype="passive"/>
+      <node ref="C41" pin="2" pintype="passive"/>
+      <node ref="C42" pin="2" pintype="passive"/>
+      <node ref="C43" pin="2" pintype="passive"/>
+      <node ref="C44" pin="2" pintype="passive"/>
+      <node ref="C45" pin="2" pintype="passive"/>
+      <node ref="C46" pin="2" pintype="passive"/>
+      <node ref="C47" pin="2" pintype="passive"/>
+      <node ref="C48" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="J1" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J10" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J11" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J3" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J4" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J5" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="J5" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="J6" pin="7" pinfunction="P7_7" pintype="passive"/>
+      <node ref="J7" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J7" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="J8" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="J9" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="R10" pin="2" pintype="passive"/>
+      <node ref="R11" pin="2" pintype="passive"/>
+      <node ref="R13" pin="2" pintype="passive"/>
+      <node ref="R14" pin="2" pintype="passive"/>
+      <node ref="R16" pin="2" pintype="passive"/>
+      <node ref="R17" pin="2" pintype="passive"/>
+      <node ref="U1" pin="49" pinfunction="EP_49" pintype="passive"/>
+      <node ref="U2" pin="19" pinfunction="VSSA_19" pintype="passive"/>
+      <node ref="U2" pin="23" pinfunction="VSS_23" pintype="passive"/>
+      <node ref="U2" pin="35" pinfunction="VSS_35" pintype="passive"/>
+      <node ref="U2" pin="47" pinfunction="VSS_47" pintype="passive"/>
+      <node ref="U3" pin="19" pinfunction="VSSA_19" pintype="passive"/>
+      <node ref="U3" pin="23" pinfunction="VSS_23" pintype="passive"/>
+      <node ref="U3" pin="35" pinfunction="VSS_35" pintype="passive"/>
+      <node ref="U3" pin="47" pinfunction="VSS_47" pintype="passive"/>
+      <node ref="U4" pin="19" pinfunction="VSSA_19" pintype="passive"/>
+      <node ref="U4" pin="23" pinfunction="VSS_23" pintype="passive"/>
+      <node ref="U4" pin="35" pinfunction="VSS_35" pintype="passive"/>
+      <node ref="U4" pin="47" pinfunction="VSS_47" pintype="passive"/>
+      <node ref="U5" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U6" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="U7" pin="2" pinfunction="GND_2" pintype="passive"/>
+      <node ref="Y1" pin="2" pinfunction="GND_2" pintype="passive"/>
+    </net>
+    <net code="17" name="/H0" class="Default">
+      <node ref="J1" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="B8_4" pintype="passive"/>
+    </net>
+    <net code="18" name="/H1" class="Default">
+      <node ref="J1" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="B6_2" pintype="passive"/>
+    </net>
+    <net code="19" name="/H2" class="Default">
+      <node ref="J1" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="47" pinfunction="B2_47" pintype="passive"/>
+    </net>
+    <net code="20" name="/H3" class="Default">
+      <node ref="J1" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U1" pin="45" pinfunction="B5_45" pintype="passive"/>
+    </net>
+    <net code="21" name="/H4" class="Default">
+      <node ref="J2" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="B9_3" pintype="passive"/>
+    </net>
+    <net code="22" name="/H5" class="Default">
+      <node ref="J2" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U1" pin="44" pinfunction="B3_44" pintype="passive"/>
+    </net>
+    <net code="23" name="/LANE" class="Default">
+      <node ref="C27" pin="1" pintype="passive"/>
+      <node ref="C37" pin="1" pintype="passive"/>
+      <node ref="C47" pin="1" pintype="passive"/>
+      <node ref="J8" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U5" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U6" pin="1" pinfunction="IN_1" pintype="passive"/>
+      <node ref="U7" pin="1" pinfunction="IN_1" pintype="passive"/>
+    </net>
+    <net code="24" name="/LIVE" class="Default">
+      <node ref="J4" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="32" pinfunction="T43_32" pintype="passive"/>
+    </net>
+    <net code="25" name="/MOSI" class="Default">
+      <node ref="J3" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="34" pinfunction="T44_34" pintype="passive"/>
+    </net>
+    <net code="26" name="/ONA" class="Default">
+      <node ref="R10" pin="1" pintype="passive"/>
+      <node ref="U1" pin="12" pinfunction="B22_12" pintype="passive"/>
+      <node ref="U5" pin="3" pinfunction="ON_3" pintype="passive"/>
+    </net>
+    <net code="27" name="/ONB" class="Default">
+      <node ref="R13" pin="1" pintype="passive"/>
+      <node ref="U1" pin="13" pinfunction="B24_13" pintype="passive"/>
+      <node ref="U6" pin="3" pinfunction="ON_3" pintype="passive"/>
+    </net>
+    <net code="28" name="/ONC" class="Default">
+      <node ref="R16" pin="1" pintype="passive"/>
+      <node ref="U1" pin="18" pinfunction="B31_18" pintype="passive"/>
+      <node ref="U7" pin="3" pinfunction="ON_3" pintype="passive"/>
+    </net>
+    <net code="29" name="/PA" class="Default">
+      <node ref="C20" pin="1" pintype="passive"/>
+      <node ref="C21" pin="1" pintype="passive"/>
+      <node ref="C22" pin="1" pintype="passive"/>
+      <node ref="C23" pin="1" pintype="passive"/>
+      <node ref="C24" pin="1" pintype="passive"/>
+      <node ref="C25" pin="1" pintype="passive"/>
+      <node ref="C28" pin="1" pintype="passive"/>
+      <node ref="J9" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U2" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="U2" pin="20" pinfunction="VREF+_20" pintype="passive"/>
+      <node ref="U2" pin="21" pinfunction="VDDA_21" pintype="passive"/>
+      <node ref="U2" pin="24" pinfunction="VDD_24" pintype="passive"/>
+      <node ref="U2" pin="36" pinfunction="VDD_36" pintype="passive"/>
+      <node ref="U2" pin="48" pinfunction="VDD_48" pintype="passive"/>
+      <node ref="U5" pin="5" pinfunction="QOD_5" pintype="passive"/>
+      <node ref="U5" pin="6" pinfunction="OUT_6" pintype="passive"/>
+    </net>
+    <net code="30" name="/PB" class="Default">
+      <node ref="C30" pin="1" pintype="passive"/>
+      <node ref="C31" pin="1" pintype="passive"/>
+      <node ref="C32" pin="1" pintype="passive"/>
+      <node ref="C33" pin="1" pintype="passive"/>
+      <node ref="C34" pin="1" pintype="passive"/>
+      <node ref="C35" pin="1" pintype="passive"/>
+      <node ref="C38" pin="1" pintype="passive"/>
+      <node ref="J10" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U3" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="U3" pin="20" pinfunction="VREF+_20" pintype="passive"/>
+      <node ref="U3" pin="21" pinfunction="VDDA_21" pintype="passive"/>
+      <node ref="U3" pin="24" pinfunction="VDD_24" pintype="passive"/>
+      <node ref="U3" pin="36" pinfunction="VDD_36" pintype="passive"/>
+      <node ref="U3" pin="48" pinfunction="VDD_48" pintype="passive"/>
+      <node ref="U6" pin="5" pinfunction="QOD_5" pintype="passive"/>
+      <node ref="U6" pin="6" pinfunction="OUT_6" pintype="passive"/>
+    </net>
+    <net code="31" name="/PC" class="Default">
+      <node ref="C40" pin="1" pintype="passive"/>
+      <node ref="C41" pin="1" pintype="passive"/>
+      <node ref="C42" pin="1" pintype="passive"/>
+      <node ref="C43" pin="1" pintype="passive"/>
+      <node ref="C44" pin="1" pintype="passive"/>
+      <node ref="C45" pin="1" pintype="passive"/>
+      <node ref="C48" pin="1" pintype="passive"/>
+      <node ref="J11" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="U4" pin="1" pinfunction="VBAT_1" pintype="passive"/>
+      <node ref="U4" pin="20" pinfunction="VREF+_20" pintype="passive"/>
+      <node ref="U4" pin="21" pinfunction="VDDA_21" pintype="passive"/>
+      <node ref="U4" pin="24" pinfunction="VDD_24" pintype="passive"/>
+      <node ref="U4" pin="36" pinfunction="VDD_36" pintype="passive"/>
+      <node ref="U4" pin="48" pinfunction="VDD_48" pintype="passive"/>
+      <node ref="U7" pin="5" pinfunction="QOD_5" pintype="passive"/>
+      <node ref="U7" pin="6" pinfunction="OUT_6" pintype="passive"/>
+    </net>
+    <net code="32" name="/RA" class="Default">
+      <node ref="J7" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="R12" pin="2" pintype="passive"/>
+    </net>
+    <net code="33" name="/RB" class="Default">
+      <node ref="J7" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="R15" pin="2" pintype="passive"/>
+    </net>
+    <net code="34" name="/RC" class="Default">
+      <node ref="J7" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="R18" pin="2" pintype="passive"/>
+    </net>
+    <net code="35" name="/READY" class="Default">
+      <node ref="J2" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="U1" pin="46" pinfunction="B0_46" pintype="passive"/>
+    </net>
+    <net code="36" name="/REQ" class="Default">
+      <node ref="J7" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="B13_6" pintype="passive"/>
+    </net>
+    <net code="37" name="/RESET" class="Default">
+      <node ref="J6" pin="1" pinfunction="P1_1" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="U1" pin="8" pinfunction="RESET_8" pintype="passive"/>
+    </net>
+    <net code="38" name="/RSTA" class="Default">
+      <node ref="C26" pin="1" pintype="passive"/>
+      <node ref="J9" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="U2" pin="7" pinfunction="NRST_7" pintype="passive"/>
+    </net>
+    <net code="39" name="/RSTB" class="Default">
+      <node ref="C36" pin="1" pintype="passive"/>
+      <node ref="J10" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="U3" pin="7" pinfunction="NRST_7" pintype="passive"/>
+    </net>
+    <net code="40" name="/RSTC" class="Default">
+      <node ref="C46" pin="1" pintype="passive"/>
+      <node ref="J11" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="U4" pin="7" pinfunction="NRST_7" pintype="passive"/>
+    </net>
+    <net code="41" name="/RXA" class="Default">
+      <node ref="R12" pin="1" pintype="passive"/>
+      <node ref="U1" pin="9" pinfunction="B16_9" pintype="passive"/>
+      <node ref="U2" pin="10" pinfunction="PA2_10" pintype="passive"/>
+    </net>
+    <net code="42" name="/RXB" class="Default">
+      <node ref="R15" pin="1" pintype="passive"/>
+      <node ref="U1" pin="10" pinfunction="B18_10" pintype="passive"/>
+      <node ref="U3" pin="10" pinfunction="PA2_10" pintype="passive"/>
+    </net>
+    <net code="43" name="/RXC" class="Default">
+      <node ref="R18" pin="1" pintype="passive"/>
+      <node ref="U1" pin="11" pinfunction="B20_11" pintype="passive"/>
+      <node ref="U4" pin="10" pinfunction="PA2_10" pintype="passive"/>
+    </net>
+    <net code="44" name="/SCK" class="Default">
+      <node ref="J6" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U1" pin="15" pinfunction="SCK_15" pintype="passive"/>
+    </net>
+    <net code="45" name="/SCLK" class="Default">
+      <node ref="J3" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U1" pin="38" pinfunction="T50_38" pintype="passive"/>
+    </net>
+    <net code="46" name="/SETTLE" class="Default">
+      <node ref="J2" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U1" pin="48" pinfunction="B4_48" pintype="passive"/>
+    </net>
+    <net code="47" name="/SI" class="Default">
+      <node ref="J6" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="U1" pin="17" pinfunction="SI_17" pintype="passive"/>
+    </net>
+    <net code="48" name="/SO" class="Default">
+      <node ref="J6" pin="6" pinfunction="P6_6" pintype="passive"/>
+      <node ref="U1" pin="14" pinfunction="SO_14" pintype="passive"/>
+    </net>
+    <net code="49" name="/SS" class="Default">
+      <node ref="J6" pin="3" pinfunction="P3_3" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="16" pinfunction="SS_16" pintype="passive"/>
+    </net>
+    <net code="50" name="/SWCA" class="Default">
+      <node ref="J9" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U2" pin="38" pinfunction="SWCLK_38" pintype="passive"/>
+    </net>
+    <net code="51" name="/SWCB" class="Default">
+      <node ref="J10" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U3" pin="38" pinfunction="SWCLK_38" pintype="passive"/>
+    </net>
+    <net code="52" name="/SWCC" class="Default">
+      <node ref="J11" pin="4" pinfunction="P4_4" pintype="passive"/>
+      <node ref="U4" pin="38" pinfunction="SWCLK_38" pintype="passive"/>
+    </net>
+    <net code="53" name="/SWDA" class="Default">
+      <node ref="J9" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U2" pin="37" pinfunction="SWDIO_37" pintype="passive"/>
+    </net>
+    <net code="54" name="/SWDB" class="Default">
+      <node ref="J10" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U3" pin="37" pinfunction="SWDIO_37" pintype="passive"/>
+    </net>
+    <net code="55" name="/SWDC" class="Default">
+      <node ref="J11" pin="2" pinfunction="P2_2" pintype="passive"/>
+      <node ref="U4" pin="37" pinfunction="SWDIO_37" pintype="passive"/>
+    </net>
+    <net code="56" name="/VPP" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="J5" pin="5" pinfunction="P5_5" pintype="passive"/>
+      <node ref="U1" pin="24" pinfunction="VPP_24" pintype="passive"/>
+    </net>
+    <net code="57" name="unconnected-(J2-P6-Pad6)" class="Default">
+      <node ref="J2" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="58" name="unconnected-(J3-P6-Pad6)" class="Default">
+      <node ref="J3" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="59" name="unconnected-(J4-P6-Pad6)" class="Default">
+      <node ref="J4" pin="6" pinfunction="P6_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="60" name="unconnected-(U1-RGB0-Pad39)" class="Default">
+      <node ref="U1" pin="39" pinfunction="RGB0_39" pintype="passive+no_connect"/>
+    </net>
+    <net code="61" name="unconnected-(U1-RGB1-Pad40)" class="Default">
+      <node ref="U1" pin="40" pinfunction="RGB1_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="62" name="unconnected-(U1-RGB2-Pad41)" class="Default">
+      <node ref="U1" pin="41" pinfunction="RGB2_41" pintype="passive+no_connect"/>
+    </net>
+    <net code="63" name="unconnected-(U1-T36-Pad25)" class="Default">
+      <node ref="U1" pin="25" pinfunction="T36_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="64" name="unconnected-(U1-T37-Pad23)" class="Default">
+      <node ref="U1" pin="23" pinfunction="T37_23" pintype="passive+no_connect"/>
+    </net>
+    <net code="65" name="unconnected-(U1-T38-Pad27)" class="Default">
+      <node ref="U1" pin="27" pinfunction="T38_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="66" name="unconnected-(U1-T39-Pad26)" class="Default">
+      <node ref="U1" pin="26" pinfunction="T39_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="67" name="unconnected-(U1-T45-Pad37)" class="Default">
+      <node ref="U1" pin="37" pinfunction="T45_37" pintype="passive+no_connect"/>
+    </net>
+    <net code="68" name="unconnected-(U2-PA1-Pad9)" class="Default">
+      <node ref="U2" pin="9" pinfunction="PA1_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="69" name="unconnected-(U2-PA3-Pad11)" class="Default">
+      <node ref="U2" pin="11" pinfunction="PA3_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="70" name="unconnected-(U2-PA4-Pad12)" class="Default">
+      <node ref="U2" pin="12" pinfunction="PA4_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="71" name="unconnected-(U2-PA5-Pad13)" class="Default">
+      <node ref="U2" pin="13" pinfunction="PA5_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="72" name="unconnected-(U2-PA6-Pad14)" class="Default">
+      <node ref="U2" pin="14" pinfunction="PA6_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="73" name="unconnected-(U2-PA7-Pad15)" class="Default">
+      <node ref="U2" pin="15" pinfunction="PA7_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="74" name="unconnected-(U2-PA8-Pad30)" class="Default">
+      <node ref="U2" pin="30" pinfunction="PA8_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="75" name="unconnected-(U2-PA9-Pad31)" class="Default">
+      <node ref="U2" pin="31" pinfunction="PA9_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="76" name="unconnected-(U2-PA10-Pad32)" class="Default">
+      <node ref="U2" pin="32" pinfunction="PA10_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="77" name="unconnected-(U2-PA11-Pad33)" class="Default">
+      <node ref="U2" pin="33" pinfunction="PA11_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="78" name="unconnected-(U2-PA12-Pad34)" class="Default">
+      <node ref="U2" pin="34" pinfunction="PA12_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="79" name="unconnected-(U2-PA15-Pad39)" class="Default">
+      <node ref="U2" pin="39" pinfunction="PA15_39" pintype="passive+no_connect"/>
+    </net>
+    <net code="80" name="unconnected-(U2-PB0-Pad16)" class="Default">
+      <node ref="U2" pin="16" pinfunction="PB0_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="81" name="unconnected-(U2-PB1-Pad17)" class="Default">
+      <node ref="U2" pin="17" pinfunction="PB1_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="82" name="unconnected-(U2-PB2-Pad18)" class="Default">
+      <node ref="U2" pin="18" pinfunction="PB2_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="83" name="unconnected-(U2-PB3-Pad40)" class="Default">
+      <node ref="U2" pin="40" pinfunction="PB3_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="84" name="unconnected-(U2-PB4-Pad41)" class="Default">
+      <node ref="U2" pin="41" pinfunction="PB4_41" pintype="passive+no_connect"/>
+    </net>
+    <net code="85" name="unconnected-(U2-PB5-Pad42)" class="Default">
+      <node ref="U2" pin="42" pinfunction="PB5_42" pintype="passive+no_connect"/>
+    </net>
+    <net code="86" name="unconnected-(U2-PB6-Pad43)" class="Default">
+      <node ref="U2" pin="43" pinfunction="PB6_43" pintype="passive+no_connect"/>
+    </net>
+    <net code="87" name="unconnected-(U2-PB7-Pad44)" class="Default">
+      <node ref="U2" pin="44" pinfunction="PB7_44" pintype="passive+no_connect"/>
+    </net>
+    <net code="88" name="unconnected-(U2-PB9-Pad46)" class="Default">
+      <node ref="U2" pin="46" pinfunction="PB9_46" pintype="passive+no_connect"/>
+    </net>
+    <net code="89" name="unconnected-(U2-PB10-Pad22)" class="Default">
+      <node ref="U2" pin="22" pinfunction="PB10_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="90" name="unconnected-(U2-PB11-Pad25)" class="Default">
+      <node ref="U2" pin="25" pinfunction="PB11_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="91" name="unconnected-(U2-PB12-Pad26)" class="Default">
+      <node ref="U2" pin="26" pinfunction="PB12_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="92" name="unconnected-(U2-PB13-Pad27)" class="Default">
+      <node ref="U2" pin="27" pinfunction="PB13_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="93" name="unconnected-(U2-PB14-Pad28)" class="Default">
+      <node ref="U2" pin="28" pinfunction="PB14_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="94" name="unconnected-(U2-PB15-Pad29)" class="Default">
+      <node ref="U2" pin="29" pinfunction="PB15_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="95" name="unconnected-(U2-PC13-Pad2)" class="Default">
+      <node ref="U2" pin="2" pinfunction="PC13_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="96" name="unconnected-(U2-PC14-Pad3)" class="Default">
+      <node ref="U2" pin="3" pinfunction="PC14_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="97" name="unconnected-(U2-PC15-Pad4)" class="Default">
+      <node ref="U2" pin="4" pinfunction="PC15_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="98" name="unconnected-(U2-PF0-Pad5)" class="Default">
+      <node ref="U2" pin="5" pinfunction="PF0_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="99" name="unconnected-(U2-PF1-Pad6)" class="Default">
+      <node ref="U2" pin="6" pinfunction="PF1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="100" name="unconnected-(U3-PA1-Pad9)" class="Default">
+      <node ref="U3" pin="9" pinfunction="PA1_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="101" name="unconnected-(U3-PA3-Pad11)" class="Default">
+      <node ref="U3" pin="11" pinfunction="PA3_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="102" name="unconnected-(U3-PA4-Pad12)" class="Default">
+      <node ref="U3" pin="12" pinfunction="PA4_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="103" name="unconnected-(U3-PA5-Pad13)" class="Default">
+      <node ref="U3" pin="13" pinfunction="PA5_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="104" name="unconnected-(U3-PA6-Pad14)" class="Default">
+      <node ref="U3" pin="14" pinfunction="PA6_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="105" name="unconnected-(U3-PA7-Pad15)" class="Default">
+      <node ref="U3" pin="15" pinfunction="PA7_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="106" name="unconnected-(U3-PA8-Pad30)" class="Default">
+      <node ref="U3" pin="30" pinfunction="PA8_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="107" name="unconnected-(U3-PA9-Pad31)" class="Default">
+      <node ref="U3" pin="31" pinfunction="PA9_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="108" name="unconnected-(U3-PA10-Pad32)" class="Default">
+      <node ref="U3" pin="32" pinfunction="PA10_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="109" name="unconnected-(U3-PA11-Pad33)" class="Default">
+      <node ref="U3" pin="33" pinfunction="PA11_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="110" name="unconnected-(U3-PA12-Pad34)" class="Default">
+      <node ref="U3" pin="34" pinfunction="PA12_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="111" name="unconnected-(U3-PA15-Pad39)" class="Default">
+      <node ref="U3" pin="39" pinfunction="PA15_39" pintype="passive+no_connect"/>
+    </net>
+    <net code="112" name="unconnected-(U3-PB0-Pad16)" class="Default">
+      <node ref="U3" pin="16" pinfunction="PB0_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="113" name="unconnected-(U3-PB1-Pad17)" class="Default">
+      <node ref="U3" pin="17" pinfunction="PB1_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="114" name="unconnected-(U3-PB2-Pad18)" class="Default">
+      <node ref="U3" pin="18" pinfunction="PB2_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="115" name="unconnected-(U3-PB3-Pad40)" class="Default">
+      <node ref="U3" pin="40" pinfunction="PB3_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="116" name="unconnected-(U3-PB4-Pad41)" class="Default">
+      <node ref="U3" pin="41" pinfunction="PB4_41" pintype="passive+no_connect"/>
+    </net>
+    <net code="117" name="unconnected-(U3-PB5-Pad42)" class="Default">
+      <node ref="U3" pin="42" pinfunction="PB5_42" pintype="passive+no_connect"/>
+    </net>
+    <net code="118" name="unconnected-(U3-PB6-Pad43)" class="Default">
+      <node ref="U3" pin="43" pinfunction="PB6_43" pintype="passive+no_connect"/>
+    </net>
+    <net code="119" name="unconnected-(U3-PB7-Pad44)" class="Default">
+      <node ref="U3" pin="44" pinfunction="PB7_44" pintype="passive+no_connect"/>
+    </net>
+    <net code="120" name="unconnected-(U3-PB9-Pad46)" class="Default">
+      <node ref="U3" pin="46" pinfunction="PB9_46" pintype="passive+no_connect"/>
+    </net>
+    <net code="121" name="unconnected-(U3-PB10-Pad22)" class="Default">
+      <node ref="U3" pin="22" pinfunction="PB10_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="122" name="unconnected-(U3-PB11-Pad25)" class="Default">
+      <node ref="U3" pin="25" pinfunction="PB11_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="123" name="unconnected-(U3-PB12-Pad26)" class="Default">
+      <node ref="U3" pin="26" pinfunction="PB12_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="124" name="unconnected-(U3-PB13-Pad27)" class="Default">
+      <node ref="U3" pin="27" pinfunction="PB13_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="125" name="unconnected-(U3-PB14-Pad28)" class="Default">
+      <node ref="U3" pin="28" pinfunction="PB14_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="126" name="unconnected-(U3-PB15-Pad29)" class="Default">
+      <node ref="U3" pin="29" pinfunction="PB15_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="127" name="unconnected-(U3-PC13-Pad2)" class="Default">
+      <node ref="U3" pin="2" pinfunction="PC13_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="128" name="unconnected-(U3-PC14-Pad3)" class="Default">
+      <node ref="U3" pin="3" pinfunction="PC14_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="129" name="unconnected-(U3-PC15-Pad4)" class="Default">
+      <node ref="U3" pin="4" pinfunction="PC15_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="130" name="unconnected-(U3-PF0-Pad5)" class="Default">
+      <node ref="U3" pin="5" pinfunction="PF0_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="131" name="unconnected-(U3-PF1-Pad6)" class="Default">
+      <node ref="U3" pin="6" pinfunction="PF1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="132" name="unconnected-(U4-PA1-Pad9)" class="Default">
+      <node ref="U4" pin="9" pinfunction="PA1_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="133" name="unconnected-(U4-PA3-Pad11)" class="Default">
+      <node ref="U4" pin="11" pinfunction="PA3_11" pintype="passive+no_connect"/>
+    </net>
+    <net code="134" name="unconnected-(U4-PA4-Pad12)" class="Default">
+      <node ref="U4" pin="12" pinfunction="PA4_12" pintype="passive+no_connect"/>
+    </net>
+    <net code="135" name="unconnected-(U4-PA5-Pad13)" class="Default">
+      <node ref="U4" pin="13" pinfunction="PA5_13" pintype="passive+no_connect"/>
+    </net>
+    <net code="136" name="unconnected-(U4-PA6-Pad14)" class="Default">
+      <node ref="U4" pin="14" pinfunction="PA6_14" pintype="passive+no_connect"/>
+    </net>
+    <net code="137" name="unconnected-(U4-PA7-Pad15)" class="Default">
+      <node ref="U4" pin="15" pinfunction="PA7_15" pintype="passive+no_connect"/>
+    </net>
+    <net code="138" name="unconnected-(U4-PA8-Pad30)" class="Default">
+      <node ref="U4" pin="30" pinfunction="PA8_30" pintype="passive+no_connect"/>
+    </net>
+    <net code="139" name="unconnected-(U4-PA9-Pad31)" class="Default">
+      <node ref="U4" pin="31" pinfunction="PA9_31" pintype="passive+no_connect"/>
+    </net>
+    <net code="140" name="unconnected-(U4-PA10-Pad32)" class="Default">
+      <node ref="U4" pin="32" pinfunction="PA10_32" pintype="passive+no_connect"/>
+    </net>
+    <net code="141" name="unconnected-(U4-PA11-Pad33)" class="Default">
+      <node ref="U4" pin="33" pinfunction="PA11_33" pintype="passive+no_connect"/>
+    </net>
+    <net code="142" name="unconnected-(U4-PA12-Pad34)" class="Default">
+      <node ref="U4" pin="34" pinfunction="PA12_34" pintype="passive+no_connect"/>
+    </net>
+    <net code="143" name="unconnected-(U4-PA15-Pad39)" class="Default">
+      <node ref="U4" pin="39" pinfunction="PA15_39" pintype="passive+no_connect"/>
+    </net>
+    <net code="144" name="unconnected-(U4-PB0-Pad16)" class="Default">
+      <node ref="U4" pin="16" pinfunction="PB0_16" pintype="passive+no_connect"/>
+    </net>
+    <net code="145" name="unconnected-(U4-PB1-Pad17)" class="Default">
+      <node ref="U4" pin="17" pinfunction="PB1_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="146" name="unconnected-(U4-PB2-Pad18)" class="Default">
+      <node ref="U4" pin="18" pinfunction="PB2_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="147" name="unconnected-(U4-PB3-Pad40)" class="Default">
+      <node ref="U4" pin="40" pinfunction="PB3_40" pintype="passive+no_connect"/>
+    </net>
+    <net code="148" name="unconnected-(U4-PB4-Pad41)" class="Default">
+      <node ref="U4" pin="41" pinfunction="PB4_41" pintype="passive+no_connect"/>
+    </net>
+    <net code="149" name="unconnected-(U4-PB5-Pad42)" class="Default">
+      <node ref="U4" pin="42" pinfunction="PB5_42" pintype="passive+no_connect"/>
+    </net>
+    <net code="150" name="unconnected-(U4-PB6-Pad43)" class="Default">
+      <node ref="U4" pin="43" pinfunction="PB6_43" pintype="passive+no_connect"/>
+    </net>
+    <net code="151" name="unconnected-(U4-PB7-Pad44)" class="Default">
+      <node ref="U4" pin="44" pinfunction="PB7_44" pintype="passive+no_connect"/>
+    </net>
+    <net code="152" name="unconnected-(U4-PB9-Pad46)" class="Default">
+      <node ref="U4" pin="46" pinfunction="PB9_46" pintype="passive+no_connect"/>
+    </net>
+    <net code="153" name="unconnected-(U4-PB10-Pad22)" class="Default">
+      <node ref="U4" pin="22" pinfunction="PB10_22" pintype="passive+no_connect"/>
+    </net>
+    <net code="154" name="unconnected-(U4-PB11-Pad25)" class="Default">
+      <node ref="U4" pin="25" pinfunction="PB11_25" pintype="passive+no_connect"/>
+    </net>
+    <net code="155" name="unconnected-(U4-PB12-Pad26)" class="Default">
+      <node ref="U4" pin="26" pinfunction="PB12_26" pintype="passive+no_connect"/>
+    </net>
+    <net code="156" name="unconnected-(U4-PB13-Pad27)" class="Default">
+      <node ref="U4" pin="27" pinfunction="PB13_27" pintype="passive+no_connect"/>
+    </net>
+    <net code="157" name="unconnected-(U4-PB14-Pad28)" class="Default">
+      <node ref="U4" pin="28" pinfunction="PB14_28" pintype="passive+no_connect"/>
+    </net>
+    <net code="158" name="unconnected-(U4-PB15-Pad29)" class="Default">
+      <node ref="U4" pin="29" pinfunction="PB15_29" pintype="passive+no_connect"/>
+    </net>
+    <net code="159" name="unconnected-(U4-PC13-Pad2)" class="Default">
+      <node ref="U4" pin="2" pinfunction="PC13_2" pintype="passive+no_connect"/>
+    </net>
+    <net code="160" name="unconnected-(U4-PC14-Pad3)" class="Default">
+      <node ref="U4" pin="3" pinfunction="PC14_3" pintype="passive+no_connect"/>
+    </net>
+    <net code="161" name="unconnected-(U4-PC15-Pad4)" class="Default">
+      <node ref="U4" pin="4" pinfunction="PC15_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="162" name="unconnected-(U4-PF0-Pad5)" class="Default">
+      <node ref="U4" pin="5" pinfunction="PF0_5" pintype="passive+no_connect"/>
+    </net>
+    <net code="163" name="unconnected-(U4-PF1-Pad6)" class="Default">
+      <node ref="U4" pin="6" pinfunction="PF1_6" pintype="passive+no_connect"/>
+    </net>
+    <net code="164" name="unconnected-(U5-NC-Pad4)" class="Default">
+      <node ref="U5" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="165" name="unconnected-(U6-NC-Pad4)" class="Default">
+      <node ref="U6" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+    <net code="166" name="unconnected-(U7-NC-Pad4)" class="Default">
+      <node ref="U7" pin="4" pinfunction="NC_4" pintype="passive+no_connect"/>
+    </net>
+  </nets>
+</export>

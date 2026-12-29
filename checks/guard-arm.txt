@@ -1,0 +1,2 @@
+PASS injected mask 1 scrub count 1 latched fault 0 levels [0, 3, 3, 2]
+PASS injected mask 3 scrub count 0 latched fault 1 levels [0, 0, 0, 0]

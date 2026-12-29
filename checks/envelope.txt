@@ -1,0 +1,6 @@
+stderr Warning: can't find the initialization file spinit.
+PASS 36 ngspice runs match idealized droop within 4 mV. Screen failures are recorded.
+0.96 5 of 36 minimum margin -118.169 mV
+0.98 24 of 36 minimum margin -52.169 mV
+1 36 of 36 minimum margin 13.831 mV
+PASS proposed 100 to 104% terminal envelope 108 cases. Model only.

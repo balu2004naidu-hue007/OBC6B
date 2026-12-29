@@ -1,0 +1,212 @@
+{
+  "STM32G431CBTx": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "STM32G431CBTx",
+    "package_query": null,
+    "footprint_query": "LQFP-48_7x7mm_P0.5mm",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "STM32G431CBTx",
+        "library_file": "/usr/share/kicad/symbols/MCU_ST_STM32G4.kicad_sym",
+        "library_nickname": "MCU_ST_STM32G4",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "LQFP-48_7x7mm_P0.5mm",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Package_QFP.pretty",
+        "library_nickname": "Package_QFP",
+        "footprint_file": "/usr/share/kicad/footprints/Package_QFP.pretty/LQFP-48_7x7mm_P0.5mm.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  },
+  "TPS2116DRL": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "TPS2116DRL",
+    "package_query": null,
+    "footprint_query": "SOT-583-8",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "TPS2116DRL",
+        "library_file": "/usr/share/kicad/symbols/Power_Management.kicad_sym",
+        "library_nickname": "Power_Management",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "SOT-583-8",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Package_TO_SOT_SMD.pretty",
+        "library_nickname": "Package_TO_SOT_SMD",
+        "footprint_file": "/usr/share/kicad/footprints/Package_TO_SOT_SMD.pretty/SOT-583-8.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  },
+  "SN65HVD230": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "SN65HVD230",
+    "package_query": null,
+    "footprint_query": "SOIC-8_3.9x4.9mm_P1.27mm",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "SN65HVD230",
+        "library_file": "/usr/share/kicad/symbols/Interface_CAN_LIN.kicad_sym",
+        "library_nickname": "Interface_CAN_LIN",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "SOIC-8_3.9x4.9mm_P1.27mm",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Package_SO.pretty",
+        "library_nickname": "Package_SO",
+        "footprint_file": "/usr/share/kicad/footprints/Package_SO.pretty/SOIC-8_3.9x4.9mm_P1.27mm.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  },
+  "R": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "R",
+    "package_query": null,
+    "footprint_query": "R_0603_1608Metric",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "R",
+        "library_file": "/usr/share/kicad/symbols/Device.kicad_sym",
+        "library_nickname": "Device",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "R_0603_1608Metric",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Resistor_SMD.pretty",
+        "library_nickname": "Resistor_SMD",
+        "footprint_file": "/usr/share/kicad/footprints/Resistor_SMD.pretty/R_0603_1608Metric.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  },
+  "C": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "C",
+    "package_query": null,
+    "footprint_query": "C_0603_1608Metric",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "C",
+        "library_file": "/usr/share/kicad/symbols/Device.kicad_sym",
+        "library_nickname": "Device",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "C_0603_1608Metric",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Capacitor_SMD.pretty",
+        "library_nickname": "Capacitor_SMD",
+        "footprint_file": "/usr/share/kicad/footprints/Capacitor_SMD.pretty/C_0603_1608Metric.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  },
+  "Conn_01x04": {
+    "success": true,
+    "platform": "linux",
+    "symbol_query": "Conn_01x04",
+    "package_query": null,
+    "footprint_query": "PinHeader_1x04_P2.54mm_Vertical",
+    "symbol_roots": [
+      "/usr/share/kicad/symbols"
+    ],
+    "footprint_roots": [
+      "/usr/share/kicad/footprints"
+    ],
+    "symbol_found": true,
+    "symbol_matches": [
+      {
+        "symbol_name": "Conn_01x04",
+        "library_file": "/usr/share/kicad/symbols/Connector_Generic.kicad_sym",
+        "library_nickname": "Connector_Generic",
+        "root": "/usr/share/kicad/symbols"
+      }
+    ],
+    "footprint_found": true,
+    "footprint_matches": [
+      {
+        "footprint_name": "PinHeader_1x04_P2.54mm_Vertical",
+        "match_type": "exact_name",
+        "library_dir": "/usr/share/kicad/footprints/Connector_PinHeader_2.54mm.pretty",
+        "library_nickname": "Connector_PinHeader_2.54mm",
+        "footprint_file": "/usr/share/kicad/footprints/Connector_PinHeader_2.54mm.pretty/PinHeader_1x04_P2.54mm_Vertical.kicad_mod",
+        "root": "/usr/share/kicad/footprints"
+      }
+    ],
+    "footprint_match_limit": 50,
+    "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+  }
+}

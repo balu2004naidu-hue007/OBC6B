@@ -1,0 +1,107 @@
+Ref,Value,Package
+J3,Harness 5VA,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U1,TPSM365R6FRDNR,RDN:RDN0011A
+C1,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C2,100n,Capacitor_SMD:C_0603_1608Metric
+C3,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R4,41200 0.1%,Resistor_SMD:R_0603_1608Metric
+R5,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R6,15800 1%,Resistor_SMD:R_0603_1608Metric
+C7,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C8,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C9,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C10,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R19,100k,Resistor_SMD:R_0603_1608Metric
+J10,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+C150,15mF/25V polarized,Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn
+J4,Harness 5VB,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U2,TPSM365R6FRDNR,RDN:RDN0011A
+C21,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C22,100n,Capacitor_SMD:C_0603_1608Metric
+C23,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R24,41200 0.1%,Resistor_SMD:R_0603_1608Metric
+R25,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R26,15800 1%,Resistor_SMD:R_0603_1608Metric
+C27,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C28,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C29,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C30,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R39,100k,Resistor_SMD:R_0603_1608Metric
+J11,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+C151,15mF/25V polarized,Capacitor_THT:CP_Radial_D22.0mm_P10.00mm_SnapIn
+J5,Harness 3V3A,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U3,TPSM365R6FRDNR,RDN:RDN0011A
+C41,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C42,100n,Capacitor_SMD:C_0603_1608Metric
+C43,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R44,24000 0.1%,Resistor_SMD:R_0603_1608Metric
+R45,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R46,19800 1%,Resistor_SMD:R_0603_1608Metric
+C47,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C48,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C49,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C50,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C51,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C52,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R59,100k,Resistor_SMD:R_0603_1608Metric
+J12,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J6,Harness 3V3B,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U4,TPSM365R6FRDNR,RDN:RDN0011A
+C61,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C62,100n,Capacitor_SMD:C_0603_1608Metric
+C63,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R64,24000 0.1%,Resistor_SMD:R_0603_1608Metric
+R65,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R66,19800 1%,Resistor_SMD:R_0603_1608Metric
+C67,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C68,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C69,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C70,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C71,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C72,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R79,100k,Resistor_SMD:R_0603_1608Metric
+J13,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J7,Harness 1V8A,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U5,TPSM365R6FRDNR,RDN:RDN0011A
+C81,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C82,100n,Capacitor_SMD:C_0603_1608Metric
+C83,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R84,8250 0.1%,Resistor_SMD:R_0603_1608Metric
+R85,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R86,26700 1%,Resistor_SMD:R_0603_1608Metric
+C87,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C88,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C89,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C90,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C91,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C92,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C93,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C94,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C95,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C96,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C97,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C98,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R99,100k,Resistor_SMD:R_0603_1608Metric
+J14,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+J8,Harness 1V8B,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+U6,TPSM365R6FRDNR,RDN:RDN0011A
+C101,10u/25V,Capacitor_SMD:C_1206_3216Metric
+C102,100n,Capacitor_SMD:C_0603_1608Metric
+C103,1u/10V,Capacitor_SMD:C_1206_3216Metric
+R104,8250 0.1%,Resistor_SMD:R_0603_1608Metric
+R105,10000 0.1%,Resistor_SMD:R_0603_1608Metric
+R106,26700 1%,Resistor_SMD:R_0603_1608Metric
+C107,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C108,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C109,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C110,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C111,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C112,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C113,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C114,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C115,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C116,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C117,22u/25V,Capacitor_SMD:C_1210_3225Metric
+C118,22u/25V,Capacitor_SMD:C_1210_3225Metric
+R119,100k,Resistor_SMD:R_0603_1608Metric
+J15,EPS inhibit,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical

@@ -1,0 +1,163 @@
+Found 0 violations
+Saved ERC Report to checks/erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to checks/drc.txt
+Plotted to 'Schematic.pdf'.
+Done.
+Wrote position data to 'assembly/position.csv'.
+Plotted to 'assembly/Top.pdf'.
+Done.
+Plotted to 'assembly/Copper.pdf'.
+Done.
+Plotted to 'plots/OBC6B-F_Cu.gtl'.
+Plotted to 'plots/OBC6B-In1_Cu.g1'.
+Plotted to 'plots/OBC6B-In2_Cu.g2'.
+Plotted to 'plots/OBC6B-B_Cu.gbl'.
+Plotted to 'plots/OBC6B-F_Paste.gtp'.
+Plotted to 'plots/OBC6B-F_Silkscreen.gto'.
+Plotted to 'plots/OBC6B-B_Silkscreen.gbo'.
+Plotted to 'plots/OBC6B-F_Mask.gts'.
+Plotted to 'plots/OBC6B-B_Mask.gbs'.
+Plotted to 'plots/OBC6B-Edge_Cuts.gm1'.
+Created file 'plots/OBC6B.drl'
+Done.
+Plotted to 'Board.svg'.
+Done.
+Found 0 violations
+Saved ERC Report to ./erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to ./drc.txt
+Plotted to 'PowerPack.pdf'.
+Done.
+Wrote position data to 'assembly/position.csv'.
+Plotted to 'assembly/Top.pdf'.
+Done.
+Plotted to 'assembly/Copper.pdf'.
+Done.
+Plotted to 'plots/PowerPack-F_Cu.gtl'.
+Plotted to 'plots/PowerPack-In1_Cu.g1'.
+Plotted to 'plots/PowerPack-In2_Cu.g2'.
+Plotted to 'plots/PowerPack-B_Cu.gbl'.
+Plotted to 'plots/PowerPack-F_Paste.gtp'.
+Plotted to 'plots/PowerPack-F_Silkscreen.gto'.
+Plotted to 'plots/PowerPack-B_Silkscreen.gbo'.
+Plotted to 'plots/PowerPack-F_Mask.gts'.
+Plotted to 'plots/PowerPack-B_Mask.gbs'.
+Plotted to 'plots/PowerPack-Edge_Cuts.gm1'.
+Created file 'plots/PowerPack.drl'
+Done.
+Plotted to 'Board.svg'.
+Done.
+smd 92
+tht 14
+PASS positions, packages, outline, Gerber set and drill coordinates including 108 vias
+SMD 79
+Headers 15
+PASS positions, packages, DNP, outline, Gerber set and drill coordinates including 192 vias
+CAN length difference mm 0.77
+4k7 rise estimate at 50 pF 199 ns
+4k7 rise estimate at 100 pF 398 ns
+4k7 rise estimate at 150 pF 597 ns
+4k7 rise estimate at 200 pF 796 ns
+4k7 rise estimate at 250 pF 996 ns
+4k7 rise estimate at 300 pF 1195 ns
+stderr Warning: can't find the initialization file spinit.
+PASS 36 ngspice runs match idealized droop within 4 mV. Screen failures are recorded.
+0.96 5 of 36 minimum margin -118.169 mV
+0.98 24 of 36 minimum margin -52.169 mV
+1 36 of 36 minimum margin 13.831 mV
+PASS proposed 100 to 104% terminal envelope 108 cases. Model only.
+10.0.8
+Found 0 violations
+Saved ERC Report to /tmp/tmp.7aWSPG6jD2/erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to /tmp/tmp.7aWSPG6jD2/drc.txt
+PASS 256 clean words, 3328 corrected singles, 19968 detected doubles, 196608 one-lane substitutions, 768 missing-lane and 768 lost-quorum cases, split vote and recovery.
+PASS netlist checks for MCU power, lane links, CAN transceiver and controller buses
+PASS dual sources, automatic mode straps and status pullups to U7
+PASS 135 assumed steady-state corners. Worst estimated input 3.121 W
+PASS all 65536 epochs, 144 single frame flips, stale quarantine, inhibit, re-entry, ECC, correlated-error counterexample.
+stderr Warning: can't find the initialization file spinit.
+PASS 36 ngspice runs match idealized droop within 4 mV. Screen failures are recorded.
+98–100% input 108 of 108 within 95% screen. Lowest margin 21.7 mV
+96% stress 19 of 36 within 95% screen. Lowest margin -44.3 mV
+PASS 3145728 interlock input and state combinations
+PASS raw voter graph, 217 reachable states and 13888 transitions
+PASS 128 mission states including restart, intermittent corruption and common input counterexample
+PASS state scrub 104 single and 624 double faults. Secondary vote 393216 combinations plus source and cold-start vetoes.
+  Machine:                           ARM
+  Entry point address:               0x8000041
+860 lane.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+3728 voter.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+4752 bus_io.bin
+  Machine:                           ARM
+  Entry point address:               0x8000041
+5792 recorder.bin
+0 d600005507000003000303000699 0 6
+1 d60100530700000300030303009e 3 0
+2 d602004b070004030003030300d7 3 0
+3 d603004107000407000702020091 2 0
+4 d604002d05020407000702000379 0 3
+5 d60500270500040700070100063d 0 6
+6 d60600d00500000700070202004e 2 0
+7 d60700c10500000700070101006b 1 0
+8 d60800a3050000070007010100ac 1 0
+9 d6090091050000070007000005f5 0 5
+10 d60a0016050000070007010006e3 0 6
+11 d60b0029050000070007020200dc 2 0
+12 d60c003c05000007000702020015 2 0
+13 d60d00450500000700070202009e 2 0
+14 d60e0049050000070007030300e9 3 0
+15 d60f0052050000070007030300d7 3 0
+PASS 16 ARM epochs, SPI pin-level decoding, 1792 corruptions rejected and source change. Cold start and silent lanes inhibited.
+PASS ARM correlated wrong pair. Three CRC-valid majorities vetoed, healthy A remains eligible.
+PASS 16 epochs, compiled bus voter plus three lane images. Counter wrap, duplicate, backwards, CRC, NACK, busy, line and range.
+PASS CAN request layout, three FIFO slots, full, cancellation, timeout, bus-off and missing HSE with silent lanes.
+PASS compiled ARM restart after 26 byte-boundary power cuts
+PASS 192 bit flips in latest slot, older record selected
+PASS serial wrap, absent memory and timeout. Cold boot never restores actuator authority.
+PASS 16 integrated ARM epochs, three lanes, EPS faults, CAN, 15 saves with busy-bus skip and recovery of last exact SPI packet
+PASS 14 CAN requests decoded and 896 single-bit changes rejected. All 65536 EPS counter encodings round-trip.
+Plotted to 'PowerPack.pdf'.
+Done.
+Found 0 violations
+Saved ERC Report to erc.txt
+stderr Warning: can't find the initialization file spinit.
+PASS 36 ngspice runs match idealized droop within 4 mV. Screen failures are recorded.
+PASS 6 harness maps, six module pin maps, dividers, frequency settings and effective output banks
+5V trials 48 min low/high margin mV 181.2 107.24
+3V3 trials 48 min low/high margin mV 10.06 151.34
+1V8 trials 48 min low/high margin mV 17.16 66.93
+PASS 144 ngspice ordered transfers with specified static source bounds
+PASS 30000 seeded static tolerance and interruption samples, seed 6007
+PASS 180 steady-state budget rows. Largest assumed input W 4.0177
+PASS 60 conditional energy cases. Lowest estimated buffer V 5.561 longest ideal refill ms 21.17
+External 4.8 W EPS limit assumed. No switching peak, stability, current-limit or startup time certification.
+PASS injected mask 1 scrub count 1 latched fault 0 levels [0, 3, 3, 2]
+PASS injected mask 3 scrub count 0 latched fault 1 levels [0, 0, 0, 0]
+PASS 32 addresses, 3328 single and 19968 double errors
+PASS 10240 lane, enable and single voter corruption cases
+PASS double error inhibits valid command
+PASS Verilog export via Yosys
+PASS Node DOM stub, 72 replay states and 36 traces agree with CSV. Below 95% in 7 cases.
+PASS 12 Rev C plot minima versus banks.csv
+PASS 360 px, 128 mission states and all SPI bit-toggle scenarios
+PASS 360 px, 16 bus states and navigation
+PASS supply and recorder controls 360
+PASS 360 px, 144 regulated transfers and protected memory replay
+PASS 360 px, 72 replay states, 48 transfer plots
+PASS 1280 px, 128 mission states and all SPI bit-toggle scenarios
+PASS 1280 px, 16 bus states and navigation
+PASS supply and recorder controls 1280
+PASS 1280 px, 144 regulated transfers and protected memory replay
+PASS 1280 px, 72 replay states, 48 transfer plots

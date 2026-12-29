@@ -1,0 +1,4 @@
+PASS 32 addresses, 3328 single and 19968 double errors
+PASS 10240 lane, enable and single voter corruption cases
+PASS double error inhibits valid command
+PASS Verilog export via Yosys

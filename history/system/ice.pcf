@@ -1,0 +1,17 @@
+set_io clk 35
+set_io hold[0] 4
+set_io hold[1] 2
+set_io hold[2] 47
+set_io hold[3] 45
+set_io hold[4] 3
+set_io hold[5] 48
+set_io ready 46
+set_io settle 44
+set_io cs 43
+set_io sck 38
+set_io mosi 34
+set_io alarm 31
+set_io level[0] 42
+set_io level[1] 36
+set_io live 32
+set_io done 28

@@ -1,0 +1,26 @@
+{
+  "success": true,
+  "platform": "linux",
+  "symbol_query": "ICE40UP5K-SG48ITR",
+  "package_query": null,
+  "footprint_query": null,
+  "symbol_roots": [
+    "/usr/share/kicad/symbols"
+  ],
+  "footprint_roots": [
+    "/usr/share/kicad/footprints"
+  ],
+  "symbol_found": true,
+  "symbol_matches": [
+    {
+      "symbol_name": "ICE40UP5K-SG48ITR",
+      "library_file": "/usr/share/kicad/symbols/FPGA_Lattice.kicad_sym",
+      "library_nickname": "FPGA_Lattice",
+      "root": "/usr/share/kicad/symbols"
+    }
+  ],
+  "footprint_found": false,
+  "footprint_matches": [],
+  "footprint_match_limit": 50,
+  "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+}

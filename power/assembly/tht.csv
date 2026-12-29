@@ -1,0 +1,15 @@
+Ref,Val,Package,PosX,PosY,Rot,Side
+C150,15mF/25V polarized,CP_Radial_D22.0mm_P10.00mm_SnapIn,19.000000,-81.000000,0.000000,top
+C151,15mF/25V polarized,CP_Radial_D22.0mm_P10.00mm_SnapIn,67.000000,-81.000000,0.000000,top
+J3,Harness 5VA,PinHeader_1x04_P2.54mm_Vertical,4.000000,-6.000000,0.000000,top
+J4,Harness 5VB,PinHeader_1x04_P2.54mm_Vertical,52.000000,-6.000000,0.000000,top
+J5,Harness 3V3A,PinHeader_1x04_P2.54mm_Vertical,4.000000,-28.000000,0.000000,top
+J6,Harness 3V3B,PinHeader_1x04_P2.54mm_Vertical,52.000000,-28.000000,0.000000,top
+J7,Harness 1V8A,PinHeader_1x04_P2.54mm_Vertical,4.000000,-50.000000,0.000000,top
+J8,Harness 1V8B,PinHeader_1x04_P2.54mm_Vertical,52.000000,-50.000000,0.000000,top
+J10,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,43.000000,-6.000000,0.000000,top
+J11,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,91.000000,-6.000000,0.000000,top
+J12,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,43.000000,-28.000000,0.000000,top
+J13,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,91.000000,-28.000000,0.000000,top
+J14,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,43.000000,-50.000000,0.000000,top
+J15,EPS inhibit,PinHeader_1x02_P2.54mm_Vertical,91.000000,-50.000000,0.000000,top

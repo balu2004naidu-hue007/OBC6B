@@ -1,0 +1,37 @@
+{
+  "success": true,
+  "platform": "linux",
+  "symbol_query": "U1",
+  "package_query": null,
+  "footprint_query": "RDN0011A",
+  "symbol_roots": [
+    "./power",
+    "/usr/share/kicad/symbols"
+  ],
+  "footprint_roots": [
+    "./power",
+    "/usr/share/kicad/footprints"
+  ],
+  "symbol_found": true,
+  "symbol_matches": [
+    {
+      "symbol_name": "U1",
+      "library_file": "./power/PWR.kicad_sym",
+      "library_nickname": "PWR",
+      "root": "./power"
+    }
+  ],
+  "footprint_found": true,
+  "footprint_matches": [
+    {
+      "footprint_name": "RDN0011A",
+      "match_type": "exact_name",
+      "library_dir": "./power/RDN.pretty",
+      "library_nickname": "RDN",
+      "footprint_file": "./power/RDN.pretty/RDN0011A.kicad_mod",
+      "root": "./power"
+    }
+  ],
+  "footprint_match_limit": 50,
+  "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+}

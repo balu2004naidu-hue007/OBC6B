@@ -1,0 +1,7 @@
+Lossless line, assumed 20 ohm driver, 8 pF receiver
+Vd d 0 pulse(0 3.3 2n 4n 4n 35n 90n)
+Rd d a 67
+T1 a 0 y 0 Z0=80 TD=2011.7p
+Cl y 0 8p
+.tran .03n 80n
+.end

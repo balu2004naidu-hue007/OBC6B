@@ -1,0 +1,2 @@
+PASS Node DOM stub, 72 replay states and 36 traces agree with CSV. Below 95% in 7 cases.
+PASS 12 Rev C plot minima versus banks.csv

@@ -1,0 +1,35 @@
+{
+  "success": true,
+  "platform": "linux",
+  "symbol_query": "BSS138",
+  "package_query": null,
+  "footprint_query": "SOT-23",
+  "symbol_roots": [
+    "/usr/share/kicad/symbols"
+  ],
+  "footprint_roots": [
+    "/usr/share/kicad/footprints"
+  ],
+  "symbol_found": true,
+  "symbol_matches": [
+    {
+      "symbol_name": "BSS138",
+      "library_file": "/usr/share/kicad/symbols/Transistor_FET.kicad_sym",
+      "library_nickname": "Transistor_FET",
+      "root": "/usr/share/kicad/symbols"
+    }
+  ],
+  "footprint_found": true,
+  "footprint_matches": [
+    {
+      "footprint_name": "SOT-23",
+      "match_type": "exact_name",
+      "library_dir": "/usr/share/kicad/footprints/Package_TO_SOT_SMD.pretty",
+      "library_nickname": "Package_TO_SOT_SMD",
+      "footprint_file": "/usr/share/kicad/footprints/Package_TO_SOT_SMD.pretty/SOT-23.kicad_mod",
+      "root": "/usr/share/kicad/footprints"
+    }
+  ],
+  "footprint_match_limit": 50,
+  "note": "Package-name matches are candidates. Confirm the exact package and pad mapping against the datasheet before reuse."
+}

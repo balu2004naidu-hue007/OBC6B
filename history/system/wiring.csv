@@ -1,0 +1,52 @@
+bridge,pin,net,other_terminal,requirement
+J10,1,EN0,Pack J10.1,EN5VA
+J10,2,GND,Pack J10.2,GND
+J11,1,EN1,Pack J11.1,EN5VB
+J11,2,GND,Pack J11.2,GND
+J12,1,EN2,Pack J12.1,EN3V3A
+J12,2,GND,Pack J12.2,GND
+J13,1,EN3,Pack J13.1,EN3V3B
+J13,2,GND,Pack J13.2,GND
+J14,1,EN4,Pack J14.1,EN1V8A
+J14,2,GND,Pack J14.2,GND
+J15,1,EN5,Pack J15.1,EN1V8B
+J15,2,GND,Pack J15.2,GND
+J1,1,H0,P1A.1,Direct
+J1,2,H1,P1A.2,Direct
+J1,3,H2,P1A.3,Direct
+J1,4,H3,P1A.4,Direct
+J1,5,GND,P1A.5,Direct
+J1,6,AUX,P1A.6,Direct
+J2,1,H4,P1A.7,Direct
+J2,2,H5,P1A.8,Direct
+J2,3,READY,P1A.9,Direct
+J2,4,SETTLE,P1A.10,Direct
+J2,5,GND,P1A.11,Direct
+J2,6,unconnected-(J2-P6-Pad6),P1A.12,Leave open
+J3,1,CS,P1B.1,Direct
+J3,2,SCK,P1B.2,Direct
+J3,3,MOSI,P1B.3,Direct
+J3,4,ALARM,P1B.4,Direct
+J3,5,GND,P1B.5,Direct
+J3,6,unconnected-(J3-P6-Pad6),P1B.6,Leave open
+J4,1,D0,P1B.7,Direct
+J4,2,D1,P1B.8,Direct
+J4,3,LIVE,P1B.9,Direct
+J4,4,DONE,P1B.10,Direct
+J4,5,GND,P1B.11,Direct
+J4,6,unconnected-(J4-P6-Pad6),P1B.12,Leave open
+J5,1,CS,Main J14.1,62 ohm at J14
+J5,2,SCK,Main J14.2,62 ohm at J14
+J5,3,GND,Main J14.3,Direct
+J5,4,MOSI,Main J14.4,62 ohm at J14
+J5,5,unconnected-(J5-P5-Pad5),Main J14.5,Leave open
+J5,6,GND,Main J14.6,Direct
+J6,1,READY,EPS,Direct
+J6,2,SETTLE,EPS,Direct
+J6,3,GND,EPS,Direct
+J7,1,D0,Monitor,Direct
+J7,2,D1,Monitor,Direct
+J7,3,LIVE,Monitor,Direct
+J7,4,ALARM,Monitor,Direct
+J7,5,DONE,Monitor,Direct
+J7,6,GND,Monitor,Direct

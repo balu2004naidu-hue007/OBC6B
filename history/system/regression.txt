@@ -1,0 +1,62 @@
+Found 0 violations
+Saved ERC Report to system/OBC6B-erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to system/OBC6B-drc.txt
+Found 0 violations
+Saved ERC Report to system/PowerPack-erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to system/PowerPack-drc.txt
+Found 0 violations
+Saved ERC Report to system/Bridge-erc.txt
+Found 0 violations
+Found 0 unconnected items
+Found 0 schematic parity issues
+Saved DRC Report to system/Bridge-drc.txt
+SMD 79
+Headers 15
+PASS positions, packages, DNP, outline, Gerber set and drill coordinates including 192 vias
+CAN length difference mm 0.77
+4k7 rise estimate at 50 pF 199 ns
+4k7 rise estimate at 100 pF 398 ns
+4k7 rise estimate at 150 pF 597 ns
+4k7 rise estimate at 200 pF 796 ns
+4k7 rise estimate at 250 pF 996 ns
+4k7 rise estimate at 300 pF 1195 ns
+smd 92
+tht 14
+PASS positions, packages, outline, Gerber set and drill coordinates including 108 vias
+PASS all 106 placement coordinates and rotations match board
+smd 22
+tht 13
+PASS positions, packages, outline, Gerber set and drill coordinates including 41 vias
+PASS all 35 placement coordinates and rotations match board
+Staged True minimum V 5.564 passing 18 / 18
+Staged False minimum V 5.314 passing 12 / 18
+PASS SPI and six enable harness maps
+PASS three-board local manufacturing geometry screen
+PASS 235 fitted positions plus harness resistors and external module
+Power board peak rise range K 22.51467158950448 27.71202435412428
+Power board peak rise range K 13.895692143462462 15.97446254954615
+Power board peak rise range K 10.134157034858019 11.263394549564353
+Power board peak rise range K 7.995354330566843 8.706362038520188
+  Machine:                           ARM
+  Entry point address:               0x8000041
+4024 supervisor.bin
+PASS 16 ARM epochs, three compiled lanes and supervisor SPI
+PASS settle stalls and six staged releases plus final wait
+PASS 16 ARM-to-FPGA frame decisions [0, 3, 3, 2, 0, 0, 2, 1, 1, 0, 0, 2, 2, 2, 3, 3]
+PASS repeat, truncated, CRC, timeout
+PASS single lane masked, bad majority vetoed, ECC fatal latched, EPS loss
+stderr Warning: can't find the initialization file spinit.
+Combined simultaneous rail cases 72 / 72 minima 4.93140374 3.15027952 1.7272957
+series 0 pass 1 / 54
+series 33 pass 39 / 54
+series 47 pass 51 / 54
+stderr Warning: can't find the initialization file spinit.
+series 56 pass 54 / 54
+series 62 pass 54 / 54
+series 68 pass 54 / 54

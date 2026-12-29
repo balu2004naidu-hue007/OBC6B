@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OBC6B • Fault laboratory</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081321;color:#ecf2fa;font:15px/1.5 Arial,sans-serif}main{margin:auto;max-width:1120px;padding:4vw 3vw}header,.row{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:1px solid #304355;padding-bottom:14px}small,label,b,button,select{font:600 12px/1.5 DejaVu Sans Mono, monospace;letter-spacing:.05em}small,label{color:#9eb4c9}h1{font-size:clamp(28px,4vw,48px);letter-spacing:-.045em;margin:24px 0 0}p{color:#b0c4d6;margin:7px 0 18px}section{background:#101f31;border:1px solid #293e54;padding:clamp(14px,2vw,26px);border-radius:16px;margin-top:20px}h2{font-size:19px;margin:0}button,select{border-radius:7px;background:#192f47;color:white;padding:9px;border:1px solid #42607b;cursor:pointer;max-width:100%}button:hover,button.on{background:#88ead6;color:#071420}button:focus-visible,select:focus-visible{outline:2px solid white}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:20px 0}.cell{background:#081626;border-radius:9px;padding:16px;border-top:2px solid var(--c);min-height:112px}.cell strong{display:block;color:var(--c);font-size:19px;margin:5px 0}#steps{display:grid;grid-template-columns:repeat(12,1fr);gap:5px}#steps button{padding:10px 0;border-bottom:3px solid var(--c)}.mint{color:#88ead6}.gold{color:#ffbe70}.plot{display:grid;grid-template-columns:2.4fr 1fr;gap:20px;align-items:center}svg{width:100%;display:block}#low{font-size:30px;display:block}footer{padding:18px 0;color:#9eb4c9;font-size:13px} @media(max-width:680px){.grid{grid-template-columns:1fr 1fr}.plot{grid-template-columns:1fr}#steps{grid-template-columns:repeat(6,1fr)}.cell{padding:10px}.cell strong{font-size:16px}}
+#strip{display:grid;grid-template-columns:repeat(16,1fr);gap:5px;margin-top:12px}#strip button{padding:6px 0;height:65px;display:flex;flex-direction:column;justify-content:space-between;align-items:center}#strip span{background:var(--c);width:65%;border-radius:2px}#strip button[aria-pressed=true]{outline:2px solid white;background:#324761}details{border-top:1px solid #31445a;margin-top:18px;padding-top:12px}summary{cursor:pointer}input{display:block;width:100%;padding:12px;background:#081626;color:white;border:1px solid #42607b;font:14px DejaVu Sans Mono, monospace;margin:12px 0} @media(max-width:680px){#strip{grid-template-columns:repeat(8,1fr)}.cell{min-width:0;overflow-wrap:anywhere}} </style><main><header><b class="mint">◈ &nbsp; OBC6B &nbsp; / &nbsp; RELEASE H</b><small>SPACE ELECTRONICS &nbsp; • &nbsp; BENCH MODEL</small></header>
+<h1>What survives a fault?</h1><p>Replay the C voter and compare the earlier power model with 144 new transfers in panel 07. All data is embedded. No live hardware is connected.</p>
+<section><div class="row"><h2>01 &nbsp; Payload command review</h2><select id="scenario" aria-label="Mission scenario">
+<option>Power source change</option><option>Repeated ECC failure</option><option selected>Two wrong processors</option><option>Intermittent link faults</option><option>Voter restart</option><option>Two silent processors</option><option>False battery reading</option><option>Invalid battery reading</option></select></div>
+<p id="story"></p>
+<div class="row"><b id="instant"></b><small>SELECT A TIME STEP TO INSPECT THE DECISION</small></div>
+<div id="strip"></div>
+<div class="grid" id="summary"></div>
+<div class="row"><b id="verdict"></b><small id="lanehealth"></small></div>
+<details><summary>How the workload works</summary><p>The simulated battery reserve and eclipse flag determine the maximum payload level. Below 20% the payload holds. In sunlight, sampling starts at 40% and high-rate collection starts at 70%. During eclipse only housekeeping and, from 75%, sampling are allowed. A separate interval check can veto a wrong vote. Two consecutive permitted nonzero proposals are needed after a hold.</p></details>
+<details><summary>Decode an emulated SPI packet</summary>
+<p>This separate 16-step ARM capture has three bad lane C replies and a power source change. Choose a captured packet, flip one bit or enter a 14-byte hexadecimal frame.</p>
+<div class="row"><select id="packet" aria-label="Captured packet"></select><button id="flip">Flip data bit</button></div>
+<input id="hexdata" aria-label="Packet hex" maxlength="48" spellcheck="false"><b id="decoded"></b>
+</details></section>
+<section><div class="row"><h2>02 &nbsp; Raw voter only</h2><select id="fault" aria-label="Fault type"><option>Single memory bit</option><option selected>Double memory bit</option><option>Stale epoch</option><option>Corrupt serial frame</option><option>Two silent lanes</option><option>Two identical wrong results</option></select></div>
+<div class="grid" id="cells"></div><div class="row"><b id="epoch"></b><small>INJECTION &nbsp; 02–04 &nbsp; / &nbsp; CLEAN INPUTS &nbsp; 05–11</small><button id="play">▶ Replay</button></div><div id="steps" style="margin:13px 0"></div>
+<div id="explain" aria-live="polite"></div></section>
+<section><div class="row"><h2>03 &nbsp; Power transfer</h2><div class="row">
+<label>RAIL <select id="rail"><option>5</option><option selected>3.3</option><option>1.8</option></select> V</label>
+<label>BANK <select id="cap"><option selected value="bank">Rev C</option><option value="10">10 µF</option><option value="22">22 µF</option><option value="56">56 µF</option></select></label>
+<label>GAP µs <select id="delay"><option>1</option><option>5</option><option selected>10</option><option>20</option></select></label></div></div>
+<div class="plot"><svg id="graph" viewBox="0 0 560 215" role="img" aria-label="Output voltage versus time in microseconds"></svg><div><small>MINIMUM OUTPUT</small><strong id="low"></strong><b id="result"></b><p id="details"></p></div></div>
+<small>NGSPICE &nbsp; / &nbsp; 0.10 Ω path · dashed line at 95%. Rev C uses both sources at 98%, 50% retained capacitance and 20 mΩ ESR. Reference cases use nominal A, 99% B and zero ESR. Actual mux timing and capacitor bias remain unmeasured.</small><p>Rev C met the 95% screen in 108 of 108 cases at 98–100% supply. At 96% supply, 17 of 36 cases fell below the screen. See banks.csv for the complete sweep.</p></section>
+<section><div class="row"><h2>04 &nbsp; I²C and CAN fault replay</h2><small>ARM EMULATION • 16 STEPS</small></div>
+<p>The bus voter reads a simulated power controller. A bad sample forces hold. A failed CAN report leaves the local decision intact. This trace is independent of panels 01–03.</p>
+<div class="row"><button id="earlier">← Previous</button><b id="busstep"></b><button id="later">Next →</button></div>
+<input type="range" min="0" max="15" value="3" id="cursor" aria-label="Bus step" style="padding:0;accent-color:#88ead6">
+<div class="grid" id="buscards"></div>
+<p id="bustext"></p><small>CAN REQUEST • STANDARD ID 0x321 • HEX</small><div><b class="mint" id="bushex"></b></div>
+</section>EXTRA_PANEL<footer>OBC6B · Engineering review &nbsp; / &nbsp; Expected values are known only to the test harness. The voter cannot detect an agreeing but incorrect majority.</footer></main>
+<script>
+const runs=REPLAYS, waves=TRACES, $=id=>document.getElementById(id), green='#88ead6',red='#ff9389',gold='#ffbe70';
+let n=4,timer=null;
+function draw(){
+let k=$('fault').selectedIndex,r=runs[k], [x,y,en,valid,fix,agree,block,...clean]=r[n],active=n>=2&&n<=4;
+let html='',bad=en&&x!=y;
+function card(a,b,c,color){html+='<div class="cell" style="--c:'+color+'"><small>'+a+'</small><strong>'+b+'</strong><small>'+c+'</small></div>'}
+for(let i=0;i<3;i++){
+let bit=1<<i, ok=valid&bit, q=block&bit;
+let state=!ok?['','Double error','Stale','CRC error','Timeout'][k]:fix&bit?'Corrected':!en?'No quorum':!(agree&bit)?'Dissent':'Agrees';
+card('LANE '+ 'ABC'[i],state,q?'Isolated · '+clean[i]+'/4':ok?'Value '+(x+(k===5&&active&&i>0?1:0)):'Rejected',!ok||q?red:state==='Agrees'?green:gold)}
+card('VOTER',en?(bad?'Wrong ':'Output ')+y:'Inhibited','Expected '+x,bad||!en?red:green);
+$('cells').innerHTML=html;$('epoch').textContent='EPOCH '+String(n).padStart(2,'0');
+$('steps').innerHTML=r.map(([a,b,c],i)=>'<button style="--c:'+(!c||a!==b?red:i>=2&&i<=4?gold:green)+'" class="'+(n===i?'on':'')+'" onclick="pause();n='+i+';draw()">'+String(i).padStart(2,'0')+'</button>').join('');
+$('explain').textContent=n<2?'Baseline. All three lanes return the known test value.':[
+'The decoder corrects a single flipped bit before voting. Lane C stays eligible.',
+'Two flipped bits are detected. A and B continue without C.',
+'The frame passes CRC but belongs to a prior epoch. The voter excludes it.',
+'The serial frame fails CRC. Its payload never reaches the decoder.',
+'Only one valid reply remains. Output is inhibited.',
+'B and C agree on the wrong result. A is healthy but loses the vote.'
+][k]+(n>=5?(k===4?' Even with replies restored, two isolated lanes require a supervised reset.':n<9&&k!==0?' Four consecutive matches against a trusted pair are required to return.':' All lanes are eligible again.'):n===4&&block?' Three strikes trigger isolation.':'');
+}
+function pause(){clearInterval(timer);timer=null;$('play').textContent='▶ Replay'}
+$('play').onclick=()=>{if(timer)return pause();n=0;draw();$('play').textContent='Ⅱ Pause';timer=setInterval(()=>{n++;draw();if(n===11)pause()},750)};
+$('fault').onchange=()=>{pause();n=4;draw()};
+function plot(){
+let v=+$('rail').value,c=$('cap').value,d=+$('delay').value,arr=waves[[v,c,d].join('_')],lo=Math.min(...arr.map(a=>a[1])),pass=lo>=.95*v;
+let base=Math.min(lo*.993,v*.935),Y=y=>20+150*(v-y)/(v-base),X=x=>55+9.6*x;
+let s='<rect x="151" y="20" width="'+d*9.6+'" height="150" fill="#ffbe7017"/>';
+for(let a of [v,v*.95,base])s+='<path d="M55 '+Y(a)+'h480" stroke="'+(a===v*.95?gold:'#40556b')+'" stroke-dasharray="5 4"/><text x="0" y="'+(Y(a)+4)+'">'+a.toFixed(3)+'</text>';
+for(let i=0;i<=50;i+=10)s+='<text x="'+(X(i)-5)+'" y="193">'+i+'</text>';
+$('graph').innerHTML='<g fill="#a6bed6" font-family="DejaVu Sans Mono, monospace" font-size="13">'+s+'<text x="260" y="213">Time (µs)</text></g><polyline stroke="'+green+'" stroke-width="2.7" fill="none" points="'+arr.map(([x,y])=>X(x)+','+Y(y)).join(' ')+'"/>';
+$('low').textContent=lo.toFixed(4)+' V';$('result').style.color=pass?green:red;$('result').textContent=pass?'WITHIN 95% SCREEN':'BELOW 95% SCREEN';
+$('details').textContent=(c==='bank'?(v===3.3?'164.5':'70.5')+' µF effective · ':'')+({5:120,3.3:320,1.8:80}[v])+' mA load · '+Math.round((v-lo)*1000)+' mV below nominal. Shading marks the open interval.'}
+for(let id of ['rail','cap','delay'])$(id).onchange=plot;draw();plot();
+const series=MISSION_DATA,capture=ARM_DATA,levels=['Hold','Housekeeping','Sample','High rate'];
+let instant=3;
+function mission(){
+ const k=$('scenario').selectedIndex||0, data=series[k], [truth,sample,expected,raw,out,reason,blocked,valid,agree]=data[instant];
+ const stories=['At step 04 the power source changes. The computer pauses the payload and requires two valid proposals to resume.','Two memory bits flip on C at steps 02–04. A and B continue while C earns re-entry.','B and C agree on an incorrect command at steps 02–04. The interval check vetoes it and protects the healthy dissenter from isolation.','C sends damaged frames at steps 02, 04 and 06. A valid reply between faults clears the strike count.','At step 07 the voter loses its state. A fresh valid pair of proposals is required before output resumes.','B and C disappear at steps 02–04. A alone cannot readmit either one. Output stays inhibited.','At step 07 the true input is 65% in eclipse. All lanes receive 90% in sunlight. A plausible shared error defeats both checks.','At step 07 a reserve of 110% is rejected even though all processors agree.'];
+ $('story').textContent=stories[k];
+ $('instant').textContent='STEP '+String(instant).padStart(2,'0')+' / 15';
+ $('strip').innerHTML=data.map((r,i)=>'<button style="--c:'+(r[4]&&r[4]!=r[2]?red:r[5]?gold:green)+'" aria-pressed="'+(i===instant)+'" onclick="instant='+i+';mission()">'+String(i).padStart(2,'0')+'<span style="height:'+(4+8*r[4])+'px"></span></button>').join('');
+ let show=v=>(v&127)+'% '+(v&128?'dark':'sun'),wrong=out&&out!==expected;
+ $('summary').innerHTML=[['TRUE STATE',show(truth),'Test harness',green],['RECEIVED',show(sample),'Shared input',truth!==sample?red:green],['RAW VOTE',levels[raw]||'No pair','Expected '+levels[expected],raw===expected?green:gold],['FINAL COMMAND',levels[out],wrong?'Unsafe result':reason?'Inhibited':'Released',wrong?red:reason?gold:green]].map(([a,b,c,col])=>'<div class="cell" style="--c:'+col+'"><small>'+a+'</small><strong>'+b+'</strong><small>'+c+'</small></div>').join('');
+ $('verdict').textContent=wrong?'MISSED SHARED ERROR':['PERMITTED','NO QUORUM','INPUT OUT OF RANGE','POWER CHANGE','VETO • WRONG MAJORITY','LOW RESERVE','WAIT FOR SECOND SAMPLE'][reason];
+ $('verdict').style.color=wrong?red:reason?gold:green;
+ const lanes=n=>['A','B','C'].filter((_,i)=>n>>i&1).join('')||'none';
+ $('lanehealth').textContent='VALID '+lanes(valid)+'   /   AGREE '+lanes(agree)+'   /   ISOLATED '+lanes(blocked)
+}
+$('scenario').onchange=()=>{instant=[4,4,3,4,7,5,7,7][$('scenario').selectedIndex];mission()};
+function decodePacket(){
+ const s=$('hexdata').value.replace(/\s/g,''),o=$('decoded');o.style.color=red;
+ if(!/^[a-f\d]{28}$/i.test(s)){o.textContent='Enter 14 bytes in hex';return}
+ let p=s.match(/../g).map(x=>parseInt(x,16)),z=0;
+ for(let v of p){z^=v;for(let i=0;i<8;i++)z=((z<<1)^(z&128?7:0))&255}
+ if(z||p[0]!==214){o.textContent='REJECTED • CRC or header mismatch';return}
+ o.style.color=green;o.textContent='CRC OK • Step '+(p[1]+256*p[2])+' • Reserve '+(p[3]&127)+'% • '+(levels[p[11]]||'Unknown')+' • Reason '+p[12]
+}
+$('packet').innerHTML=capture.map((p,i)=>'<option value="'+i+'">ARM step '+i+'</option>').join('');
+$('packet').onchange=()=>{$('hexdata').value=capture[$('packet').selectedIndex||0];decodePacket()};
+$('hexdata').oninput=decodePacket;
+$('flip').onclick=()=>{let s=$('hexdata').value.replace(/\s/g,'');if(/^[a-f\d]{28}$/i.test(s))$('hexdata').value=s.slice(0,6)+(parseInt(s.slice(6,8),16)^1).toString(16).padStart(2,'0')+s.slice(8);decodePacket()};
+$('packet').onchange();mission();
+const busRows=BUS_ROWS;
+function showBus(){
+ let i=Number($('cursor').value||3);
+ if(String($('cursor').value)==='0')i=0;
+ const [step,stim,eps,can,sample,level,why,hex]=busRows[i];
+ $('earlier').disabled=i===0;$('later').disabled=i===15;
+ $('busstep').textContent='STEP '+String(step).padStart(2,'0')+' / 15';
+ let cards=[['I²C INPUT',['Valid','NACK','Line fault','Timeout','CRC fault','Stale','Range'][eps],eps?'Rejected':sample+'% sun',eps?red:green],['STIMULUS',stim,'EPS stream',eps?gold:green],['LOCAL OUTPUT',levels[level],'Reason '+why,level?green:gold],['CAN STATUS',['Sent','Clock fault','FIFO full','Bus off','Cancelled','Timeout'][can],can?'Report failed':'Emulated',can?red:green]];
+ $('buscards').innerHTML=cards.map(([a,b,c,t])=>'<div class="cell" style="--c:'+t+'"><small>'+a+'</small><strong>'+b+'</strong><small>'+c+'</small></div>').join('');
+ $('bushex').textContent=hex?hex.match(/../g).join(' ').toUpperCase():'No request queued';
+ $('bustext').textContent=eps?'The power sample was rejected. The voter sent the invalid marker to the lanes and withheld the command.':why===3?'The rail source changed. The voter resets its release counter.':why===6?'One valid sample received. A second permitted proposal is required.':can?'The local scheduler still runs. Ground telemetry for this step may be missing.':i===2?'The sequence counter wrapped from 65535 to 0. This is a forward step.':'The power input passed validation and the controller reported transmission.';
+}
+$('cursor').oninput=showBus;
+$('earlier').onclick=()=>{$('cursor').stepDown();showBus()};
+$('later').onclick=()=>{$('cursor').stepUp();showBus()};
+showBus();
+</script></html>

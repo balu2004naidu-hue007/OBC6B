@@ -1,0 +1,4 @@
+PASS compiled ARM restart after 26 byte-boundary power cuts
+PASS 192 bit flips in latest slot, older record selected
+PASS serial wrap, absent memory and timeout. Cold boot never restores actuator authority.
+PASS 16 integrated ARM epochs, three lanes, EPS faults, CAN, 15 saves with busy-bus skip and recovery of last exact SPI packet

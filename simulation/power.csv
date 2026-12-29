@@ -1,0 +1,136 @@
+VIN_V,efficiency,state,5V,3V3,1V8,estimated_W,margin_W
+6,0.65,normal,higher,higher,higher,3.085,1.915
+6,0.65,A lost,B,B,B,3.085,1.915
+6,0.65,B lost,A,A,A,3.085,1.915
+6,0.65,5VA lost,B,higher,higher,3.085,1.915
+6,0.65,3V3A lost,higher,B,higher,3.085,1.915
+6,0.65,1V8A lost,higher,higher,B,3.085,1.915
+6,0.65,5VB lost,A,higher,higher,3.085,1.915
+6,0.65,3V3B lost,higher,A,higher,3.085,1.915
+6,0.65,1V8B lost,higher,higher,A,3.085,1.915
+6,0.75,normal,higher,higher,higher,2.698,2.302
+6,0.75,A lost,B,B,B,2.698,2.302
+6,0.75,B lost,A,A,A,2.698,2.302
+6,0.75,5VA lost,B,higher,higher,2.698,2.302
+6,0.75,3V3A lost,higher,B,higher,2.698,2.302
+6,0.75,1V8A lost,higher,higher,B,2.698,2.302
+6,0.75,5VB lost,A,higher,higher,2.698,2.302
+6,0.75,3V3B lost,higher,A,higher,2.698,2.302
+6,0.75,1V8B lost,higher,higher,A,2.698,2.302
+6,0.85,normal,higher,higher,higher,2.403,2.597
+6,0.85,A lost,B,B,B,2.403,2.597
+6,0.85,B lost,A,A,A,2.403,2.597
+6,0.85,5VA lost,B,higher,higher,2.403,2.597
+6,0.85,3V3A lost,higher,B,higher,2.403,2.597
+6,0.85,1V8A lost,higher,higher,B,2.403,2.597
+6,0.85,5VB lost,A,higher,higher,2.403,2.597
+6,0.85,3V3B lost,higher,A,higher,2.403,2.597
+6,0.85,1V8B lost,higher,higher,A,2.403,2.597
+7.5,0.65,normal,higher,higher,higher,3.094,1.906
+7.5,0.65,A lost,B,B,B,3.094,1.906
+7.5,0.65,B lost,A,A,A,3.094,1.906
+7.5,0.65,5VA lost,B,higher,higher,3.094,1.906
+7.5,0.65,3V3A lost,higher,B,higher,3.094,1.906
+7.5,0.65,1V8A lost,higher,higher,B,3.094,1.906
+7.5,0.65,5VB lost,A,higher,higher,3.094,1.906
+7.5,0.65,3V3B lost,higher,A,higher,3.094,1.906
+7.5,0.65,1V8B lost,higher,higher,A,3.094,1.906
+7.5,0.75,normal,higher,higher,higher,2.707,2.293
+7.5,0.75,A lost,B,B,B,2.707,2.293
+7.5,0.75,B lost,A,A,A,2.707,2.293
+7.5,0.75,5VA lost,B,higher,higher,2.707,2.293
+7.5,0.75,3V3A lost,higher,B,higher,2.707,2.293
+7.5,0.75,1V8A lost,higher,higher,B,2.707,2.293
+7.5,0.75,5VB lost,A,higher,higher,2.707,2.293
+7.5,0.75,3V3B lost,higher,A,higher,2.707,2.293
+7.5,0.75,1V8B lost,higher,higher,A,2.707,2.293
+7.5,0.85,normal,higher,higher,higher,2.412,2.588
+7.5,0.85,A lost,B,B,B,2.412,2.588
+7.5,0.85,B lost,A,A,A,2.412,2.588
+7.5,0.85,5VA lost,B,higher,higher,2.412,2.588
+7.5,0.85,3V3A lost,higher,B,higher,2.412,2.588
+7.5,0.85,1V8A lost,higher,higher,B,2.412,2.588
+7.5,0.85,5VB lost,A,higher,higher,2.412,2.588
+7.5,0.85,3V3B lost,higher,A,higher,2.412,2.588
+7.5,0.85,1V8B lost,higher,higher,A,2.412,2.588
+9,0.65,normal,higher,higher,higher,3.103,1.897
+9,0.65,A lost,B,B,B,3.103,1.897
+9,0.65,B lost,A,A,A,3.103,1.897
+9,0.65,5VA lost,B,higher,higher,3.103,1.897
+9,0.65,3V3A lost,higher,B,higher,3.103,1.897
+9,0.65,1V8A lost,higher,higher,B,3.103,1.897
+9,0.65,5VB lost,A,higher,higher,3.103,1.897
+9,0.65,3V3B lost,higher,A,higher,3.103,1.897
+9,0.65,1V8B lost,higher,higher,A,3.103,1.897
+9,0.75,normal,higher,higher,higher,2.716,2.284
+9,0.75,A lost,B,B,B,2.716,2.284
+9,0.75,B lost,A,A,A,2.716,2.284
+9,0.75,5VA lost,B,higher,higher,2.716,2.284
+9,0.75,3V3A lost,higher,B,higher,2.716,2.284
+9,0.75,1V8A lost,higher,higher,B,2.716,2.284
+9,0.75,5VB lost,A,higher,higher,2.716,2.284
+9,0.75,3V3B lost,higher,A,higher,2.716,2.284
+9,0.75,1V8B lost,higher,higher,A,2.716,2.284
+9,0.85,normal,higher,higher,higher,2.421,2.579
+9,0.85,A lost,B,B,B,2.421,2.579
+9,0.85,B lost,A,A,A,2.421,2.579
+9,0.85,5VA lost,B,higher,higher,2.421,2.579
+9,0.85,3V3A lost,higher,B,higher,2.421,2.579
+9,0.85,1V8A lost,higher,higher,B,2.421,2.579
+9,0.85,5VB lost,A,higher,higher,2.421,2.579
+9,0.85,3V3B lost,higher,A,higher,2.421,2.579
+9,0.85,1V8B lost,higher,higher,A,2.421,2.579
+10.5,0.65,normal,higher,higher,higher,3.112,1.888
+10.5,0.65,A lost,B,B,B,3.112,1.888
+10.5,0.65,B lost,A,A,A,3.112,1.888
+10.5,0.65,5VA lost,B,higher,higher,3.112,1.888
+10.5,0.65,3V3A lost,higher,B,higher,3.112,1.888
+10.5,0.65,1V8A lost,higher,higher,B,3.112,1.888
+10.5,0.65,5VB lost,A,higher,higher,3.112,1.888
+10.5,0.65,3V3B lost,higher,A,higher,3.112,1.888
+10.5,0.65,1V8B lost,higher,higher,A,3.112,1.888
+10.5,0.75,normal,higher,higher,higher,2.725,2.275
+10.5,0.75,A lost,B,B,B,2.725,2.275
+10.5,0.75,B lost,A,A,A,2.725,2.275
+10.5,0.75,5VA lost,B,higher,higher,2.725,2.275
+10.5,0.75,3V3A lost,higher,B,higher,2.725,2.275
+10.5,0.75,1V8A lost,higher,higher,B,2.725,2.275
+10.5,0.75,5VB lost,A,higher,higher,2.725,2.275
+10.5,0.75,3V3B lost,higher,A,higher,2.725,2.275
+10.5,0.75,1V8B lost,higher,higher,A,2.725,2.275
+10.5,0.85,normal,higher,higher,higher,2.43,2.57
+10.5,0.85,A lost,B,B,B,2.43,2.57
+10.5,0.85,B lost,A,A,A,2.43,2.57
+10.5,0.85,5VA lost,B,higher,higher,2.43,2.57
+10.5,0.85,3V3A lost,higher,B,higher,2.43,2.57
+10.5,0.85,1V8A lost,higher,higher,B,2.43,2.57
+10.5,0.85,5VB lost,A,higher,higher,2.43,2.57
+10.5,0.85,3V3B lost,higher,A,higher,2.43,2.57
+10.5,0.85,1V8B lost,higher,higher,A,2.43,2.57
+12,0.65,normal,higher,higher,higher,3.121,1.879
+12,0.65,A lost,B,B,B,3.121,1.879
+12,0.65,B lost,A,A,A,3.121,1.879
+12,0.65,5VA lost,B,higher,higher,3.121,1.879
+12,0.65,3V3A lost,higher,B,higher,3.121,1.879
+12,0.65,1V8A lost,higher,higher,B,3.121,1.879
+12,0.65,5VB lost,A,higher,higher,3.121,1.879
+12,0.65,3V3B lost,higher,A,higher,3.121,1.879
+12,0.65,1V8B lost,higher,higher,A,3.121,1.879
+12,0.75,normal,higher,higher,higher,2.734,2.266
+12,0.75,A lost,B,B,B,2.734,2.266
+12,0.75,B lost,A,A,A,2.734,2.266
+12,0.75,5VA lost,B,higher,higher,2.734,2.266
+12,0.75,3V3A lost,higher,B,higher,2.734,2.266
+12,0.75,1V8A lost,higher,higher,B,2.734,2.266
+12,0.75,5VB lost,A,higher,higher,2.734,2.266
+12,0.75,3V3B lost,higher,A,higher,2.734,2.266
+12,0.75,1V8B lost,higher,higher,A,2.734,2.266
+12,0.85,normal,higher,higher,higher,2.439,2.561
+12,0.85,A lost,B,B,B,2.439,2.561
+12,0.85,B lost,A,A,A,2.439,2.561
+12,0.85,5VA lost,B,higher,higher,2.439,2.561
+12,0.85,3V3A lost,higher,B,higher,2.439,2.561
+12,0.85,1V8A lost,higher,higher,B,2.439,2.561
+12,0.85,5VB lost,A,higher,higher,2.439,2.561
+12,0.85,3V3B lost,higher,A,higher,2.439,2.561
+12,0.85,1V8B lost,higher,higher,A,2.439,2.561

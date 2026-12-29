@@ -1,0 +1,1 @@
+PASS 256 clean words, 3328 corrected singles, 19968 detected doubles, 196608 one-lane substitutions, 768 missing-lane and 768 lost-quorum cases, split vote and recovery.

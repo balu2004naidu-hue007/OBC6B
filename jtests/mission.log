@@ -1,0 +1,7 @@
+nominal {'seconds': 5400, 'holds': 1, 'wrong': 0}
+isolated {'seconds': 5400, 'holds': 1, 'wrong': 0, 'cycles': 2}
+majority {'seconds': 5400, 'holds': 14, 'wrong': 0, 'cycles': 4}
+lost {'seconds': 5400, 'holds': 12, 'wrong': 0}
+trip {'seconds': 5400, 'holds': 2421, 'wrong': 0}
+common {'seconds': 5400, 'holds': 1, 'wrong': 50}
+90-day campaign {'seconds': 7776000, 'holds': 34561, 'wrong': 0, 'cycles': 8640}

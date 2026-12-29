@@ -1,0 +1,4 @@
+PASS settle stalls and six staged releases plus final wait
+PASS 16 ARM-to-FPGA frame decisions [0, 3, 3, 2, 0, 0, 2, 1, 1, 0, 0, 2, 2, 2, 3, 3]
+PASS repeat, truncated, CRC, timeout
+PASS single lane masked, bad majority vetoed, ECC fatal latched, EPS loss

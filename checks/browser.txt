@@ -1,0 +1,10 @@
+PASS 360 px, 128 mission states and all SPI bit-toggle scenarios
+PASS 360 px, 16 bus states and navigation
+PASS supply and recorder controls 360
+PASS 360 px, 144 regulated transfers and protected memory replay
+PASS 360 px, 72 replay states, 48 transfer plots
+PASS 1280 px, 128 mission states and all SPI bit-toggle scenarios
+PASS 1280 px, 16 bus states and navigation
+PASS supply and recorder controls 1280
+PASS 1280 px, 144 regulated transfers and protected memory replay
+PASS 1280 px, 72 replay states, 48 transfer plots
