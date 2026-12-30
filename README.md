@@ -60,6 +60,10 @@ The EPS must supply mode-0 SPI packets of E1 hex, total milliwatts high byte, lo
 
 ## Reproduce the checks
 
+Run `bash verify-release.sh` from the root for a standalone Linux check using Python 3, Bash and coreutils. It verifies the manifest and rebuilds the power sweep and replay in a temporary directory. The separate independent-reference study uses the simulator’s expected command as an ideal second source. It vetoed all 50 wrong commands in that scenario. Real independent sensing, source freshness checks and a hardware veto are still required. Correlated errors can still pass.
+
+**Power acceptance** — Keep the 320 mA stress case outside the proposed operating envelope. Confirm cable and switch losses and measure at each processor before increasing the load. The simulator cannot substitute for those measurements.
+
 The toolchain includes KiCad 10.0.8, Python, sexpdata, pypdf, Amaranth 0.5.10, YoWASP Yosys, nextpnr-ice40, Zig 0.14.1, GCC and Unicorn. The standalone Agent EDA library finder supported symbol discovery.
 
 Run these commands from the repository root in a working copy. Some scripts regenerate artifacts.

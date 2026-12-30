@@ -16,4 +16,4 @@ with open('evidence/power.csv','w') as file:
    results.append((power,ok))
    w.writerow([case,vin,eff,round(power,5),*map(lambda x:round(x,5),floor),ok])
   print(case,'max W',round(max(results)[0],4),'rail minima',floor,'pass',sum(ok for _,ok in results),'of 20')
-  assert all(ok for _,ok in results)==(case=='allocation')
+  assert len(results)==20 and all(ok == (case=='allocation') for _,ok in results)
