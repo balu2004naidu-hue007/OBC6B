@@ -1,12 +1,26 @@
 # OBC6B · Fault-tolerant CubeSat onboard computer
 
-**Balaji Naidu V** · Release J · KiCad · STM32G431 · iCE40UP5K
+**Balaji Naidu V** · Revision 2 · KiCad · STM32G431 · iCE40UP5K
 
 OBC6B is a four-board computer design for studying how a CubeSat can keep making decisions when a processor fails. Three STM32 microcontrollers respond to the same request. An FPGA compares their replies, reports an advisory command and controls power to each processor.
 
 **Project status** — The design has undergone simulation, firmware emulation and automated PCB checks. Physical validation, peak power measurements and flight qualification remain open.
 
 [Run the mission replay](https://balu2004naidu-hue007.github.io/OBC6B-J-Twin.html) · [Explore the boards in 3D](https://balu2004naidu-hue007.github.io/Board-Explorer.html) · [View schematics](OBC6B-J-Schematics.pdf) · [Engineering portfolio](https://balu2004naidu-hue007.github.io/)
+
+## Revision 2
+
+[Watch the narrated workflow](OBC6B-Revision2.mp4) · [Read the design review](OBC6B-Revision2.pdf) · [Download the complete project](OBC6B-Revision2.zip)
+
+The archive contains the original Release J files and the new work under `R2/`. Release J remains the fabrication baseline. The two alternative bridge layouts and the capacitor test fixture are experimental designs.
+
+| Engineering question | Result |
+|---|---|
+| Do the two connectivity checks agree? | The Agent-EDA schematic parser and PCB preprocessor agreed on 926 connected pin assignments across four boards. |
+| Does changing the bridge placement affect routing? | LineExplore completed all 24 nets in both variants. The new placement required silkscreen cleanup. Harness fit remains untested. |
+| How long can the supply tolerate a break? | At 180 mA, the modeled lane voltage stayed above 3.135 V through 40 µs. At 220 mA it fell below the limit at 40 µs. At 320 mA it failed even at 5 µs. |
+
+For the simulation inputs, open `R2/rail/` in the archive. Run `R2/analysis.py` with libngspice and Agent-EDA's tools directory on PYTHONPATH. The walkthrough uses a custom dashboard to show the checks and results with synthetic narration.
 
 ## How fault recovery works
 
