@@ -1,5 +1,21 @@
 # OBC6B • Release J • Balaji Naidu V
 
+[**Run a simulated orbit ↗**](https://balu2004naidu-hue007.github.io/OBC6B-J-Twin.html) · [Engineering portfolio](https://balu2004naidu-hue007.github.io/)
+
+Compare an isolated lane failure with the common-input fault. Voting masks one dissenting reply, but three processors can agree on the same bad input.
+
+[Explore the four boards](https://balu2004naidu-hue007.github.io/Board-Explorer.html) · [Schematics](OBC6B-J-Schematics.pdf) · [Mission results](jtests/mission.log) · [Build limitations](HARDWARE.md)
+
+```mermaid
+flowchart TD
+ A[Shared request] --> B[Three STM32 lanes]
+ B --> C[FPGA majority voter]
+ D[EPS telemetry] --> C
+ C --> E[Advisory output]
+ C --> F[Lane power switches]
+ F --> B
+```
+
 This four-board OpenEDA 6B design is ready for engineering review. The FPGA receives all three lane replies directly. U7 still issues the shared request. External EPS logic and the common input remain dependencies. No hardware was tested. No manufacturing or competition submission was made.
 
 ## Start here
